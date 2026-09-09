@@ -1,0 +1,988 @@
+@import 'tailwindcss';
+/* `fonts.css` must come BEFORE `globals.css`: as of @shiva-research/ui 0.14.x,
+   `globals.css` only declares the `--font-*` CSS variables (Collapse, Rules
+   Compressed/Expanded, Mondwest). The `@font-face` registrations live in
+   `fonts.css`, so without this import the DS variables resolve to font
+   families the browser never loads and components fall back to a system
+   stack (Tabs, Segmented, Typography, Buttons, etc. all look unstyled). */
+@import '@shiva-research/ui/styles/fonts.css';
+@import '@shiva-research/ui/styles/globals.css';
+
+/* Scan the published design-system bundle so its utility classes survive
+   Tailwind's JIT purge. */
+@source '../node_modules/@shiva-research/ui/dist';
+
+/* ------------------------------------------------------------------ */
+/* JetBrains Mono — bundled for the embedded TUI (/chat tab).          */
+/* Gives the terminal a proper monospace font even on systems where    */
+/* the user doesn't have one installed locally; xterm.js picks it up   */
+/* via ChatPage's `fontFamily` option.                                 */
+/* Apache-2.0.                                                         */
+/* ------------------------------------------------------------------ */
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts-terminal/JetBrainsMono-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts-terminal/JetBrainsMono-Bold.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts-terminal/JetBrainsMono-Italic.woff2') format('woff2');
+}
+
+/* ------------------------------------------------------------------ */
+/* Shiva Agent — design system with the LENS_0 (Shiva teal) palette applied
+   statically as the default dashboard theme. */
+/* ------------------------------------------------------------------ */
+
+:root {
+  /* LENS_0 — from design-language/src/ui/components/overlays/index.tsx.
+     These are the defaults for the `default` (Shiva Teal) dashboard theme;
+     ThemeProvider rewrites them as inline styles when a user switches themes. */
+  --foreground: color-mix(in srgb, #ffffff 0%, transparent);
+  --foreground-base: #ffffff;
+  --foreground-alpha: 0;
+  --midground: color-mix(in srgb, #d6f6ff 100%, transparent);
+  --midground-base: #d6f6ff;
+  --midground-alpha: 1;
+  --background: color-mix(in srgb, #020b15 100%, transparent);
+  --background-base: #020b15;
+  --background-alpha: 1;
+
+  /* Typography tokens — rewritten by ThemeProvider. Defaults match the
+     system stack so themes that don't override look native. */
+  --theme-font-sans: system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --theme-font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo,
+    Consolas, monospace;
+  --theme-font-display: var(--theme-font-sans);
+  --theme-base-size: 15px;
+  --theme-line-height: 1.55;
+  --theme-letter-spacing: 0;
+
+  /* Layout tokens. */
+  --radius: 0.5rem;
+  --theme-radius: 0.5rem;
+  --theme-spacing-mul: 1;
+  --theme-density: comfortable;
+
+  /* Data-series accents — consumed by Analytics + Models pages for the
+     input-vs-output token visualisations (chart bars, table values,
+     legend swatches). Defaults are tuned for the Shiva-teal LENS_0
+     look: cream input + emerald-400 output read as warm/cool against
+     the dark canvas. Themes override via ThemeProvider, which emits
+     these as `--series-input-token` / `--series-output-token`. */
+  --series-input-token: #d6f6ff;
+  --series-output-token: #12e9f4;
+}
+
+/* Theme tokens cascade into the document root so every descendant inherits
+   the font stack, base size, and letter spacing without explicit calls. */
+html {
+  font-family: var(--theme-font-sans);
+  font-size: var(--theme-base-size);
+  line-height: var(--theme-line-height);
+  letter-spacing: var(--theme-letter-spacing);
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--theme-font-sans);
+  min-height: 0;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+code, kbd, pre, samp, .font-mono, .font-mono-ui {
+  font-family: var(--theme-font-mono);
+}
+
+/* Density: scale the shadcn spacing utilities via a multiplier. The DS
+   components use `p-N` / `gap-N` / `space-*` classes which resolve against
+   Tailwind's spacing scale; multiplying `--spacing` at :root scales them
+   all proportionally in Tailwind v4. */
+@theme inline {
+  --spacing: calc(0.25rem * var(--theme-spacing-mul, 1));
+  --font-sans: var(--theme-font-sans);
+  --font-mono: var(--theme-font-mono);
+}
+
+#root {
+  min-height: 0;
+  height: 100%;
+  max-height: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  html,
+  body,
+  #root {
+    min-height: 100dvh;
+    height: auto;
+    max-height: none;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+}
+
+/* Nousnet's shiva-agent layout bumps `small` and `code` to readable
+   dashboard sizes. Keep in sync. `small` is sized relative to the theme
+   base so it stays smaller than body text (1em) instead of larger. */
+small { font-size: 0.85em; }
+code { font-size: 0.875em; }
+
+/* Shadcn-compat tokens.
+   The dashboard's page code predates the design system and uses shadcn-style
+   utility classes (bg-card, text-muted-foreground, border-border, etc.)
+   extensively. Rather than rewrite every call site, we expose those
+   tokens on top of the Shiva palette so classes continue to resolve. */
+@theme inline {
+  /* Remap foreground to midground so `text-foreground` / `bg-foreground`
+     stay visible — in LENS_0, `--foreground` itself has alpha 0. */
+  --color-foreground: var(--midground);
+
+  --color-card: #071927;
+  --color-card-foreground: var(--midground);
+  --color-primary: #12e9f4;
+  --color-primary-foreground: var(--background-base);
+  --color-secondary: #0a2233;
+  --color-secondary-foreground: var(--midground);
+  --color-muted: #0b2635;
+  /* Routes the shadcn `muted-foreground` slot through the DS semantic
+     text-secondary token (defaults to midground 80%) so legacy call
+     sites that use `text-muted-foreground` get a readable color
+     instead of the old 55%-transparent default. */
+  --color-muted-foreground: var(--color-text-secondary);
+  --color-accent: #0e3448;
+  --color-accent-foreground: var(--midground);
+  --color-destructive: #fb2c36;
+  --color-destructive-foreground: #ffffff;
+  --color-success: #12e9f4;
+  --color-warning: #ffbd38;
+  --color-border: #185878;
+  --color-input: #185878;
+  --color-ring: #12e9f4;
+  --color-popover: #061522;
+  --color-popover-foreground: var(--midground);
+
+  --radius-sm: calc(var(--theme-radius) - 4px);
+  --radius-md: calc(var(--theme-radius) - 2px);
+  --radius-lg: var(--theme-radius);
+  --radius-xl: calc(var(--theme-radius) + 4px);
+}
+
+
+/* Collapsed sidebar tooltip entrance — skipped when moving between items. */
+@keyframes sidebar-tooltip-in {
+  from { opacity: 0; transform: translateY(-50%) translateX(-4px); }
+  to   { opacity: 1; transform: translateY(-50%) translateX(0); }
+}
+
+/* Toast animations used by `components/Toast.tsx`. */
+@keyframes toast-in {
+  from { opacity: 0; transform: translateX(16px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes toast-out {
+  from { opacity: 1; transform: translateX(0); }
+  to   { opacity: 0; transform: translateX(16px); }
+}
+
+/* Generic fade + dialog entrance used by popovers and confirm dialogs. */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes dialog-in {
+  from { opacity: 0; transform: translateY(4px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Hide scrollbar utility — used by the header's overflow-x nav row. */
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* System UI-monospace stack — distinct from `font-courier` (Courier
+   Prime), used for dense data readouts where the display font would
+   break the grid. Routes through the theme's mono stack so themes
+   with a different monospace (JetBrains Mono, IBM Plex Mono, etc.)
+   still apply here. */
+.font-mono-ui {
+  font-family: var(--theme-font-mono);
+}
+
+/* Subtle grain overlay for badges. */
+.grain {
+  position: relative;
+}
+.grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  pointer-events: none;
+  background: repeating-conic-gradient(currentColor 0% 25%, #0000 0% 50%) 0 0 /
+    2px 2px;
+}
+
+/* RTL support — Arabic and any future right-to-left locale. The i18n provider
+   sets `dir` on <html>; Tailwind v4's logical spacing utilities (ms-/me-,
+   ps-/pe-) and logical properties then flip automatically. Scoped so the
+   default LTR layout is untouched. */
+html[dir="rtl"] {
+  direction: rtl;
+}
+
+/* The management routes use the legacy shared shell. Give that shell the
+   same navy command-deck canvas as the SHIVA HUD, while the existing semantic
+   card/button tokens continue to style every page consistently. */
+[data-layout-variant] {
+  background-color: var(--background-base);
+  background-image:
+    linear-gradient(rgba(18, 142, 191, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18, 142, 191, 0.055) 1px, transparent 1px);
+  background-size: 2rem 2rem;
+}
+
+[data-layout-variant] aside#app-sidebar {
+  background: linear-gradient(180deg, rgba(4, 24, 41, 0.98), rgba(2, 11, 21, 0.98)) !important;
+  border-color: rgba(24, 88, 120, 0.82) !important;
+  box-shadow: 0 0 2rem rgba(0, 0, 0, 0.22);
+}
+
+[data-layout-variant] [role="banner"] {
+  background: rgba(3, 18, 31, 0.94) !important;
+  border-color: rgba(24, 88, 120, 0.82) !important;
+}
+
+/* Embedded management routes are real page components, rendered without the
+   legacy app chrome. This shared skin gives every route the SHIVA command-page
+   language: dense navy panels, cyan edges, quiet controls, and readable data. */
+[data-shiva-workspace="true"] {
+  color: #d6f6ff;
+  background-color: #020b15;
+  background-image:
+    linear-gradient(rgba(18, 142, 191, .06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18, 142, 191, .06) 1px, transparent 1px);
+  background-size: 2rem 2rem;
+}
+[data-shiva-workspace="true"] > div:not([aria-hidden]) { min-height: 0; }
+[data-shiva-workspace="true"] .font-mondwest,
+[data-shiva-workspace="true"] .font-expanded,
+[data-shiva-workspace="true"] .font-display { font-family: var(--theme-font-mono) !important; letter-spacing: .055em !important; }
+[data-shiva-workspace="true"] h1,
+[data-shiva-workspace="true"] h2,
+[data-shiva-workspace="true"] h3 { color: #e3fbff; letter-spacing: .07em; }
+[data-shiva-workspace="true"] [class~="border"],
+[data-shiva-workspace="true"] .border-border { border-color: rgba(28, 119, 159, .52) !important; }
+[data-shiva-workspace="true"] .bg-card,
+[data-shiva-workspace="true"] .bg-background,
+[data-shiva-workspace="true"] .bg-background-base { background-color: rgba(3, 22, 37, .88) !important; }
+[data-shiva-workspace="true"] .bg-secondary { background-color: rgba(9, 47, 66, .52) !important; }
+[data-shiva-workspace="true"] .text-success { color: #12e9f4 !important; }
+[data-shiva-workspace="true"] .text-warning { color: #f5a623 !important; }
+[data-shiva-workspace="true"] [role="radiogroup"] [aria-checked="true"],
+[data-shiva-workspace="true"] [role="tablist"] [aria-selected="true"] {
+  color: #eaffff !important;
+  border-color: rgba(18, 233, 244, .72) !important;
+  background: linear-gradient(135deg, rgba(14, 111, 136, .92), rgba(8, 61, 84, .92)) !important;
+  box-shadow: inset 0 0 1rem rgba(18, 233, 244, .1);
+}
+[data-shiva-workspace="true"] .border.p-3,
+[data-shiva-workspace="true"] .border.p-4 {
+  border-radius: .55rem;
+  background: linear-gradient(135deg, rgba(4, 28, 46, .92), rgba(2, 16, 29, .88));
+  box-shadow: inset 0 1px 0 rgba(125, 239, 255, .025);
+}
+[data-shiva-workspace="true"] .text-text-secondary { color: #85b5c8 !important; }
+[data-shiva-workspace="true"] .text-text-tertiary { color: #6795aa !important; }
+[data-shiva-workspace="true"] button:not([disabled]) { transition: border-color .16s ease, color .16s ease, background .16s ease, box-shadow .16s ease; }
+[data-shiva-workspace="true"] button:not([disabled]):hover { border-color: rgba(18, 233, 244, .75) !important; color: #ecfdff !important; background-color: rgba(10, 74, 97, .42) !important; box-shadow: 0 0 .85rem rgba(18, 233, 244, .09); }
+[data-shiva-workspace="true"] input,
+[data-shiva-workspace="true"] textarea,
+[data-shiva-workspace="true"] select { border-color: rgba(28, 119, 159, .62) !important; color: #d6f6ff !important; background: rgba(1, 13, 23, .82) !important; }
+[data-shiva-workspace="true"] input:focus,
+[data-shiva-workspace="true"] textarea:focus,
+[data-shiva-workspace="true"] select:focus { outline-color: #12e9f4 !important; box-shadow: 0 0 0 2px rgba(18, 233, 244, .14) !important; }
+[data-shiva-workspace="true"] [role="dialog"],
+[data-shiva-workspace="true"] [role="menu"],
+[data-shiva-workspace="true"] [role="listbox"] { border-color: rgba(18, 233, 244, .4) !important; background: #061522 !important; box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, .46); }
+
+/* Assistant-first Shiva HUD. The operational controls remain available from
+   Settings; this surface keeps the conversation and live activity visible. */
+.shiva-hud {
+  --hud-bg: #020b15;
+  --hud-panel: rgba(3, 19, 32, 0.9);
+  --hud-panel-strong: rgba(4, 24, 41, 0.96);
+  --hud-line: rgba(33, 145, 205, 0.38);
+  --hud-line-soft: rgba(48, 120, 164, 0.2);
+  --hud-cyan: #12e9f4;
+  --hud-blue: #1aa7ff;
+  --hud-muted: #7598ad;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+  color: var(--hud-text);
+  background: var(--hud-bg);
+  /* Use the active theme font (Space Grotesk was referenced but never
+     loaded), falling back to a system stack. */
+  font-family: var(--theme-font-sans), "Segoe UI", sans-serif;
+}
+.shiva-hud *, .shiva-hud *::before, .shiva-hud *::after { box-sizing: border-box; }
+.shiva-hud__body { position: relative; display: grid; grid-template-columns: minmax(22rem, 1fr) minmax(22rem, 30rem); gap: .9rem; min-height: 0; flex: 1; padding: .9rem 1.1rem 1.1rem; overflow: hidden; background-image: linear-gradient(rgba(13, 71, 108, .11) 1px, transparent 1px), linear-gradient(90deg, rgba(13, 71, 108, .11) 1px, transparent 1px); background-size: 2.2rem 2.2rem; }
+.shiva-hud__conversation { min-height: 0; overflow: auto; scrollbar-width: thin; scrollbar-color: #115477 transparent; }
+.shiva-hud__core-stage { position: relative; display: flex; min-height: 35rem; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; border: 1px solid rgba(16, 109, 164, .2); background-image: linear-gradient(rgba(21, 132, 194, .08) 1px, transparent 1px), linear-gradient(90deg, rgba(21, 132, 194, .08) 1px, transparent 1px); background-size: 2.5rem 2.5rem; }
+.shiva-hud__workspace { grid-column: 1 / -1; grid-row: 1; display: flex; min-width: 0; min-height: 0; flex-direction: column; overflow: hidden; border: 1px solid var(--hud-line); border-radius: .7rem; background: linear-gradient(180deg, rgba(3, 19, 32, .98), rgba(2, 12, 22, .96)); box-shadow: inset 0 0 2.2rem rgba(12, 150, 206, .05); }.shiva-hud__workspace header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem 1rem; border-bottom: 1px solid var(--hud-line-soft); }.shiva-hud__workspace header span { color: var(--hud-muted); font-size: .52rem; letter-spacing: .15em; }.shiva-hud__workspace h2 { margin: .2rem 0 0; color: #e6fbff; font-size: .86rem; letter-spacing: .11em; }.shiva-hud__workspace header button { padding: .48rem .62rem; border: 1px solid rgba(18, 233, 244, .32); border-radius: .3rem; color: var(--hud-cyan); background: rgba(4, 33, 48, .55); cursor: pointer; font: inherit; font-size: .52rem; letter-spacing: .09em; }.shiva-hud__workspace header button:hover { border-color: var(--hud-cyan); background: rgba(6, 58, 78, .64); }.shiva-hud__workspace iframe { width: 100%; min-height: 0; flex: 1; border: 0; background: var(--hud-bg); }
+.shiva-runtime-core { position: relative; width: min(38rem, 96%); aspect-ratio: 1; isolation: isolate; color: var(--hud-cyan); }
+.shiva-runtime-core::before { content: ""; position: absolute; inset: 14%; z-index: -1; border-radius: 50%; background: rgba(2, 18, 31, .88); box-shadow: inset 0 0 3rem rgba(13, 128, 177, .16), 0 0 3.2rem rgba(13, 154, 212, .12); }
+.shiva-runtime-core__canvas { display: block; width: 100%; height: 100%; }
+.shiva-runtime-core__identity { position: absolute; inset: 0; display: grid; place-content: center; place-items: center; gap: .65rem; padding-top: .2rem; text-align: center; pointer-events: none; }
+.shiva-runtime-core__eyebrow { color: #7296a8; font-size: clamp(.42rem, .7vw, .62rem); letter-spacing: .17em; }
+.shiva-runtime-core__identity strong { color: #effcff; font-size: clamp(2rem, 4.4vw, 3.7rem); font-weight: 700; letter-spacing: .28em; margin-left: .28em; line-height: .95; text-shadow: 0 0 .45rem rgba(255,255,255,.36), 0 0 1.5rem rgba(28,221,255,.76); }
+.shiva-runtime-core__state { display: inline-flex; align-items: center; gap: .42rem; color: var(--hud-cyan); font-size: clamp(.46rem, .68vw, .6rem); font-weight: 700; letter-spacing: .11em; }
+.shiva-runtime-core__state i { width: .42rem; height: .42rem; border-radius: 50%; background: currentColor; box-shadow: 0 0 .65rem currentColor; }
+.shiva-runtime-core[data-processing="true"] .shiva-runtime-core__state i { animation: shiva-pulse 1.6s ease-in-out infinite; }
+.shiva-runtime-core[data-state="offline"] .shiva-runtime-core__state { color: #f5a623; }
+.shiva-runtime-core[data-processing="true"] .shiva-runtime-core__identity strong { animation: shiva-core-breathe 1.2s ease-in-out infinite; }
+.shiva-hud__conversation { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--hud-line); border-radius: .7rem; background: linear-gradient(180deg, rgba(3, 18, 31, .95), rgba(2, 12, 22, .9)); box-shadow: -1.1rem 0 2.5rem rgba(0, 0, 0, .12), inset 0 1px rgba(136, 220, 255, .03); }
+.shiva-conversation__header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.05rem .9rem; border-bottom: 1px solid var(--hud-line-soft); }.shiva-conversation__header h2 { margin: .28rem 0 0; font-size: .82rem; letter-spacing: .12em; }.shiva-conversation__subtitle { display: block; margin-top: .2rem; color: #6e93a4; font-size: .54rem; letter-spacing: .08em; }.shiva-conversation__header-actions, .shiva-conversation__header-actions button { display: flex; align-items: center; gap: .48rem; }.shiva-conversation__header-actions { justify-content: flex-end; flex-wrap: wrap; }.shiva-conversation__session { color: var(--hud-muted); font-size: .54rem; letter-spacing: .08em; }.shiva-conversation__connection { display: inline-flex; align-items: center; gap: .3rem; padding: .26rem .38rem; border: 1px solid rgba(18, 233, 244, .2); color: var(--hud-cyan); background: rgba(5, 55, 71, .22); font-size: .48rem; letter-spacing: .08em; }.shiva-conversation__connection i { width: .32rem; height: .32rem; border-radius: 999px; background: currentColor; box-shadow: 0 0 .45rem currentColor; }.shiva-conversation__connection.is-offline { color: #f07f6a; border-color: rgba(240, 127, 106, .25); }.shiva-conversation__connection.is-connecting { color: #f5a623; border-color: rgba(245, 166, 35, .25); }.shiva-conversation__header-actions button { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border: 1px solid transparent; }.shiva-conversation__header-actions button:hover { border-color: var(--hud-line); color: var(--hud-cyan); }.shiva-conversation__header-actions button svg { width: .9rem; height: .9rem; }.shiva-conversation__header-actions button:last-child svg { transform: rotate(-90deg); }
+.shiva-conversation__header-actions .shiva-conversation__voice-chat { display: inline-flex; width: auto; height: 1.65rem; padding: 0 .48rem; border: 1px solid rgba(18, 233, 244, .3); border-radius: .3rem; color: var(--hud-cyan); background: rgba(4, 33, 48, .52); font: inherit; font-size: .48rem; letter-spacing: .09em; white-space: nowrap; }.shiva-conversation__header-actions .shiva-conversation__voice-chat svg { width: .82rem; height: .82rem; transform: none; }.shiva-conversation__header-actions .shiva-conversation__voice-chat:hover:not(:disabled), .shiva-conversation__header-actions .shiva-conversation__voice-chat.is-active { border-color: var(--hud-cyan); color: #051219; background: var(--hud-cyan); box-shadow: 0 0 .8rem rgba(18, 233, 244, .2); }.shiva-conversation__header-actions .shiva-conversation__voice-chat:disabled { cursor: not-allowed; opacity: .42; }.shiva-conversation__header-actions .shiva-conversation__settings { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border: 1px solid transparent; }
+.shiva-conversation__history { display: flex; min-height: 0; flex: 1; flex-direction: column; padding: 1rem; overflow-y: auto; }
+.shiva-conversation__empty { display: grid; place-content: center; justify-items: center; gap: .45rem; min-height: 100%; padding: 1rem; color: var(--hud-muted); text-align: center; }
+.shiva-empty__icon { display: grid; place-items: center; width: 2.7rem; height: 2.7rem; margin-bottom: .2rem; border: 1px solid rgba(18, 233, 244, .5); border-radius: .7rem; background: rgba(6, 56, 74, .42); box-shadow: 0 0 1.1rem rgba(18, 233, 244, .18), inset 0 0 .7rem rgba(18, 233, 244, .12); color: var(--hud-cyan); }
+.shiva-empty__icon svg { width: 1.35rem; height: 1.35rem; }
+.shiva-conversation__empty > strong { color: #e6fbff; font-size: .78rem; letter-spacing: .16em; line-height: 1.4; max-width: 15rem; }
+.shiva-conversation__empty > span:not(.shiva-empty__icon) { max-width: 17rem; font-size: .7rem; line-height: 1.55; color: #8fb4c3; }
+.shiva-empty__prompts { display: flex; flex-wrap: wrap; justify-content: center; gap: .42rem; max-width: 19rem; margin-top: .5rem; }
+.shiva-empty__prompts button { display: inline-flex; align-items: center; gap: .38rem; padding: .44rem .7rem; border: 1px solid rgba(28, 106, 143, .5); border-radius: 999px; color: #bfe3ee; background: rgba(5, 39, 56, .55); cursor: pointer; font: inherit; font-size: .62rem; letter-spacing: .04em; transition: border-color .15s ease, color .15s ease, background .15s ease, box-shadow .15s ease; }
+.shiva-empty__prompts button svg { width: .78rem; height: .78rem; color: var(--hud-cyan); }
+.shiva-empty__prompts button:hover { border-color: var(--hud-cyan); color: #051219; background: var(--hud-cyan); box-shadow: 0 0 .8rem rgba(18, 233, 244, .25); }
+.shiva-empty__prompts button:hover svg { color: #051219; }
+.shiva-conversation__thread { position: relative; isolation: isolate; display: flex; min-height: 100%; flex-direction: column; gap: .78rem; padding: .25rem .35rem .9rem 2rem; }
+.shiva-conversation__thread::before { position: absolute; z-index: -1; top: .25rem; bottom: 0; left: .42rem; width: 1px; content: ""; background: repeating-linear-gradient(to bottom, rgba(136, 191, 211, .72) 0 .32rem, transparent .32rem .68rem); box-shadow: 0 0 .3rem rgba(18, 233, 244, .2); }
+.shiva-message { position: relative; display: flex; min-width: 0; max-width: min(100%, 38rem); margin: 0; }
+.shiva-message__avatar { position: absolute; top: .8rem; left: -1.95rem; display: grid; place-items: center; width: .9rem; height: .9rem; border: 1px solid rgba(18, 233, 244, .78); border-radius: 50%; color: var(--hud-cyan); background: #041725; box-shadow: 0 0 .75rem rgba(18, 233, 244, .18); }
+.shiva-message__avatar svg { width: .52rem; height: .52rem; }
+.shiva-message--user .shiva-message__avatar { border-color: rgba(150, 176, 191, .72); color: #a8c2ce; }
+.shiva-message__body { min-width: 0; width: 100%; padding: .78rem .9rem; border: 1px solid rgba(28, 106, 143, .5); border-radius: .8rem; background: rgba(5, 30, 48, .8); box-shadow: 0 .55rem 1.45rem rgba(0, 0, 0, .16); }
+.shiva-message--user .shiva-message__body { border-color: rgba(118, 151, 167, .34); background: rgba(78, 92, 105, .28); }
+.shiva-message--assistant .shiva-message__body { border-left-color: rgba(18, 233, 244, .7); }
+.shiva-message__meta { display: flex; align-items: center; gap: .6rem; margin-bottom: .42rem; color: #b4d7e4; font-size: .55rem; letter-spacing: .1em; }
+.shiva-message__meta time { color: #628899; font-variant-numeric: tabular-nums; letter-spacing: 0; }
+.shiva-message__body p { margin: 0; color: #d8edf5; font-size: .81rem; line-height: 1.56; white-space: pre-line; }
+.shiva-message__live { padding: .15rem .3rem; color: #08131b; background: var(--hud-cyan); font-size: .45rem; }
+.shiva-thinking { position: relative; display: flex; align-items: center; gap: .58rem; min-width: 0; max-width: min(100%, 25rem); padding: .7rem .78rem; border: 1px solid rgba(18, 233, 244, .25); border-radius: .72rem; color: var(--hud-muted); background: rgba(5, 30, 48, .66); }
+.shiva-thinking > svg { flex: 0 0 auto; width: .9rem; height: .9rem; color: var(--hud-cyan); }
+.shiva-thinking > div { display: grid; gap: .18rem; min-width: 0; }
+.shiva-thinking b { color: #c6e8f3; font-size: .54rem; letter-spacing: .11em; }
+.shiva-thinking > div > span { display: flex; align-items: center; gap: .28rem; font-size: .66rem; }
+.shiva-thinking i, .shiva-composer__typing span { display: inline-block; width: .3rem; height: .3rem; border-radius: 50%; background: var(--hud-cyan); animation: shiva-pulse 1.2s infinite; }
+.shiva-thinking i:nth-child(2), .shiva-composer__typing span:nth-child(2) { animation-delay: .2s; }
+.shiva-thinking i:nth-child(3), .shiva-composer__typing span:nth-child(3) { animation-delay: .4s; }
+.shiva-conversation__error { margin: 0 1rem .65rem; padding: .55rem .7rem; border: 1px solid rgba(239, 104, 91, .55); color: #ffb2a8; background: rgba(93, 27, 25, .34); font-size: .65rem; }
+.shiva-composer { position: relative; margin: 0 .85rem .85rem; padding: .75rem; border: 1px solid rgba(30, 144, 197, .55); border-radius: .45rem; background: rgba(3, 22, 37, .96); box-shadow: 0 -.5rem 1.5rem rgba(0, 7, 14, .12); }.shiva-composer__label { display: flex; justify-content: space-between; gap: .75rem; margin: 0 .08rem .5rem; color: #7899aa; font-size: .48rem; letter-spacing: .12em; }.shiva-composer__label span:last-child { color: #547383; }.shiva-composer__row { display: grid; grid-template-columns: auto auto auto minmax(0, 1fr) auto; gap: 0; overflow: hidden; border: 1px solid rgba(30, 102, 138, .5); border-radius: .35rem; background: rgba(1, 12, 21, .86); transition: border-color .16s ease, box-shadow .16s ease; }.shiva-composer__row:focus-within { border-color: var(--hud-cyan); box-shadow: 0 0 0 2px rgba(18, 233, 244, .1); }.shiva-composer__tool, .shiva-composer__send { display: inline-flex; align-items: center; justify-content: center; gap: .3rem; border: 0; border-right: 1px solid rgba(30, 102, 138, .42); border-radius: 0; color: var(--hud-cyan); background: transparent; cursor: pointer; font: inherit; font-size: .53rem; letter-spacing: .06em; transition: color .16s ease, background .16s ease; }.shiva-composer__tool:hover:not(:disabled), .shiva-composer__send:hover:not(:disabled) { color: #dcfbff; background: rgba(7, 54, 70, .55); }.shiva-composer__tool { min-width: 3.1rem; padding: .58rem .42rem; }.shiva-composer__tool.is-active { color: #08131b; background: var(--hud-cyan); }.shiva-composer__tool svg, .shiva-composer__send svg { width: .9rem; height: .9rem; }.shiva-composer__input-wrap { position: relative; display: flex; min-width: 0; }.shiva-composer__input { min-width: 0; padding: .58rem .7rem; border: 0; outline: none; color: #dcf7ff; background: transparent; font: inherit; font-size: .72rem; }.shiva-composer__input-wrap .shiva-composer__input { flex: 1; min-width: 0; }.shiva-composer__input::placeholder { color: #66879a; }.shiva-composer__send { min-width: 4rem; padding: .5rem; border-right: 0; border-left: 1px solid rgba(30, 102, 138, .42); }.shiva-composer__send.is-stop { color: #ffd4ce; background: rgba(102, 35, 31, .62); }.shiva-composer__send.is-stop:hover:not(:disabled) { color: #fff0ed; background: rgba(129, 42, 36, .78); }.shiva-composer__send:disabled { cursor: not-allowed; opacity: .4; }.shiva-composer__file-input { display: none; }.shiva-composer__footer { display: flex; align-items: center; gap: .6rem; margin-top: .6rem; }.shiva-composer__typing { display: flex; align-items: center; gap: .22rem; color: #7899aa; font-size: .6rem; }.shiva-composer__typing.is-listening { color: var(--hud-cyan); }
+/* HUD slash-command autocomplete popover. Rendered above the composer form,
+   styled to match the conversation chrome rather than the design system's
+   popover palette. The .shiva-composer is the positioning context. */
+.shiva-composer > .absolute.bottom-full { z-index: 30; width: max-content; min-width: 100%; max-width: min(24rem, 78vw); margin-bottom: .5rem; padding: .3rem; border: 1px solid rgba(18, 233, 244, .45); border-radius: .4rem; background: linear-gradient(180deg, rgba(4, 29, 45, .98), rgba(2, 14, 25, .97)); box-shadow: 0 1rem 2.4rem rgba(0, 0, 0, .5), 0 0 1.4rem rgba(18, 233, 244, .12); color: #cdebf5; }.shiva-composer > .absolute.bottom-full > * { border-radius: .28rem; }
+/* The live-pop card system was replaced by the `.shiva-pop` windows below.
+   The `.shiva-live-detail` modal (expanded live activity) is still used. */
+.shiva-live-detail-backdrop { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 1.25rem; background: rgba(0, 5, 12, .68); }.shiva-live-detail { width: min(42rem, 94vw); max-height: min(38rem, 88vh); overflow: auto; padding: 1rem; border: 1px solid rgba(18, 233, 244, .7); border-radius: .65rem; background: #031522; box-shadow: 0 1.5rem 4rem rgba(0,0,0,.65), 0 0 2rem rgba(18,233,244,.14); }.shiva-live-detail.is-fullscreen { width: calc(100vw - 2.5rem); max-width: none; height: calc(100vh - 2.5rem); max-height: none; }.shiva-live-detail header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; color: #77b7c8; font-size: .55rem; letter-spacing: .13em; }.shiva-live-detail header div { display: flex; gap: .4rem; }.shiva-live-detail header button { display: grid; place-items: center; width: 1.8rem; height: 1.8rem; border: 1px solid rgba(18,233,244,.25); color: var(--hud-cyan); background: transparent; }.shiva-live-detail header svg { width: .9rem; height: .9rem; }.shiva-live-detail h2 { margin: .8rem 0 .3rem; color: #e7fbff; font-size: 1rem; letter-spacing: .06em; }.shiva-live-detail p { margin: 0; color: #8ab1c0; font-size: .76rem; line-height: 1.5; }.shiva-live-detail__state { margin: 1rem 0 .55rem; color: var(--hud-cyan); font-size: .55rem; letter-spacing: .11em; }.shiva-live-detail pre { min-height: 8rem; margin: 0; padding: .8rem; overflow: auto; border: 1px solid rgba(21, 112, 154, .35); color: #b8e3ed; background: rgba(1,10,18,.82); font: .68rem/1.5 var(--theme-font-mono); white-space: pre-wrap; }
+.shiva-settings-backdrop { position: fixed; inset: 0; z-index: 60; display: flex; justify-content: flex-end; background: rgba(0, 5, 10, .74); }.shiva-settings { display: flex; width: min(20rem, 100%); height: 100%; flex-direction: column; overflow-y: auto; border-left: 1px solid var(--hud-line); background: linear-gradient(180deg, #041927, #020d18); box-shadow: -1rem 0 3rem rgba(0, 0, 0, .42); }.shiva-settings__header { display: flex; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.2rem .45rem; }.shiva-settings__header h2 { margin: .3rem 0 0; color: #e4fbff; font-size: .92rem; letter-spacing: .12em; }.shiva-settings__header button { display: grid; place-items: center; width: 2rem; height: 2rem; }.shiva-settings__header button svg { width: 1.1rem; height: 1.1rem; }.shiva-settings__intro { margin: 0; padding: 0 1.2rem 1rem; color: var(--hud-muted); font-size: .67rem; line-height: 1.5; }.shiva-settings__nav { display: flex; flex-direction: column; padding: .25rem .75rem .75rem; }.shiva-settings__nav button { display: flex; align-items: center; gap: .75rem; min-height: 2.6rem; padding: .5rem .65rem; border: 0; border-left: 2px solid transparent; color: #b8d9e5; background: transparent; cursor: pointer; text-align: left; font: inherit; font-size: .72rem; letter-spacing: .1em; }.shiva-settings__nav button:hover { border-left-color: var(--hud-cyan); color: #effcff; background: rgba(13, 93, 122, .16); }.shiva-settings__nav button > svg:first-child { width: 1rem; height: 1rem; color: #9ac0cf; }.shiva-settings__nav button > svg:last-child { width: .8rem; height: .8rem; margin-left: auto; color: #548198; }.shiva-settings__nav .shiva-settings__core-link { margin-bottom: .25rem; border: 1px solid rgba(18, 233, 244, .25); border-left: 2px solid var(--hud-cyan); border-radius: .35rem; color: var(--hud-cyan); background: rgba(8, 71, 90, .22); }.shiva-settings__section-label { margin: .55rem .2rem .2rem; padding-top: .7rem; border-top: 1px solid var(--hud-line-soft); color: #7299aa; font-size: .57rem; letter-spacing: .13em; }.shiva-settings__system { display: flex; flex-direction: column; gap: .38rem; margin-top: auto; padding: .85rem 1.2rem; border-top: 1px solid var(--hud-line-soft); }.shiva-settings__system > span { color: #789eae; font-size: .58rem; letter-spacing: .13em; }.shiva-settings__system p { margin: 0; color: #91b3c1; font-size: .66rem; letter-spacing: .04em; }.shiva-settings__system p b { color: #d4edf5; }.shiva-settings__system p b.is-online { color: var(--hud-cyan); }.shiva-settings__system p b.is-offline { color: #f5a623; }.shiva-settings__system button { display: flex; align-items: center; gap: .55rem; margin-top: .3rem; padding: .34rem 0; border: 0; color: #b9dce8; background: transparent; cursor: pointer; font: inherit; font-size: .66rem; letter-spacing: .07em; text-align: left; }.shiva-settings__system button:hover:not(:disabled) { color: var(--hud-cyan); }.shiva-settings__system button:disabled { cursor: wait; opacity: .5; }.shiva-settings__system button svg { width: .95rem; height: .95rem; }.shiva-settings__footer { display: flex; justify-content: space-between; padding: .8rem 1.2rem; border-top: 1px solid var(--hud-line-soft); color: #9cbdc9; font-size: .64rem; letter-spacing: .09em; }
+@keyframes shiva-spin { to { transform: rotate(360deg); } } @keyframes shiva-spin-reverse { to { transform: rotate(-360deg); } } @keyframes shiva-sweep { to { transform: rotate(360deg); } } @keyframes shiva-pulse { 0%, 100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.15); } } @keyframes shiva-core-breathe { 0%, 100% { opacity: .86; filter: brightness(.94); } 50% { opacity: 1; filter: brightness(1.18); } } @keyframes shiva-in { from { opacity: 0; transform: translateY(-.3rem); } to { opacity: 1; transform: translateY(0); } } @keyframes shiva-surface-in { from { opacity: 0; transform: translateY(.5rem) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } } @keyframes shiva-pop-in { from { opacity: 0; transform: translateY(.5rem) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } } @keyframes shiva-eq { 0%, 100% { transform: scaleY(.6); } 50% { transform: scaleY(1); } }
+@media (max-width: 1260px) { .shiva-hud__body { padding-inline: .75rem; } }
+@media (max-width: 980px) { .shiva-hud__body { grid-template-columns: minmax(14rem, .85fr) minmax(17rem, 24rem); overflow-y: auto; }.shiva-hud__core-stage { grid-column: 1; grid-row: 1; min-height: 30rem; }.shiva-hud__conversation { grid-column: 2; grid-row: 1; min-height: 30rem; }.shiva-pop-layer { inset: .7rem calc(50% + .45rem) .7rem .7rem; }.shiva-pop { width: min(17rem, 48%); } }
+@media (max-width: 650px) { .shiva-hud__body { display: flex; flex-direction: column; overflow-y: auto; padding: .55rem; }.shiva-hud__core-stage { order: -1; min-height: 23rem; }.shiva-runtime-core { width: min(23rem, 96%); }.shiva-hud__conversation { min-height: 31rem; }.shiva-conversation__header { align-items: flex-start; }.shiva-conversation__header-actions { gap: .35rem; }.shiva-composer__tools { flex-wrap: wrap; }.shiva-composer__bar { flex-wrap: wrap; }.shiva-composer__model { max-width: 6rem; }.shiva-pop-layer { inset: .55rem .55rem calc(31rem + 1rem); }.shiva-pop { width: 78%; } }
+
+/* ------------------------------------------------------------------ */
+/* SHIVA HUD — polished live-preview pop system                        */
+/* Windows float in free space, NEVER over the conversation column.    */
+/* ------------------------------------------------------------------ */
+.shiva-hud {
+  /* Bind the HUD palette to theme tokens so a light theme is honored. */
+  --hud-bg: var(--background-base, #020b15);
+  --hud-panel: var(--color-card, rgba(3, 19, 32, .9));
+  --hud-panel-strong: rgba(4, 24, 41, .96);
+  --hud-line: color-mix(in srgb, var(--midground, #d6f6ff) 38%, transparent);
+  --hud-line-soft: color-mix(in srgb, var(--midground, #d6f6ff) 20%, transparent);
+  --hud-cyan: var(--color-primary, #12e9f4);
+  --hud-blue: #1aa7ff;
+  --hud-muted: color-mix(in srgb, var(--color-text-secondary, #7598ad) 80%, transparent);
+  --hud-text: var(--color-text-primary, #d9f4ff);
+}
+
+/* Real live-preview windows — no icon+text cards. */
+.shiva-pop-layer {
+  position: absolute;
+  inset: .7rem min(calc(31.5rem + .7rem), 47%) .7rem .7rem;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  overflow: hidden;
+  pointer-events: none;
+}
+.shiva-pop {
+  position: relative;
+  left: auto;
+  top: auto;
+  display: flex;
+  flex-direction: column;
+  width: min(19rem, 100%);
+  padding: .6rem .65rem .55rem;
+  border: 1px solid rgba(18, 233, 244, .5);
+  border-radius: .5rem;
+  color: var(--hud-text);
+  background: linear-gradient(135deg, rgba(3, 32, 48, .97), rgba(2, 15, 27, .95));
+  box-shadow: 0 .85rem 2rem rgba(0, 0, 0, .42), 0 0 1.1rem rgba(18, 233, 244, .12);
+  pointer-events: auto;
+  isolation: isolate;
+  animation: shiva-pop-in .26s ease-out;
+  cursor: default;
+}
+.shiva-pop[data-dragging="true"] { cursor: grabbing; user-select: none; }
+.shiva-pop__top { display: flex; align-items: center; gap: .4rem; min-width: 0; cursor: grab; touch-action: none; }
+.shiva-pop__top:active { cursor: grabbing; }
+.shiva-pop:hover { border-color: #d9fbff; box-shadow: 0 1rem 2.2rem rgba(0, 0, 0, .5), 0 0 1.6rem rgba(18, 233, 244, .22); }
+.shiva-pop.is-error { border-color: rgba(240, 127, 106, .8); background: linear-gradient(135deg, rgba(65, 23, 29, .97), rgba(17, 10, 18, .96)); }
+.shiva-pop.is-pinned { border-color: rgba(216, 246, 255, .6); box-shadow: 0 .85rem 2rem rgba(0, 0, 0, .42), 0 0 1.1rem rgba(216, 246, 255, .14); }
+.shiva-pop__top { display: flex; align-items: center; gap: .4rem; min-width: 0; }
+.shiva-pop__seed { display: grid; place-items: center; width: 1.3rem; height: 1.3rem; color: var(--hud-cyan); }
+.shiva-pop__seed svg { width: .95rem; height: .95rem; }
+.shiva-pop__kind { overflow: hidden; color: #75aabd; font-size: .52rem; letter-spacing: .1em; text-overflow: ellipsis; white-space: nowrap; }
+.shiva-pop__state { margin-left: auto; color: var(--hud-cyan); font-size: .48rem; letter-spacing: .1em; }
+.is-error .shiva-pop__state { color: #ff9e91; }
+.shiva-pop__timer, .shiva-pop__pinned { display: inline-flex; align-items: center; gap: .25rem; color: #9ac0cf; font-size: .48rem; letter-spacing: .08em; }
+.shiva-pop__pin { width: .7rem; height: .7rem; color: var(--hud-cyan); }
+.shiva-pop__content { margin-top: .35rem; min-width: 0; }
+.shiva-pop__content strong { display: block; overflow: hidden; color: #e3faff; font-size: .72rem; letter-spacing: .05em; text-overflow: ellipsis; white-space: nowrap; }
+.shiva-pop__body { margin: .28rem 0 0; color: #aed6e0; font-size: .62rem; line-height: 1.4; white-space: pre-wrap; word-break: break-word; }
+.shiva-pop__body--rows { font-family: var(--theme-font-mono), monospace; font-size: .58rem; color: #b8e3ed; }
+.shiva-pop__meta { display: grid; gap: .15rem; margin: .4rem 0 0; }
+.shiva-pop__meta > div { display: flex; gap: .4rem; font-size: .56rem; }
+.shiva-pop__meta dt { color: #6f98a8; }
+.shiva-pop__meta dd { margin: 0; color: #d3f1fa; }
+.shiva-pop__progress { display: block; height: 3px; margin-top: .5rem; overflow: hidden; border-radius: 999px; background: rgba(35, 123, 151, .35); }
+.shiva-pop__progress i { display: block; height: 100%; border-radius: inherit; background: var(--hud-cyan); transition: width .25s ease; }
+.shiva-pop__actions { position: absolute; top: .45rem; right: .45rem; display: flex; gap: .2rem; }
+.shiva-pop__actions button { display: grid; place-items: center; width: 1.35rem; height: 1.35rem; border: 0; color: #85c6d5; background: transparent; }
+.shiva-pop__actions button:hover { color: #effcff; }
+.shiva-pop__actions svg { width: .8rem; height: .8rem; }
+
+/* Image / screenshot preview inside a pop (screen, image, software, etc.). */
+.shiva-pop__media {
+  display: block;
+  margin-top: .4rem;
+  overflow: hidden;
+  border: 1px solid rgba(28, 106, 143, .5);
+  border-radius: .4rem;
+  background: rgba(1, 10, 18, .8);
+}
+.shiva-pop__media img { display: block; width: 100%; max-height: 9rem; object-fit: cover; }
+
+/* Interactive control buttons on a custom pop (timer, music, confirm, …). */
+.shiva-pop__controls { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .5rem; }
+.shiva-pop__control {
+  display: inline-flex;
+  align-items: center;
+  gap: .28rem;
+  padding: .26rem .45rem;
+  border: 1px solid rgba(28, 106, 143, .55);
+  border-radius: .3rem;
+  color: #bce6f0;
+  background: rgba(6, 42, 58, .5);
+  cursor: pointer;
+  font: inherit;
+  font-size: .56rem;
+  letter-spacing: .05em;
+  transition: color .16s ease, background .16s ease, border-color .16s ease;
+}
+.shiva-pop__control:hover { color: #051219; border-color: var(--hud-cyan); background: var(--hud-cyan); }
+.shiva-pop__control.is-danger { color: #ff9e91; border-color: rgba(240, 127, 106, .5); }
+.shiva-pop__control.is-danger:hover { color: #08131b; background: #f07a67; border-color: #f07a67; }
+.shiva-pop__control.is-primary { border-color: rgba(18, 233, 244, .5); }
+.shiva-pop__control svg { width: .72rem; height: .72rem; }
+
+/* Per-kind window frame (terminal / browser / media). */
+.shiva-pop__frame { position: absolute; inset: 0; border-radius: inherit; pointer-events: none; overflow: hidden; }
+.shiva-pop__frame--terminal { background: repeating-linear-gradient(180deg, rgba(18, 233, 244, .04) 0 1px, transparent 1px 14px); }
+.shiva-pop__frame--terminal i { position: absolute; left: .65rem; width: 3px; height: 3px; border-radius: 50%; background: var(--hud-cyan); opacity: .6; }
+.shiva-pop__frame--terminal i:nth-child(1) { top: .9rem; } .shiva-pop__frame--terminal i:nth-child(2) { top: 1.4rem; } .shiva-pop__frame--terminal i:nth-child(3) { top: 1.9rem; } .shiva-pop__frame--terminal i:nth-child(4) { top: 2.4rem; } .shiva-pop__frame--terminal i:nth-child(5) { top: 2.9rem; }
+.shiva-pop__frame--browser .shiva-pop__frame-bar { position: absolute; top: 0; left: 0; right: 0; height: 1.1rem; display: flex; align-items: center; gap: .3rem; padding: 0 .6rem; border-bottom: 1px solid rgba(18, 233, 244, .2); }
+.shiva-pop__frame--browser .shiva-pop__frame-bar i { width: .4rem; height: .4rem; border-radius: 50%; }
+.shiva-pop__frame--browser .shiva-pop__frame-bar i:nth-child(1) { background: #f07a67; } .shiva-pop__frame--browser .shiva-pop__frame-bar i:nth-child(2) { background: #f5a623; } .shiva-pop__frame--browser .shiva-pop__frame-bar i:nth-child(3) { background: #12e9f4; }
+.shiva-pop__frame--browser .shiva-pop__frame-bar em { margin-left: auto; color: #6f98a8; font-style: normal; font-size: .5rem; }
+.shiva-pop__frame--browser .shiva-pop__frame-url { position: absolute; top: .35rem; left: 2.1rem; color: #6f98a8; font-family: var(--theme-font-mono), monospace; font-size: .5rem; }
+.shiva-pop__frame--media .shiva-pop__frame-eq { position: absolute; bottom: .8rem; right: 1.1rem; display: flex; align-items: flex-end; gap: 2px; height: .8rem; }
+.shiva-pop__frame--media .shiva-pop__frame-eq i { width: 3px; background: var(--hud-cyan); animation: shiva-eq .9s ease-in-out infinite; }
+.shiva-pop__frame--media .shiva-pop__frame-eq i:nth-child(1) { height: 40%; } .shiva-pop__frame--media .shiva-pop__frame-eq i:nth-child(2) { height: 80%; animation-delay: .1s; } .shiva-pop__frame--media .shiva-pop__frame-eq i:nth-child(3) { height: 55%; animation-delay: .2s; } .shiva-pop__frame--media .shiva-pop__frame-eq i:nth-child(4) { height: 90%; animation-delay: .3s; } .shiva-pop__frame--media .shiva-pop__frame-eq i:nth-child(5) { height: 50%; animation-delay: .4s; }
+
+/* "New messages" jump-down pill. */
+.shiva-conversation__new-messages {
+  position: sticky;
+  bottom: .6rem;
+  margin: .4rem auto 0;
+  padding: .4rem .7rem;
+  border: 1px solid rgba(18, 233, 244, .45);
+  border-radius: 999px;
+  color: var(--hud-cyan);
+  background: rgba(4, 33, 48, .92);
+  font: inherit;
+  font-size: .62rem;
+  letter-spacing: .06em;
+  cursor: pointer;
+  box-shadow: 0 .5rem 1.2rem rgba(0, 0, 0, .4);
+}
+.shiva-conversation__new-messages:hover { border-color: var(--hud-cyan); color: #051219; background: var(--hud-cyan); }
+
+/* HUD markdown messages: code blocks, inline code, links. */
+.shiva-message__body .markdown { font-size: .81rem; line-height: 1.56; color: #d8edf5; }
+.shiva-message__body .markdown pre { margin: .5rem 0; padding: .6rem .7rem; overflow-x: auto; border: 1px solid rgba(21, 112, 154, .35); border-radius: .4rem; color: #b8e3ed; background: rgba(1, 10, 18, .82); font-family: var(--theme-font-mono), monospace; font-size: .72rem; line-height: 1.5; }
+.shiva-message__body .markdown code { padding: .1rem .28rem; border-radius: .25rem; color: var(--hud-cyan); background: rgba(18, 233, 244, .12); font-family: var(--theme-font-mono), monospace; font-size: .72rem; }
+.shiva-message__body .markdown pre code { padding: 0; color: inherit; background: transparent; }
+.shiva-message__body .markdown a { color: var(--hud-cyan); text-decoration: underline; text-underline-offset: 2px; }
+.shiva-message__body .markdown strong, .shiva-message__body .markdown b { color: #e3faff; }
+.shiva-message__body .markdown h1, .shiva-message__body .markdown h2, .shiva-message__body .markdown h3, .shiva-message__body .markdown h4 { margin: .55rem 0 .25rem; color: #e3faff; }
+
+/* Auto-growing composer textarea. */
+.shiva-composer__input { display: block; resize: none; max-height: 9rem; line-height: 1.4; }
+.shiva-composer__input-wrap { align-items: center; }
+
+/* A subtle connection/session polish. */
+.shiva-conversation__session { white-space: nowrap; }
+
+/* Active-model pill in the conversation header. */
+.shiva-conversation__model {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  max-width: 11rem;
+  padding: .26rem .42rem;
+  border: 1px solid rgba(18, 233, 244, .22);
+  border-radius: .3rem;
+  color: #bfe6f1;
+  background: rgba(5, 55, 71, .18);
+  font-size: .5rem;
+  letter-spacing: .06em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.shiva-conversation__model svg { width: .78rem; height: .78rem; color: var(--hud-cyan); }
+
+/* ------------------------------------------------------------------ */
+/* Message content + action toolbar                                     */
+/* ------------------------------------------------------------------ */
+.shiva-message { transition: border-color .16s ease; }
+.shiva-message__body .markdown { min-width: 0; }
+
+/* Hover-revealed action toolbar under each message. */
+.shiva-message__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .3rem;
+  margin-top: .55rem;
+  padding-top: .45rem;
+  border-top: 1px solid rgba(48, 120, 164, .14);
+  opacity: 0;
+  transform: translateY(2px);
+  transition: opacity .16s ease, transform .16s ease;
+}
+.shiva-message:hover .shiva-message__actions,
+.shiva-message:focus-within .shiva-message__actions {
+  opacity: 1;
+  transform: none;
+}
+.shiva-message__actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  padding: .26rem .5rem;
+  border: 1px solid rgba(28, 106, 143, .5);
+  border-radius: .3rem;
+  color: #9ac0cf;
+  background: rgba(5, 30, 48, .6);
+  cursor: pointer;
+  font: inherit;
+  font-size: .55rem;
+  letter-spacing: .06em;
+  transition: color .16s ease, background .16s ease, border-color .16s ease;
+}
+.shiva-message__actions button:hover { color: #effcff; border-color: rgba(18, 233, 244, .6); background: rgba(8, 54, 72, .6); }
+.shiva-message__actions button.is-active { color: #051219; background: var(--hud-cyan); border-color: var(--hud-cyan); }
+.shiva-message__actions svg { width: .72rem; height: .72rem; }
+.shiva-message__actions .shiva-message__expand { margin-left: auto; color: #547383; font-size: .5rem; }
+
+/* Improve thinking indicator spacing + align with thread gutter. */
+.shiva-thinking { margin-left: 0; }
+
+/* Focusable message history — lets the arrow/page keys scroll the list. */
+.shiva-conversation__history:focus { outline: none; }
+.shiva-conversation__history:focus-visible {
+  outline: 1px solid rgba(18, 233, 244, .35);
+  outline-offset: -1px;
+  border-radius: .5rem;
+}
+
+/* Rich empty-state quick-prompts. */
+.shiva-conversation__empty { gap: .8rem; }
+.shiva-conversation__empty .shiva-empty__hint { color: #547383; font-size: .62rem; letter-spacing: .1em; }
+.shiva-empty__prompts { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; max-width: 22rem; }
+.shiva-empty__prompts button {
+  padding: .34rem .6rem;
+  border: 1px solid rgba(18, 233, 244, .28);
+  border-radius: 999px;
+  color: #b8ddea;
+  background: rgba(4, 33, 48, .4);
+  cursor: pointer;
+  font: inherit;
+  font-size: .58rem;
+  letter-spacing: .05em;
+  transition: color .16s ease, border-color .16s ease, background .16s ease;
+}
+.shiva-empty__prompts button:hover { color: #051219; border-color: var(--hud-cyan); background: var(--hud-cyan); }
+
+/* Respect users who disable motion. */
+@media (prefers-reduced-motion: reduce) {
+  .shiva-hud *, .shiva-hud *::before, .shiva-hud *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .shiva-runtime-core__state i { animation: none; }
+  .shiva-pop__frame--media .shiva-pop__frame-eq i { animation: none; }
+}
+
+/* =====================================================================
+   SHIVA HUD — CONVERSATION PANEL REDESIGN (final pass)
+   A cohesive, polished take on the whole right-hand conversation column:
+   header, empty state, message thread, and composer. Dark holo-glass
+   surfaces, cyan glow accents, consistent radii + type scale.
+   ===================================================================== */
+
+/* --- Panel shell: narrower, crisp holo border, inner glow --- */
+.shiva-hud__conversation {
+  border: 1px solid rgba(18, 233, 244, .22);
+  border-radius: .8rem;
+  background:
+    radial-gradient(120% 90% at 85% -10%, rgba(18, 233, 244, .07), transparent 55%),
+    linear-gradient(180deg, rgba(4, 22, 36, .97), rgba(2, 13, 24, .96));
+  box-shadow:
+    -1.2rem 0 3rem rgba(0, 0, 0, .35),
+    inset 0 1px 0 rgba(160, 235, 255, .08),
+    inset 0 0 2.5rem rgba(10, 130, 175, .05);
+  overflow: hidden;
+}
+
+/* --- Header: calm two-line brand + tidy pill cluster --- */
+.shiva-conversation__header {
+  padding: .9rem 1rem .8rem;
+  border-bottom: 1px solid rgba(18, 233, 244, .14);
+  background: linear-gradient(180deg, rgba(18, 233, 244, .05), transparent);
+}
+.shiva-conversation__header > div:first-child { min-width: 0; }
+.shiva-conversation__header h2,
+.shiva-conversation__subtitle,
+.shiva-conversation__eyebrow { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.shiva-conversation__eyebrow {
+  display: block;
+  color: var(--hud-cyan);
+  font-size: .46rem;
+  font-weight: 700;
+  letter-spacing: .22em;
+  opacity: .85;
+}
+.shiva-conversation__header h2 {
+  margin: .18rem 0 0;
+  color: #eefbff;
+  font-size: .9rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-shadow: 0 0 1rem rgba(18, 233, 244, .25);
+}
+.shiva-conversation__subtitle {
+  margin-top: .16rem;
+  color: #7fa0b0;
+  font-size: .56rem;
+  letter-spacing: .07em;
+}
+.shiva-conversation__header-actions { gap: .34rem; }
+
+/* Status pills: shared shell, colored dot + label, uppercase micro text. */
+.shiva-conversation__connection,
+.shiva-conversation__model,
+.shiva-conversation__session {
+  display: inline-flex;
+  align-items: center;
+  gap: .32rem;
+  height: 1.5rem;
+  padding: 0 .5rem;
+  border: 1px solid rgba(18, 233, 244, .16);
+  border-radius: 999px;
+  color: #a9d5e2;
+  background: rgba(6, 42, 58, .35);
+  font-size: .46rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+.shiva-conversation__model svg { width: .7rem; height: .7rem; color: var(--hud-cyan); }
+.shiva-conversation__connection i { width: .34rem; height: .34rem; }
+.shiva-conversation__connection.is-online { color: #6ef2b0; border-color: rgba(110, 242, 176, .3); background: rgba(20, 90, 62, .18); }
+.shiva-conversation__connection.is-connecting { color: #f5a623; border-color: rgba(245, 166, 35, .3); }
+.shiva-conversation__connection.is-offline { color: #f07f6a; border-color: rgba(240, 127, 106, .3); }
+.shiva-conversation__session { color: #6e93a4; }
+
+/* Icon buttons (settings, expand) get a quiet square chip. */
+.shiva-conversation__header-actions > button:not(.shiva-conversation__voice-chat) {
+  width: 1.7rem;
+  height: 1.7rem;
+  border: 1px solid rgba(18, 233, 244, .16);
+  border-radius: .42rem;
+  color: #7fb7c8;
+  background: rgba(6, 42, 58, .25);
+}
+.shiva-conversation__header-actions > button:not(.shiva-conversation__voice-chat):hover {
+  border-color: var(--hud-cyan);
+  color: var(--hud-cyan);
+  background: rgba(18, 233, 244, .08);
+}
+
+/* VOICE CHAT: solid-cyan when active, quiet outline otherwise. */
+.shiva-conversation__voice-chat {
+  height: 1.7rem !important;
+  border-radius: 999px !important;
+  padding: 0 .6rem !important;
+  font-size: .48rem !important;
+  letter-spacing: .12em !important;
+}
+.shiva-conversation__voice-chat.is-active { color: #051219 !important; background: var(--hud-cyan) !important; box-shadow: 0 0 1rem rgba(18, 233, 244, .35); }
+
+/* --- History scroll area: breathing room --- */
+.shiva-conversation__history { padding: 1.2rem .9rem .5rem; scrollbar-width: thin; scrollbar-color: #17607e transparent; }
+
+/* --- Empty state: glowing hex icon, stacked pills --- */
+.shiva-conversation__empty { gap: .55rem; padding: 1.2rem 1rem; }
+.shiva-empty__icon {
+  width: 3.1rem;
+  height: 3.1rem;
+  margin-bottom: .15rem;
+  border-radius: 32%;
+  clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  border: 0;
+  background: linear-gradient(160deg, rgba(18, 233, 244, .22), rgba(6, 56, 74, .5));
+  box-shadow: 0 0 1.6rem rgba(18, 233, 244, .28), inset 0 0 1rem rgba(18, 233, 244, .18);
+}
+.shiva-empty__icon svg { width: 1.4rem; height: 1.4rem; }
+.shiva-conversation__empty > strong { font-size: .82rem; letter-spacing: .18em; text-shadow: 0 0 1.2rem rgba(18, 233, 244, .3); }
+.shiva-conversation__empty .shiva-empty__hint { font-size: .68rem; }
+.shiva-empty__prompts {
+  display: flex;
+  flex-direction: column;
+  gap: .42rem;
+  width: min(100%, 20rem);
+  margin-top: .55rem;
+}
+.shiva-empty__prompts button {
+  justify-content: flex-start;
+  width: 100%;
+  padding: .58rem .7rem;
+  border: 1px solid rgba(18, 233, 244, .2);
+  border-radius: .6rem;
+  color: #cfe9f2;
+  background: linear-gradient(180deg, rgba(8, 44, 62, .5), rgba(4, 27, 42, .62));
+  font-size: .66rem;
+  letter-spacing: .03em;
+  text-align: left;
+  transition: transform .12s ease, border-color .15s ease, background .15s ease, box-shadow .15s ease;
+}
+.shiva-empty__prompts button:hover {
+  border-color: rgba(18, 233, 244, .75);
+  background: linear-gradient(180deg, rgba(12, 70, 92, .7), rgba(6, 44, 63, .75));
+  box-shadow: 0 .4rem 1.2rem rgba(0, 0, 0, .35), 0 0 .9rem rgba(18, 233, 244, .18);
+  transform: translateY(-1px);
+}
+.shiva-empty__prompts button > svg:first-child { width: .95rem; height: .95rem; flex: 0 0 auto; color: var(--hud-cyan); filter: drop-shadow(0 0 .3rem rgba(18, 233, 244, .5)); }
+.shiva-empty__prompts button > svg:last-child { width: .8rem; height: .8rem; margin-left: auto; color: #5c8799; opacity: .7; }
+.shiva-empty__prompts button > span { flex: 1; min-width: 0; }
+.shiva-empty__prompts button:hover > svg:last-child { color: var(--hud-cyan); opacity: 1; }
+
+/* --- Message thread: cleaner rail + refined bubbles --- */
+.shiva-conversation__thread { gap: .9rem; padding: .4rem .4rem .6rem 1.7rem; }
+.shiva-conversation__thread::before {
+  left: .34rem;
+  background: repeating-linear-gradient(to bottom, rgba(18, 233, 244, .55) 0 .3rem, transparent .3rem .62rem);
+}
+.shiva-message { max-width: min(100%, 34rem); }
+.shiva-message__avatar { top: .85rem; left: -1.68rem; width: .92rem; height: .92rem; box-shadow: 0 0 .8rem rgba(18, 233, 244, .22); }
+.shiva-message__body {
+  padding: .72rem .85rem;
+  border-radius: .7rem;
+  border: 1px solid rgba(28, 122, 165, .45);
+  background: linear-gradient(180deg, rgba(8, 40, 60, .85), rgba(4, 26, 42, .85));
+  box-shadow: 0 .6rem 1.6rem rgba(0, 0, 0, .25);
+}
+.shiva-message--assistant .shiva-message__body { border-left: 2px solid var(--hud-cyan); }
+.shiva-message--user .shiva-message__body {
+  border-color: rgba(110, 150, 172, .32);
+  background: linear-gradient(180deg, rgba(42, 58, 74, .4), rgba(28, 40, 52, .42));
+}
+.shiva-message__meta { gap: .55rem; margin-bottom: .34rem; font-size: .52rem; }
+.shiva-message__body p { font-size: .8rem; }
+
+/* Thinking indicator matches the new rail. */
+.shiva-thinking {
+  margin-left: 0;
+  border-radius: .7rem;
+  background: linear-gradient(180deg, rgba(8, 40, 60, .7), rgba(4, 26, 42, .75));
+}
+
+/* --- Composer: one clean glass field --- */
+.shiva-composer {
+  margin: 0 .8rem .85rem;
+  padding: .6rem .7rem .55rem;
+  border: 1px solid rgba(18, 233, 244, .24);
+  border-radius: .7rem;
+  background: linear-gradient(180deg, rgba(6, 34, 50, .97), rgba(3, 20, 33, .98));
+  box-shadow: 0 -.6rem 1.8rem rgba(0, 0, 0, .25), inset 0 1px 0 rgba(160, 235, 255, .06);
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+.shiva-composer:focus-within {
+  border-color: rgba(18, 233, 244, .7);
+  box-shadow: 0 -.6rem 1.8rem rgba(0, 0, 0, .25), 0 0 1.1rem rgba(18, 233, 244, .14);
+}
+.shiva-composer__label {
+  margin: 0 .1rem .42rem;
+  color: var(--hud-cyan);
+  font-size: .46rem;
+  font-weight: 700;
+  letter-spacing: .2em;
+}
+.shiva-composer__label span:last-child { color: #5f7f90; font-weight: 400; letter-spacing: .14em; }
+/* Typing field: large, borderless area, grows with content. */
+.shiva-composer__field {
+  border: 1px solid rgba(28, 102, 138, .42);
+  border-radius: .55rem;
+  background: rgba(1, 12, 21, .9);
+  padding: .1rem .1rem 0;
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+.shiva-composer__field:focus-within {
+  border-color: rgba(18, 233, 244, .6);
+  box-shadow: 0 0 0 2px rgba(18, 233, 244, .08), 0 0 .8rem rgba(18, 233, 244, .1);
+}
+.shiva-composer__input {
+  display: block;
+  width: 100%;
+  min-height: 2.4rem;
+  padding: .6rem .75rem .45rem;
+  border: 0;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: #dcf7ff;
+  font: inherit;
+  font-size: .78rem;
+  line-height: 1.5;
+}
+.shiva-composer__input::placeholder { color: #58788b; }
+
+/* Control bar: tools left, model + send right. */
+.shiva-composer__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-top: .4rem;
+}
+.shiva-composer__tools { display: flex; align-items: center; gap: .2rem; }
+.shiva-composer__tool {
+  display: inline-flex;
+  align-items: center;
+  gap: .26rem;
+  min-width: 0;
+  height: 1.7rem;
+  padding: 0 .44rem;
+  border: 0;
+  border-radius: .42rem;
+  color: #7fb7c8;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-size: .5rem;
+  letter-spacing: .1em;
+  transition: color .15s ease, background .15s ease, box-shadow .15s ease;
+}
+.shiva-composer__tool svg { width: .82rem; height: .82rem; }
+.shiva-composer__tool:hover:not(:disabled) { color: #dcfbff; background: rgba(7, 54, 70, .55); }
+.shiva-composer__tool.is-active { color: #051219; background: var(--hud-cyan); box-shadow: 0 0 .8rem rgba(18, 233, 244, .28); }
+.shiva-composer__tool:disabled { cursor: not-allowed; opacity: .4; }
+
+.shiva-composer__actions { display: flex; align-items: center; gap: .5rem; }
+.shiva-composer__model {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  color: #6e93a4;
+  font-size: .52rem;
+  letter-spacing: .06em;
+  max-width: 11rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.shiva-composer__model svg { width: .76rem; height: .76rem; color: var(--hud-cyan); }
+
+/* Round send button (icon-only). */
+.shiva-composer__send {
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  padding: 0;
+  border: 1px solid rgba(18, 233, 244, .4);
+  border-radius: 999px;
+  color: var(--hud-cyan);
+  background: rgba(6, 42, 58, .4);
+  cursor: pointer;
+  transition: color .15s ease, background .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.shiva-composer__send svg { width: .9rem; height: .9rem; }
+.shiva-composer__send:hover:not(:disabled), .shiva-composer__send.is-stop {
+  color: #051219;
+  border-color: var(--hud-cyan);
+  background: var(--hud-cyan);
+  box-shadow: 0 0 1rem rgba(18, 233, 244, .35);
+}
+.shiva-composer__send:disabled { cursor: not-allowed; opacity: .4; }
+
+.shiva-composer__footer { margin-top: .42rem; }
+.shiva-composer__typing { font-size: .56rem; letter-spacing: .06em; }
+
+/* Hide the hidden file input. */
+.shiva-composer__file-input { display: none; }
+

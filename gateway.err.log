@@ -1,0 +1,9 @@
+2026-09-01 21:55:28,357 WARNING gateway.lifecycle_ledger: Previous gateway life (pid=28136, started_at=2026-08-30T15:45:26.809807+00:00) exited UNCLEANLY (no exit path ran — SIGKILL / OOM / VM death). last_heartbeat_at=2026-09-01T15:50:38.124083+00:00 last_mem=None suspected_oom=False
+2026-09-01 21:55:28,504 WARNING gateway.run: No env user allowlists configured. Messaging platforms default to pairing/allowlist policies and will deny unknown senders unless you configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id) or explicitly opt in with GATEWAY_ALLOW_ALL_USERS=true plus dm_policy/group_policy: open on the platform.
+2026-09-01 21:55:28,544 WARNING gateway.run: No messaging platforms enabled.
+2026-09-01 21:55:28,631 WARNING gateway.shutdown_watchdog: Loop tick socket unavailable — liveness probes will have no loop-scheduling witness and will not escalate on a stale heartbeat
+Traceback (most recent call last):
+  File "C:\Users\himan\Desktop\SHIVA\gateway\shutdown_watchdog.py", line 572, in loop_heartbeat_forever
+    tick_server = await asyncio.start_unix_server(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'asyncio' has no attribute 'start_unix_server'

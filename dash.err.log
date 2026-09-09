@@ -1,0 +1,1 @@
+  Port 9119 on 127.0.0.1 is already in use — likely another 'shiva serve' / 'shiva dashboard' backend or the Shiva gateway. Stop the other process, or pass --port <other> (--port 0 picks a free ephemeral port).

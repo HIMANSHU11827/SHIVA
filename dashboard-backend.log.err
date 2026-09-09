@@ -1,0 +1,34 @@
+  Shiva Web UI → http://127.0.0.1:9119
+⚠️  Response truncated — stream ended before completion
+  [tool] ٩(๑❛ᴗ❛๑)۶ contemplating...
+  [tool] ٩(๑❛ᴗ❛๑)۶ reflecting...
+⚠️  API call failed (attempt 1/3): APIStatusError [HTTP 402]
+   🔌 Provider: deepseek  Model: deepseek-v4-flash
+   🌐 Endpoint: https://api.deepseek.com/v1
+   📝 Error: HTTP 402: Insufficient Balance
+   📋 Details: {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}
+   ⏱️  Elapsed: 1.43s  Context: 2 msgs, ~6,115 tokens
+❌ Non-retryable error (HTTP 402): HTTP 402: Insufficient Balance
+❌ Non-retryable client error (HTTP 402). Aborting.
+   🔌 Provider: deepseek  Model: deepseek-v4-flash
+   🌐 Endpoint: https://api.deepseek.com/v1
+   💡 DeepSeek reported that billing, credits, or account entitlement is exhausted for deepseek-v4-flash.
+   💡 Add credits or update billing with that provider, then retry.
+   💡 DeepSeek billing: https://platform.deepseek.com/top_up
+   💡 You can switch providers temporarily with /model <model> --provider <provider>.
+⚠ Auxiliary title generation failed: HTTP 402: Insufficient Balance
+⚠️  API call failed (attempt 1/3): APIStatusError [HTTP 402]
+   🔌 Provider: deepseek  Model: deepseek-v4-flash
+   🌐 Endpoint: https://api.deepseek.com/v1
+   📝 Error: HTTP 402: Insufficient Balance
+   📋 Details: {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}
+   ⏱️  Elapsed: 1.38s  Context: 2 msgs, ~6,115 tokens
+❌ Non-retryable error (HTTP 402): HTTP 402: Insufficient Balance
+❌ Non-retryable client error (HTTP 402). Aborting.
+   🔌 Provider: deepseek  Model: deepseek-v4-flash
+   🌐 Endpoint: https://api.deepseek.com/v1
+   💡 DeepSeek reported that billing, credits, or account entitlement is exhausted for deepseek-v4-flash.
+   💡 Add credits or update billing with that provider, then retry.
+   💡 DeepSeek billing: https://platform.deepseek.com/top_up
+   💡 You can switch providers temporarily with /model <model> --provider <provider>.
+⚠ Auxiliary title generation failed: HTTP 402: Insufficient Balance
