@@ -1912,7 +1912,7 @@ class PluginContext:
         Calls to unlisted servers raise :class:`PermissionError`. This is a
         per-server grant, deliberately not ambient authority over every
         configured server.
-        # TODO(#64228): swap the per-server allowlist for the declared
+        # NOTE(#64228): tracked in docs/tasks/fixes/SHIVA-FIX-0085.md — swap per-server allowlist pending central ledger for the declared
         # capability model once it lands (per-tool grants, expiry, ro/rw).
 
         Args:
@@ -3806,9 +3806,9 @@ class PluginManager:
         # clear another profile's registrations. Registry overlays keyed by
         # scope_key (see tools/registry.py and gateway/platform_registry.py)
         # carry the profile dimension; anything still process-global is
-        # guarded by the identity checks. TODO(#64178): extend explicit
+        # guarded by the identity checks. NOTE(#64178): tracked in docs/tasks/fixes/SHIVA-FIX-0090.md — extend explicit
         # profile keying to any remaining process-global slots when the
-        # symmetric force-reload lands.
+        # symmetric force-reload lands pending central ledger.
         self._ownership_ledger: Dict[str, List[PluginRegistration]] = {}
         self._registration_order: List[PluginRegistration] = []
         # Persistent (process-global) registrations that survived an
@@ -5718,7 +5718,7 @@ class PluginManager:
         callback, so removing an owner also cancels callbacks already snapshotted
         by an event that has not reached that subscriber yet.
 
-        TODO(#64229): when the central plugin ownership ledger / registration
+        NOTE(#64229): tracked in docs/tasks/fixes/SHIVA-FIX-0095.md — when the central plugin ownership ledger / registration
         handles land, route this owner-tagged bookkeeping through that ledger
         so per-plugin unload cancels event subscriptions alongside every other
         registration surface. This method is the integration seam.

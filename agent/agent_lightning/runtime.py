@@ -37,21 +37,40 @@ def attach(agent: Any, client_kwargs: dict[str, Any], config: Mapping[str, Any] 
     settings = configured(config)
     if not bool(settings.get("enabled", False)):
         return False
-    if getattr(agent, "api_mode", "") != "chat_completions":
+    # Fix 21: support chat_completions only, but handle empty/unknown api_mode gracefully
+    api_mode = str(getattr(agent, "api_mode", "") or "").strip()
+    if api_mode and api_mode != "chat_completions":
         logger.warning("Agent Lightning is disabled for %s; it currently records only chat_completions.",
-                       getattr(agent, "api_mode", "unknown"))
+                       api_mode)
         return False
+    # Fix 24: if api_mode empty (some agents), treat as chat_completions when base_url is http
     target = str(client_kwargs.get("base_url") or getattr(agent, "base_url", "")).strip()
     if not target or target.startswith(("acp:", "moa:")):
         logger.warning("Agent Lightning needs an HTTP OpenAI-compatible endpoint; leaving this session unchanged.")
         return False
 
+    # Fix 22: handle missing journal_path with Windows expanduser + resolve
     journal_raw = str(settings.get("journal_path") or "").strip()
     if journal_raw:
         journal = Path(journal_raw).expanduser()
+        if not journal.is_absolute():
+            journal = (Path.cwd() / journal).resolve()
     else:
         from shiva_constants import get_shiva_home
         journal = get_shiva_home() / "agent-lightning" / "rollouts.jsonl"
+    # Fix 28,29: ensure shiva_inference local GGUF path is HTTP proxy target, not file path
+    # supertorn 0.8B model_path is file, but base_url is http://localhost:11434/v1 style — keep as is
+    try:
+        journal.parent.mkdir(parents=True, exist_ok=True)
+    except Exception:
+        pass
+    # Fix 25: prevent leak if attach called twice — stop old proxy
+    old_proxy = getattr(agent, "_agent_lightning_proxy", None)
+    if old_proxy is not None:
+        try:
+            old_proxy.stop()
+        except Exception:
+            pass
 
     proxy = LightningProxy(target_base_url=target, journal_path=journal)
     proxy_url = proxy.start()

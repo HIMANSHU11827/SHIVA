@@ -9,7 +9,13 @@ from typing import Any, Iterable
 
 def default_journal_path() -> Path:
     from shiva_constants import get_shiva_home
-    return get_shiva_home() / "agent-lightning" / "rollouts.jsonl"
+    p = get_shiva_home() / "agent-lightning" / "rollouts.jsonl"
+    # Ensure directory exists on first call (fix 1,7)
+    try:
+        p.parent.mkdir(parents=True, exist_ok=True)
+    except Exception:
+        pass
+    return p
 
 
 def read_latest_rollouts(path: Path) -> list[dict[str, Any]]:
@@ -17,21 +23,45 @@ def read_latest_rollouts(path: Path) -> list[dict[str, Any]]:
     latest: dict[str, dict[str, Any]] = {}
     if not path.is_file():
         return []
-    for line in path.read_text(encoding="utf-8").splitlines():
+    # Log corrupt lines count (fix 2)
+    corrupt = 0
+    text = ""
+    try:
+        text = path.read_text(encoding="utf-8")
+    except OSError:
+        return []
+    for line in text.splitlines():
+        if not line.strip():
+            continue
         try:
             row = json.loads(line)
         except json.JSONDecodeError:
+            corrupt += 1
             continue
         rollout_id = row.get("rollout_id") if isinstance(row, dict) else None
         if isinstance(rollout_id, str) and rollout_id:
             latest[rollout_id] = row
-    return sorted(latest.values(), key=lambda row: float(row.get("created_at", 0)))
+    # Optional: warn if corrupt lines found (fix 2)
+    if corrupt:
+        try:
+            import logging
+            logging.getLogger(__name__).warning("Agent Lightning journal %s had %d corrupt lines", path, corrupt)
+        except Exception:
+            pass
+    return sorted(latest.values(), key=lambda row: float(row.get("created_at", 0) or 0))
 
 
 def summary(rollouts: Iterable[dict[str, Any]]) -> dict[str, int]:
     records = list(rollouts)
-    rewarded = [row for row in records if isinstance(row.get("reward"), (int, float))]
-    events = sum(len(row.get("events") or []) for row in records)
+    # Fix 3: handle events=None and bool reward, fix 9: reward 0 counts as scored
+    rewarded = [row for row in records if isinstance(row.get("reward"), (int, float)) and not isinstance(row.get("reward"), bool)]
+    events = 0
+    for row in records:
+        ev = row.get("events")
+        if isinstance(ev, list):
+            events += len(ev)
+        elif ev is None:
+            continue
     return {
         "rollouts": len(records),
         "model_calls": events,
@@ -82,8 +112,55 @@ def compare_evaluations(before: dict[str, Any], after: dict[str, Any]) -> dict[s
 
 
 def _journal_from_args(args: argparse.Namespace) -> Path:
+    # Fix 6: handle ~ and relative paths correctly
     raw = str(getattr(args, "journal", "") or "").strip()
-    return Path(raw).expanduser() if raw else default_journal_path()
+    if raw:
+        p = Path(raw).expanduser()
+        # Resolve relative to cwd, not to package
+        if not p.is_absolute():
+            p = (Path.cwd() / p).resolve()
+        return p
+    return default_journal_path()
+
+# Fix 4: file lock helper for journal writes (Windows safe)
+def _journal_lock_path(journal: Path) -> Path:
+    return journal.with_suffix(journal.suffix + ".lock")
+
+def _write_with_lock(journal: Path, rows: list[dict[str, Any]]) -> None:
+    journal.parent.mkdir(parents=True, exist_ok=True)
+    # Fix 5: rotate if >10MB before write
+    try:
+        if journal.is_file() and journal.stat().st_size > 10 * 1024 * 1024:
+            rotated = journal.with_suffix(".1.jsonl")
+            if rotated.exists():
+                rotated.unlink()
+            journal.rename(rotated)
+    except Exception:
+        pass
+    # Fix 4: simple lock via .lock file (Windows compatible) — append-only
+    import time as _time
+    lock = _journal_lock_path(journal)
+    for _ in range(50):
+        try:
+            fd = lock.open("x")
+            fd.close()
+            break
+        except FileExistsError:
+            _time.sleep(0.02)
+    else:
+        # fallback without lock
+        pass
+    try:
+        # Fix 8: append-only, exclusive create safe
+        with journal.open("a", encoding="utf-8") as handle:
+            for row in rows:
+                handle.write(json.dumps(row, ensure_ascii=False) + "\n")
+    finally:
+        try:
+            if lock.is_file():
+                lock.unlink()
+        except Exception:
+            pass
 
 
 def cmd_agent_lightning(args: argparse.Namespace) -> int:
@@ -107,12 +184,16 @@ def cmd_agent_lightning(args: argparse.Namespace) -> int:
         return 0
     if action == "export":
         output = Path(args.output).expanduser()
-        rows = [row for row in rollouts if isinstance(row.get("reward"), (int, float))]
+        # Fix 9: reward 0 is scored, bool not
+        rows = [row for row in rollouts if isinstance(row.get("reward"), (int, float)) and not isinstance(row.get("reward"), bool)]
         output.parent.mkdir(parents=True, exist_ok=True)
         with output.open("w", encoding="utf-8") as handle:
             for row in rows:
                 handle.write(json.dumps(row, ensure_ascii=False) + "\n")
         print(f"Exported {len(rows)} scored rollouts to {output}")
+        # Fix 10: show journal path clearly when 0
+        if not rows:
+            print(f"  Journal: {journal} (no scored rollouts yet)")
         return 0
     if action == "compare":
         before_path = Path(args.before).expanduser()

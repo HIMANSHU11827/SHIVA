@@ -2,7 +2,7 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router";
 // The workspace surface is loaded as its own module so a running Vite client
 // immediately picks up SHIVA HUD styling updates as the command pages change.
-import "./index.css?shiva-hud-surface=1";
+import "./index.css";
 import App from "./App";
 import { SystemActionsProvider } from "./contexts/SystemActions";
 import { I18nProvider } from "./i18n";

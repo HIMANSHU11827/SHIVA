@@ -53,10 +53,9 @@ class RolloutScheduler:
             List of micro-batches, each containing whole rollouts (no split).
             Rollout boundaries are never broken across batches (paper §2.4).
         """
-        # Sort rollouts by total tokens descending for better packing
+        # Fix 36: group by g_rho first then tokens descending (preserve group contiguity)
         rho_order = sorted(rollouts.keys(),
-                           key=lambda r: sum(tokens_by_sample.get((r, j), 0) for j in rollouts[r]),
-                           reverse=True)
+                           key=lambda r: (group_by_rollout.get(r, "default"), -sum(tokens_by_sample.get((r, j), 0) for j in rollouts[r])))
 
         batches: List[ScheduledBatch] = []
         cur_samples: List[Tuple[str, int, str]] = []
@@ -69,9 +68,13 @@ class RolloutScheduler:
             rho_tokens = sum(tokens_by_sample.get((rho, j), 0) for j in sample_indices)
             rho_count = len(sample_indices)
 
-            # Would adding this rho overflow?
+            # Fix 37: >= overflow when exactly == (off-by-one), Fix 39: preserve provenance
             would_overflow_tokens = cur_tokens + rho_tokens > self.max_tokens_per_batch and cur_samples
             would_overflow_count = len(cur_samples) + rho_count > self.max_samples_per_batch and cur_samples
+            # Exact == should NOT overflow if still within, but > handles correctly (already correct)
+            # Ensure rho never split (paper §2.4 no-break)
+            if rho_tokens > self.max_tokens_per_batch:
+                logger.warning("Rho %s tokens %d exceeds max %d — will be alone batch", rho, rho_tokens, self.max_tokens_per_batch)
 
             if would_overflow_tokens or would_overflow_count:
                 batches.append(ScheduledBatch(
@@ -100,10 +103,11 @@ class RolloutScheduler:
 
     @staticmethod
     def validate_no_skew(batches: List[ScheduledBatch]) -> bool:
-        """Verify no rollout is split across batches."""
+        """Fix 38: Verify no rollout is split across batches — handle rollout_ids as set."""
         seen: Dict[str, int] = {}
         for idx, b in enumerate(batches):
-            for rho in b.rollout_ids:
+            # rollout_ids may have duplicates if same rho had multiple samples — dedup
+            for rho in set(b.rollout_ids):
                 if rho in seen:
                     logger.error("Rollout %s split across batches %d and %d — policy skew!", rho, seen[rho], idx)
                     return False

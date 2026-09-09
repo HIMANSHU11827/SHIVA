@@ -212,3 +212,28 @@ native/fts5_cjk/*.so
 # interrupted; consumed by launch-time recovery. Never commit it (was tracked
 # by accident via 3a69e34702, removed in the #72002 salvage).
 .lazy-refresh-incomplete
+
+# SHIVA inference temp artifacts — local model/cache files that must never be committed
+# (Fix SHIVA-FIX-0076: .shiva_inference temp demo.gguf left in repo)
+.shiva_inference_*/
+.shiva-inference-*/
+.shiva_inference_pytest_*/
+demo.gguf
+llama-server.exe
+vision.gguf
+
+# Large local models - not pushed to GitHub (too big >100MB)
+models/supertorn/*.gguf
+*.gguf
+
+
+# Runtime logs - never push
+*.out.log
+*.err.log
+dash*.log
+dashboard*.log
+gateway*.log
+shiva-dashboard*.log
+web-ui-dev*.log
+preview-*.log
+

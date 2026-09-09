@@ -4,6 +4,9 @@ Import-safe module with no dependencies — can be imported from anywhere
 without risk of circular imports.
 """
 
+# SHIVA_HOME migrated from legacy HERMES_HOME (HERMES_HOME kept as compat fallback); SHIVA_HOME is canonical.
+# get_shiva_home() precedence: SHIVA_HOME env var -> config -> platform default (see get_shiva_home() docstring).
+
 import os
 import shutil
 import stat

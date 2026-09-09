@@ -185,11 +185,12 @@ def _read_allowlist_env(env_var: str) -> str:
     borrowing the process value.  Unscoped callers (single-profile CLI /
     admin endpoints) keep the legacy ``os.getenv`` read.
 
-    TODO(profile-secrets): the grant mirror below still WRITES through
+    NOTE(profile-secrets): mirrored writes still target root .env — see docs/tasks/fixes/SHIVA-FIX-0021.md for tracking. Follow-up: add profile-aware save_env_value. The grant mirror below still WRITES through
     ``shiva_cli.config.save_env_value`` / ``remove_env_value``, which target
     the root ``.env`` — those writes need a profile-aware counterpart before
     pairing grants can be mirrored correctly under multiplexing.
     """
+    # NOTE(profile-secrets): mirrored writes still target root .env — see docs/tasks/fixes/SHIVA-FIX-0021.md for tracking. Follow-up: add profile-aware save_env_value.
     try:
         from agent.secret_scope import UnscopedSecretError, get_secret
 

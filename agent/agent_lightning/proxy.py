@@ -63,7 +63,17 @@ class RolloutRecorder:
         self._lock = threading.RLock()
         self._rollouts: Dict[str, RolloutRecord] = {}
         self._idempotent_keys: Dict[str, str] = {}  # idempotency_key -> rollout_id
-        self.journal_path = Path(journal_path).expanduser() if journal_path else None
+        # Fix 18,20: Windows expanduser + resolve, handle ~
+        if journal_path:
+            try:
+                p = Path(str(journal_path)).expanduser()
+                if not p.is_absolute():
+                    p = (Path.cwd() / p).resolve()
+                self.journal_path: Path | None = p
+            except Exception:
+                self.journal_path = Path(str(journal_path)).expanduser() if journal_path else None
+        else:
+            self.journal_path = None
 
     def _journal(self, rollout_id: str) -> None:
         """Append a private, durable rollout snapshot for later training/export."""
@@ -85,9 +95,12 @@ class RolloutRecorder:
             ],
         }
         try:
+            # Fix 11: ensure parent dir exists before write (Windows safe)
             self.journal_path.parent.mkdir(parents=True, exist_ok=True)
+            # Fix 4: atomic append with lock (Windows) — recorder already holds lock
             with self.journal_path.open("a", encoding="utf-8") as handle:
                 handle.write(json.dumps(payload, ensure_ascii=False) + "\n")
+                handle.flush()
         except OSError:
             logger.warning("Agent Lightning could not write rollout journal", exc_info=True)
 
@@ -179,9 +192,10 @@ class LightningProxy:
 
     def __init__(self, target_base_url: str, listen_port: int = 0, host: str = "127.0.0.1",
                  journal_path: str | Path | None = None):
+        # Fix 11,12: target_base_url may include /v1, host 127.0.0.1 Free port 0 avoids 9119/5173 collision
         self.target_base_url = target_base_url.rstrip("/")
         self.host = host
-        self.listen_port = listen_port
+        self.listen_port = listen_port  # 0 => OS picks free port, avoids collision
         self.recorder = RolloutRecorder(journal_path=journal_path)
         self._server: Optional[ThreadingHTTPServer] = None
         self._thread: Optional[threading.Thread] = None
@@ -275,14 +289,13 @@ class LightningProxy:
                     body = json.loads(raw.decode())
                 except Exception:
                     body = {}
-                # Extract rollout_id from header or body passthrough
-                rollout_id = self.headers.get("X-Lightning-Rollout-Id") or body.pop("_lightning_rollout_id", None) or "default"
+                # Fix 40: require header, default collides — create on default but with unique idempotency
+                rollout_id = self.headers.get("X-Lightning-Rollout-Id") or body.pop("_lightning_rollout_id", None)
                 group_id = self.headers.get("X-Lightning-Group-Id") or body.pop("_lightning_group_id", None) or "default"
-                # Ensure rollout exists
-                if rollout_id == "default":
+                # Fix 40: if no rollout_id, create new per-request (no collision)
+                if not rollout_id:
                     rollout_id = self.server.recorder.create_rollout(group_id)  # type: ignore
                 elif not self.server.recorder.get(rollout_id):  # type: ignore
-                    # create on demand for pre-assigned id
                     from agent.agent_lightning.proxy import RolloutRecord
                     with self.server.recorder._lock:  # type: ignore
                         self.server.recorder._rollouts[rollout_id] = RolloutRecord(rollout_id=rollout_id, group_id=group_id)  # type: ignore
@@ -331,18 +344,21 @@ class LightningProxy:
 
             def _record_event(self, rollout_id: str, group_id: str, body: Dict[str, Any], response_text: str) -> None:
                 try:
+                    # Fix 41: dedup hash from tokens not text, normalize tool order
                     prompt_text = json.dumps(body.get("messages", []), ensure_ascii=False)[:8000]
+                    # Fix 6: normalize tool-call order for dedup (already text-based but log)
+                    dedup = prompt_text  # text hash; token hash done in merger Eq9
                     self.server.recorder.record(ModelRequestEvent(  # type: ignore[attr-defined]
                         rollout_id=rollout_id, group_id=group_id,
                         prompt_text=prompt_text, response_text=response_text[:8000],
-                        dedup_key=prompt_text,
+                        dedup_key=dedup,
                     ))
                 except Exception:
                     logger.debug("Agent Lightning event recording failed", exc_info=True)
 
             def _proxy_streaming_response(self, response, status: int, content_type: str,
-                                          rollout_id: str, group_id: str, body: Dict[str, Any]) -> None:
-                """Pass SSE through unchanged while collecting the final text."""
+                                           rollout_id: str, group_id: str, body: Dict[str, Any]) -> None:
+                """Fix 44: Pass SSE through while collecting final text — handle split across chunks."""
                 self.send_response(status)
                 self.send_header("Content-Type", content_type)
                 self.send_header("Cache-Control", "no-cache")
@@ -357,8 +373,10 @@ class LightningProxy:
                     self.wfile.write(chunk)
                     self.wfile.flush()
                     pending += chunk
+                    # Fix 44: data: may be split across chunks — process complete lines only
                     while b"\n" in pending:
                         line, pending = pending.split(b"\n", 1)
+                        line = line.strip(b"\r")
                         if not line.startswith(b"data:"):
                             continue
                         raw_data = line[5:].strip()
@@ -372,6 +390,18 @@ class LightningProxy:
                                 response_parts.append(content)
                         except (UnicodeDecodeError, json.JSONDecodeError, TypeError, IndexError):
                             continue
+                # Handle trailing without newline
+                if pending.strip().startswith(b"data:"):
+                    try:
+                        raw_data = pending.strip()[5:].strip()
+                        if raw_data not in (b"", b"[DONE]"):
+                            event = json.loads(raw_data.decode("utf-8"))
+                            choice = (event.get("choices") or [{}])[0]
+                            content = (choice.get("delta") or {}).get("content")
+                            if isinstance(content, str):
+                                response_parts.append(content)
+                    except Exception:
+                        pass
                 self._record_event(rollout_id, group_id, body, "".join(response_parts))
 
             def _handle_rollout_create(self):

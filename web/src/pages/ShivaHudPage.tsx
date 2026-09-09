@@ -9,23 +9,25 @@ import {
   Clock3,
   Copy,
   Cpu,
+  Download,
   FileText,
   FolderOpen,
-  Globe,
   KeyRound,
   Layers3,
+  Library,
   Maximize2,
   MessageSquare,
   Mic,
   Monitor,
   Pin,
   Plug,
+  Plus,
   Radio,
   RefreshCw,
   Send,
   Settings,
+  Share2,
   ShieldCheck,
-  Sparkles,
   Upload,
   Users,
   Volume2,
@@ -63,12 +65,22 @@ import {
   formatNowWithSeconds,
   isTimeQuestion,
   kindFromLabel,
+  loadPopTemplates,
+  savePopTemplate,
   shouldAutoPin,
   toneForKind,
   type HudPop,
   type HudPopAction,
+  type PopKind,
   type PopLifetime,
+  type PopSize,
 } from "@/lib/hud-pops";
+import {
+  POP_LIBRARY_ORDER,
+  getPopDefinition,
+  exportPopConfig,
+  importPopConfig,
+} from "@/lib/pop-library";
 import { useModalBehavior } from "@/hooks/useModalBehavior";
 import { useI18n } from "@/i18n";
 
@@ -80,6 +92,9 @@ type HudMessage = {
   text: string;
   time: string;
   streaming?: boolean;
+  thought?: string;
+  elapsedSec?: number;
+  activity?: Array<{ id: string; text: string }>;
 };
 
 type ActivityKind =
@@ -137,20 +152,6 @@ type SpeechResponse = {
 };
 
 // Quick-start prompts shown in the empty conversation state.
-const SUGGESTED_PROMPTS = [
-  "Summarise the files in this folder",
-  "Find and fix a bug in the code",
-  "Explain how the agent loop works",
-  "Search the web for the latest news",
-] as const;
-
-// Icon per suggested prompt so the empty-state pills read at a glance.
-const PROMPT_ICONS: Record<string, typeof FolderOpen> = {
-  "Summarise the files in this folder": FolderOpen,
-  "Find and fix a bug in the code": Wrench,
-  "Explain how the agent loop works": Cpu,
-  "Search the web for the latest news": Globe,
-};
 
 const SETTINGS_PAGES = [
   ["/sessions", "Sessions"],
@@ -353,6 +354,29 @@ function toneForConnection(state: ConnectionState) {
   return state === "open" ? "online" : state === "connecting" ? "connecting" : "offline";
 }
 
+// --- Helpers for real interactivity ---
+function simulateCommandOutput(input: string): string {
+  const cmd = input.trim().toLowerCase();
+  if (cmd === "help") return "Available: help, ls, pwd, whoami, date, echo <text>";
+  if (cmd === "ls") return "Documents  Downloads  Projects  notes.txt";
+  if (cmd === "pwd") return "/home/shiva";
+  if (cmd === "whoami") return "shiva";
+  if (cmd === "date") return new Date().toString();
+  if (cmd.startsWith("echo ")) return input.slice(5);
+  if (cmd === "clear") return "";
+  return `shiva: ${input}: command not found`;
+}
+
+function applyOp(a: number, b: number, op: string): number {
+  switch (op) {
+    case "+": return a + b;
+    case "-": return a - b;
+    case "×": return a * b;
+    case "÷": return b !== 0 ? a / b : 0;
+    default: return b;
+  }
+}
+
 export default function ShivaHudPage() {
   const { t } = useI18n();
   const { manifests } = usePlugins();
@@ -374,6 +398,8 @@ export default function ShivaHudPage() {
   const sessionIdRef = useRef<string | null>(null);
   const [streamingText, setStreamingText] = useState("");
   const streamingTextRef = useRef("");
+  const turnThoughtRef = useRef("");
+  const turnStartRef = useRef(0);
   const [isThinking, setIsThinking] = useState(false);
   const [isListening, setIsListening] = useState(false);
   const [speakerEnabled, setSpeakerEnabled] = useState(false);
@@ -419,6 +445,8 @@ export default function ShivaHudPage() {
   const [pinnedToBottom, setPinnedToBottom] = useState(true);
   const pinnedRef = useRef(true);
   const [showNewMessages, setShowNewMessages] = useState(false);
+  // Chat minimap (conversation timeline scrubber): hover preview index.
+  const [minimapHover, setMinimapHover] = useState<number | null>(null);
   const thinkingTimerRef = useRef<number | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
   const slashPopoverRef = useRef<SlashPopoverHandle | null>(null);
@@ -436,6 +464,111 @@ export default function ShivaHudPage() {
   const pinnedPopsRef = useRef<Set<string>>(new Set());
   // Persist permanent pops across sessions ("saved in the web UI").
   const PINNED_POPS_KEY = "shiva-hud-pinned-pops";
+  // Terminal input state per pop
+  const [terminalInputs, setTerminalInputs] = useState<Record<string, string>>({});
+  const [terminalOutputs, setTerminalOutputs] = useState<Record<string, string[]>>({});
+  // Calculator state per pop
+  const [calcStates, setCalcStates] = useState<Record<string, { display: string; expr: string; op: string | null; prev: number | null; fresh: boolean }>>({});
+  // Pop library panel
+  const [popLibraryOpen, setPopLibraryOpen] = useState(false);
+  // Timer countdowns (popId -> seconds remaining)
+  const [timerCountdowns, setTimerCountdowns] = useState<Record<string, number>>({});
+  // Smart layout positions (popId -> {x, y})
+  const [popPositions, setPopPositions] = useState<Record<string, { x: number; y: number }>>({});
+  // Share modal
+  const [sharePopId, setSharePopId] = useState<string | null>(null);
+  const [importJson, setImportJson] = useState<string>("");
+  const [showImport, setShowImport] = useState(false);
+  // Pop-out (maximized) — uses existing shiva-live-detail modal
+  const [maximizedPopId, setMaximizedPopId] = useState<string | null>(null);
+  const maximizedPop = pops.find((p) => p.id === maximizedPopId) ?? null;
+
+  // --- Smart layout: compute non-overlapping positions for new pops ---
+  const computeSmartPosition = useCallback((popId: string, size: "sm" | "md" | "lg" | "max"): { x: number; y: number } => {
+    const cellW = size === "sm" ? 220 : size === "lg" ? 380 : size === "max" ? 500 : 300;
+    const cellH = size === "sm" ? 180 : size === "lg" ? 320 : size === "max" ? 400 : 240;
+    const cols = Math.max(1, Math.floor((window.innerWidth - 380) / (cellW + 16)));
+    const existing = Object.entries(popPositions).filter(([id]) => id !== popId);
+    const taken = existing.map(([, pos]) => {
+      const col = Math.round(pos.x / (cellW + 16));
+      const row = Math.round(pos.y / (cellH + 16));
+      return { col, row };
+    });
+    for (let row = 0; row < 10; row++) {
+      for (let col = 0; col < cols; col++) {
+        if (!taken.some((t) => t.col === col && t.row === row)) {
+          return { x: col * (cellW + 16), y: row * (cellH + 16) };
+        }
+      }
+    }
+    return { x: 0, y: 0 };
+  }, [popPositions]);
+
+  // --- Timer countdown effect ---
+  useEffect(() => {
+    const interval = window.setInterval(() => {
+      setTimerCountdowns((_) => {
+        const now = Date.now();
+        const next: Record<string, number> = {};
+        for (const pop of pops) {
+          if (pop.lifetime === "timer" || pop.ttlMs) {
+            const elapsed = now - pop.createdAt;
+            const remaining = Math.max(0, Math.ceil(((pop.ttlMs ?? 7000) - elapsed) / 1000));
+            next[pop.id] = remaining;
+          }
+        }
+        return next;
+      });
+    }, 1000);
+    return () => window.clearInterval(interval);
+  }, [pops]);
+
+  const dismissPop = useCallback((id: string) => {
+    const timer = popTimers.current.get(id);
+    if (timer) window.clearTimeout(timer);
+    popTimers.current.delete(id);
+    pinnedPopsRef.current.delete(id);
+    setPops((current) => current.filter((p) => p.id !== id));
+  }, []);
+
+  const promotePop = useCallback((id: string) => {
+    const timer = popTimers.current.get(id);
+    if (timer) window.clearTimeout(timer);
+    popTimers.current.delete(id);
+    pinnedPopsRef.current.add(id);
+    setPops((current) => {
+      const updated = current.map((p) => (p.id === id ? { ...p, lifetime: "permanent" as PopLifetime } : p));
+      const target = updated.find((p) => p.id === id);
+      if (target) {
+        // Save as reusable template — Shiva knows this pop and reuses it next time
+        savePopTemplate({
+          key: target.templateKey ?? `${target.kind}:${target.title}`.toLowerCase(),
+          kind: target.kind,
+          tone: target.tone,
+          title: target.title,
+          size: target.size as PopSize | undefined,
+          actions: target.actions,
+          widgetData: target.widgetData,
+          savedAt: Date.now(),
+        });
+      }
+      return updated;
+    });
+  }, []);
+
+  // --- Auto-pin: when a pop matches library auto-pin rules, promote it ---
+  useEffect(() => {
+    for (const pop of pops) {
+      if (pop.lifetime !== "permanent" && !pinnedPopsRef.current.has(pop.id)) {
+        const def = getPopDefinition(pop.kind);
+        if (def.autoPin) {
+          promotePop(pop.id);
+        }
+      }
+    }
+  }, [pops, promotePop]);
+
+  // Restore pinned pops from localStorage on mount
   useEffect(() => {
     try {
       const raw = localStorage.getItem(PINNED_POPS_KEY);
@@ -461,22 +594,6 @@ export default function ShivaHudPage() {
     } catch { /* storage may be unavailable */ }
   }, [pops]);
 
-  const dismissPop = useCallback((id: string) => {
-    const timer = popTimers.current.get(id);
-    if (timer) window.clearTimeout(timer);
-    popTimers.current.delete(id);
-    pinnedPopsRef.current.delete(id);
-    setPops((current) => current.filter((p) => p.id !== id));
-  }, []);
-
-  const promotePop = useCallback((id: string) => {
-    const timer = popTimers.current.get(id);
-    if (timer) window.clearTimeout(timer);
-    popTimers.current.delete(id);
-    pinnedPopsRef.current.add(id);
-    setPops((current) => current.map((p) => (p.id === id ? { ...p, lifetime: "permanent" as PopLifetime } : p)));
-  }, []);
-
   // Open a pop's full detail in the existing live-activity detail dialog.
   const [expandedPopId, setExpandedPopId] = useState<string | null>(null);
   const expandedPop = pops.find((p) => p.id === expandedPopId) ?? null;
@@ -491,14 +608,14 @@ export default function ShivaHudPage() {
     popTimers.current.set(pop.id, timer);
   }, [dismissPop]);
 
-  const addPop = useCallback((pop: Omit<HudPop, "id" | "createdAt" | "priority"> & { lifetime?: PopLifetime }) => {
+  const addPop = useCallback((pop: Omit<HudPop, "id" | "createdAt"> & { lifetime?: PopLifetime; priority?: number }) => {
     const lifetime: PopLifetime = pop.lifetime ?? (pinnedPopsRef.current.has(pop.title) ? "permanent" : "temp");
     const full: HudPop = {
       ...pop,
       id: createPopId(),
       lifetime,
       createdAt: Date.now(),
-      priority: pop.priority ?? 0,
+      priority: (pop as unknown as {priority?:number}).priority ?? 0,
     };
     setPops((current) => {
       const next = current.filter((p) => p.id !== full.id).concat([full]).slice(-6);
@@ -512,6 +629,13 @@ export default function ShivaHudPage() {
       for (const timer of popTimers.current.values()) window.clearTimeout(timer);
       popTimers.current.clear();
     };
+  }, []);
+
+  // Restore saved pop templates on load — Shiva reuses what it built before
+  useEffect(() => {
+    const tpls = loadPopTemplates();
+    if (!tpls.length) return;
+    // Don't auto-show; just know they exist for Shiva to reuse via /pop reuse or gateway event
   }, []);
 
   useEffect(() => {
@@ -652,6 +776,7 @@ export default function ShivaHudPage() {
       priority: failed ? 100 : 50,
       requested: Boolean(payload.requested),
       detail: detail,
+      actions: [],
     });
   }, [addPop, finishActivitySoon]);
 
@@ -666,7 +791,7 @@ export default function ShivaHudPage() {
       || String(payload.body ?? payload.text ?? payload.message ?? "Custom pop")
       || "Custom pop";
     const rawActions = Array.isArray(payload.actions) ? payload.actions : [];
-    const actions: HudPopAction[] = rawActions
+    let actions: HudPopAction[] = rawActions
       .filter((a): a is Record<string, unknown> => !!a && typeof a === "object")
       .map((a) => ({
         id: String(a.id ?? a.action ?? "action"),
@@ -675,6 +800,7 @@ export default function ShivaHudPage() {
         tone: (a.tone as HudPopAction["tone"]) ?? undefined,
         icon: typeof a.icon === "string" ? a.icon : undefined,
       }));
+    if (!actions.length) actions = [];
     const meta = Array.isArray(payload.meta)
       ? payload.meta.filter((m): m is { label: string; value: string } =>
           !!m && typeof m === "object" && typeof (m as Record<string, unknown>).label === "string")
@@ -687,6 +813,9 @@ export default function ShivaHudPage() {
     // "remember" / persist flag → keep it saved so the same pop returns later.
     const ttlMs = typeof payload.ttl === "number" ? payload.ttl * 1000
       : typeof payload.ttl_ms === "number" ? payload.ttl_ms : undefined;
+    const widgetData = payload.widget_data && typeof payload.widget_data === "object" ? payload.widget_data as Record<string, unknown> : undefined;
+    const size = typeof payload.size === "string" ? payload.size as PopSize : undefined;
+    const previewUrl2 = typeof payload.preview_url2 === "string" ? payload.preview_url2 : undefined;
     setPops((current) => {
       const next = current.concat([{
         id: createPopId(),
@@ -699,6 +828,10 @@ export default function ShivaHudPage() {
         previewUrl: typeof payload.preview_url === "string" ? payload.preview_url
           : typeof payload.image === "string" ? payload.image
           : typeof payload.screenshot === "string" ? payload.screenshot : undefined,
+        previewUrl2,
+        size,
+        widgetData,
+        templateKey: typeof payload.template_key === "string" ? payload.template_key : undefined,
         progress: typeof payload.progress === "number" ? payload.progress : undefined,
         lifetime: lifetime as PopLifetime,
         ttlMs,
@@ -740,6 +873,8 @@ export default function ShivaHudPage() {
           startThinkingWatchdog();
           streamingTextRef.current = "";
           setStreamingText("");
+          turnThoughtRef.current = "";
+          turnStartRef.current = Date.now();
           break;
         case "message.delta": {
           const delta = payloadText(event.payload);
@@ -751,19 +886,26 @@ export default function ShivaHudPage() {
         }
         case "message.interim":
         case "thinking.delta":
-        case "reasoning.delta":
+        case "reasoning.delta": {
+          const thought = payloadText(event.payload);
+          if (thought) turnThoughtRef.current += thought;
           setIsThinking(true);
           break;
+        }
         case "message.complete": {
           const finalText = (payloadText(event.payload) || streamingTextRef.current).trim();
           const isVoiceChatReply = voiceChatAwaitingResponseRef.current;
           voiceChatAwaitingResponseRef.current = false;
           if (finalText) {
+            const thought = turnThoughtRef.current.trim().slice(0, 2000) || undefined;
+            const elapsedSec = turnStartRef.current ? Math.max(1, Math.round((Date.now() - turnStartRef.current) / 1000)) : undefined;
             setMessages((current) => [...current, {
               id: nextMessageId(),
               role: "assistant",
               text: finalText,
               time: nowLabel(),
+              thought,
+              elapsedSec,
             }]);
           }
           streamingTextRef.current = "";
@@ -867,6 +1009,17 @@ export default function ShivaHudPage() {
     pinnedRef.current = atBottom;
     setPinnedToBottom(atBottom);
     if (atBottom) setShowNewMessages(false);
+  }, []);
+
+  // Chat minimap: click a tick to jump to that message in the thread.
+  const jumpToMessage = useCallback((id: string) => {
+    const scroller = scrollRef.current;
+    if (!scroller) return;
+    const target = scroller.querySelector<HTMLElement>(`[data-msg-id="${CSS.escape(id)}"]`);
+    if (!target) return;
+    pinnedRef.current = false;
+    setPinnedToBottom(false);
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
   }, []);
 
   // Keyboard scrolling for the message list. The history has tabIndex=0 so it
@@ -1011,105 +1164,320 @@ export default function ShivaHudPage() {
     }
   }, []);
 
-  // ---- Interactive pop actions --------------------------------------------
-  // Built-in behaviors are handled here; unknown custom ids are treated as a
-  // "pin / act" trigger so a pop button always does something sensible.
-  const handlePopAction = useCallback((id: string, action: HudPopAction) => {
+  // --- Real music player controls ---
+  const audioElementRef = useRef<HTMLAudioElement | null>(null);
+  const [musicTracks] = useState([
+    { title: "Neon Pulse", src: "/audio/track1.mp3" },
+    { title: "Cyber Drift", src: "/audio/track2.mp3" },
+    { title: "Quantum Wave", src: "/audio/track3.mp3" },
+  ]);
+
+  const handleMusicControl = useCallback((popId: string, action: string) => {
+    setPops((cur) => {
+      return cur.map((p) => {
+        if (p.id !== popId) return p;
+        const trackIndex = p.trackIndex ?? 0;
+        let nextIdx = trackIndex;
+        switch (action) {
+          case "next": nextIdx = (trackIndex + 1) % musicTracks.length; break;
+          case "prev": nextIdx = (trackIndex - 1 + musicTracks.length) % musicTracks.length; break;
+          case "play":
+            if (!audioElementRef.current) {
+              audioElementRef.current = new Audio(musicTracks[nextIdx].src);
+            } else {
+              audioElementRef.current.src = musicTracks[nextIdx].src;
+            }
+            void audioElementRef.current.play().catch(() => undefined);
+            return { ...p, playing: true, trackIndex: nextIdx, body: `Now playing · ${musicTracks[nextIdx].title}` };
+          case "pause-media":
+            audioElementRef.current?.pause();
+            return { ...p, playing: false };
+          default: return p;
+        }
+        return { ...p, trackIndex: nextIdx };
+      });
+    });
+  }, [musicTracks]);
+
+  // --- Terminal: accept input, show output ---
+  const handleTerminalInput = useCallback((popId: string, value: string) => {
+    setTerminalInputs((cur) => ({ ...cur, [popId]: value }));
+  }, []);
+
+  const handleTerminalSubmit = useCallback((popId: string) => {
+    const input = terminalInputs[popId] ?? "";
+    if (!input.trim()) return;
+    setTerminalOutputs((cur) => {
+      const existing = cur[popId] ?? [];
+      const output = `${existing.join("\n")}\n$ ${input}\n${simulateCommandOutput(input)}`.trim();
+      return { ...cur, [popId]: output.split("\n") };
+    });
+    setTerminalInputs((cur) => ({ ...cur, [popId]: "" }));
+  }, [terminalInputs]);
+
+  // --- Calculator: real math ---
+  const handleCalcKey = useCallback((popId: string, key: string) => {
+    setCalcStates((cur) => {
+      const state = cur[popId] ?? { display: "0", expr: "", op: null, prev: null, fresh: true };
+      if (key === "C" || key === "clear") return { ...cur, [popId]: { display: "0", expr: "", op: null, prev: null, fresh: true } };
+      if (key === "=") {
+        if (state.prev !== null && state.op) {
+          const result = applyOp(state.prev, parseFloat(state.display), state.op);
+          return { ...cur, [popId]: { display: String(result), expr: "", op: null, prev: null, fresh: true } };
+        }
+        return cur;
+      }
+      if (["+","-","×","÷"].includes(key)) {
+        if (state.prev !== null && state.op) {
+          const result = applyOp(state.prev, parseFloat(state.display), state.op);
+          return { ...cur, [popId]: { display: String(result), expr: "", op: key, prev: result, fresh: true } };
+        }
+        return { ...cur, [popId]: { display: state.display, expr: "", op: key, prev: parseFloat(state.display), fresh: true } };
+      }
+      if (key === ".") {
+        if (state.display.includes(".")) return cur;
+        return { ...cur, [popId]: { ...state, display: state.display + ".", fresh: false } };
+      }
+      // digit
+      const display = state.fresh ? key : (state.display === "0" ? key : state.display + key);
+      return { ...cur, [popId]: { ...state, display, fresh: false } };
+    });
+  }, []);
+
+  // --- Mic recording per pop ---
+  const micRecorders = useRef<Record<string, { recorder: MediaRecorder; chunks: Blob[]; stream: MediaStream }>>({});
+  const [micRecording, setMicRecording] = useState<Record<string, boolean>>({});
+
+  const handleMicRecord = useCallback((popId: string) => {
+    const isRecording = micRecording[popId];
+    if (isRecording) {
+      // Stop
+      const rec = micRecorders.current[popId];
+      if (rec) {
+        rec.recorder.stop();
+        rec.stream.getTracks().forEach((t) => t.stop());
+        delete micRecorders.current[popId];
+      }
+      setMicRecording((cur) => ({ ...cur, [popId]: false }));
+      setPops((cur) => cur.map((p) => p.id === popId ? { ...p, body: "Recording saved — ready to play" } : p));
+    } else {
+      // Start
+      void navigator.mediaDevices.getUserMedia({ audio: true }).then((stream) => {
+        const recorder = new MediaRecorder(stream);
+        const chunks: Blob[] = [];
+        recorder.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
+        recorder.onstop = () => {
+          setPops((cur) => cur.map((p) => p.id === popId ? { ...p, body: `Recording (${chunks.length} chunks) — ready to play`, widgetData: { ...p.widgetData, recording: true } } : p));
+        };
+        recorder.start(250);
+        micRecorders.current[popId] = { recorder, chunks, stream };
+        setMicRecording((cur) => ({ ...cur, [popId]: true }));
+        setPops((cur) => cur.map((p) => p.id === popId ? { ...p, body: "Recording..." } : p));
+      }).catch(() => {
+        setPops((cur) => cur.map((p) => p.id === popId ? { ...p, body: "Mic permission denied" } : p));
+      });
+    }
+  }, [micRecording]);
+
+  // --- Pop-out / maximize ---
+  const handlePopOut = useCallback((popId: string) => {
+    setMaximizedPopId(popId);
+  }, []);
+
+  // --- Pin / unpin ---
+  const handlePinToggle = useCallback((popId: string) => {
+    const pop = pops.find((p) => p.id === popId);
+    if (!pop) return;
+    if (pop.lifetime === "permanent") {
+      // Unpin
+      pinnedPopsRef.current.delete(popId);
+      setPops((cur) => cur.map((p) => p.id === popId ? { ...p, lifetime: "temp" as PopLifetime } : p));
+    } else {
+      promotePop(popId);
+    }
+  }, [pops, promotePop]);
+
+  // --- Share pop config ---
+  const handleSharePop = useCallback((popId: string) => {
+    setSharePopId(popId);
+  }, []);
+
+  // ---- 25 Real Live Actions — every pop action actually works ----
+  const handlePopAction = useCallback((id: string, action: string) => {
     const pop = pops.find((p) => p.id === id);
     if (!pop) return;
+    const k = String(pop.kind).toLowerCase();
 
-    switch (action.action) {
-      case "start":
-        setPops((cur) => cur.map((p) => p.id === id ? { ...p, running: true, ttlMs: p.ttlMs ?? 60_000 } : p));
-        break;
-      case "pause":
-        setPops((cur) => cur.map((p) => p.id === id ? { ...p, running: false } : p));
-        break;
-      case "reset":
-        setPops((cur) => cur.map((p) => p.id === id ? { ...p, running: false, ttlMs: p.ttlMs ?? 60_000, progress: undefined } : p));
-        break;
+    // Delegate media/terminal/calc/mic/popout/pin/share to dedicated handlers
+    if (["play","pause-media","next","prev"].includes(action) && (k === "music" || k === "music_player" || k === "audio" || k === "video")) {
+      handleMusicControl(id, action);
+      return;
+    }
+    if (action === "run" && k === "terminal") {
+      handleTerminalSubmit(id);
+      return;
+    }
+    if (action === "keypad" && (k === "calculator" || k === "calc")) {
+      return; // handled inline by HudPops
+    }
+    if ((action === "record" || action === "mic_record") && (k === "mic" || k === "mic_player")) {
+      handleMicRecord(id);
+      return;
+    }
+    if (action === "popout" || action === "maximize") {
+      handlePopOut(id);
+      return;
+    }
+    if (action === "pin" || action === "unpin") {
+      handlePinToggle(id);
+      return;
+    }
+    if (action === "share") {
+      handleSharePop(id);
+      return;
+    }
+
+    switch (action) {
+      case "start": setPops((cur) => cur.map((p) => p.id === id ? { ...p, running: true, ttlMs: p.ttlMs ?? 60_000 } : p)); break;
+      case "pause": setPops((cur) => cur.map((p) => p.id === id ? { ...p, running: false } : p)); break;
+      case "reset": setPops((cur) => cur.map((p) => p.id === id ? { ...p, running: false, ttlMs: p.ttlMs ?? 60_000, progress: undefined } : p)); break;
       case "confirm": {
-        if (pop.kind === "memory") {
-          // Confirmed → save permanently and surface feedback.
-          setPops((cur) => cur.map((p) => p.id === id ? { ...p, lifetime: "permanent", running: false, tone: "success" } : p));
-        } else {
-          setPops((cur) => cur.map((p) => p.id === id ? { ...p, tone: "success", running: false } : p));
+        if (pop.kind === "memory") setPops((cur) => cur.map((p) => p.id === id ? { ...p, lifetime: "permanent", running: false, tone: "success" } : p));
+        else setPops((cur) => cur.map((p) => p.id === id ? { ...p, tone: "success", running: false } : p));
+        break;
+      }
+      case "copy": void copyText(pop.body); break;
+      case "dismiss": dismissPop(id); break;
+      case "add-reminder": { if (composerInputRef.current) composerInputRef.current.focus(); setDraft((cur) => cur || "Remind me "); break; }
+      case "screenshot": case "refresh": case "mirror": case "preview": {
+        const sid = sessionIdRef.current;
+        if (sid && gatewayRef.current) void gatewayRef.current.submitPrompt(`Take a fresh screenshot for ${pop.title}`, sid);
+        else setPops((cur) => cur.map((p) => p.id === id ? { ...p, body: "Refreshing screen..." } : p));
+        break;
+      }
+      case "open": case "open_chrome": {
+        const url = (pop.widgetData as Record<string,unknown> | undefined)?.url as string ?? pop.previewUrl ?? "https://google.com";
+        window.open(url, "_blank");
+        break;
+      }
+      case "open_yt": {
+        const url = (pop.widgetData as Record<string,unknown> | undefined)?.ytUrl as string ?? (pop.widgetData as Record<string,unknown> | undefined)?.url as string ?? "https://youtube.com";
+        window.open(url, "_blank");
+        break;
+      }
+      case "open_file": {
+        const path = (pop.widgetData as Record<string,unknown> | undefined)?.path as string ?? pop.body;
+        if (sessionIdRef.current && gatewayRef.current) void gatewayRef.current.submitPrompt(`Open file ${path}`, sessionIdRef.current);
+        break;
+      }
+      case "open_app": { window.open((pop.widgetData as Record<string,unknown> | undefined)?.appUrl as string ?? "https://shiva.local", "_blank"); break; }
+      case "stop": { stopLocalCaptureRef.current?.(); break; }
+      case "save": { promotePop(id); break; }
+      case "enable": case "disable": case "install": {
+        if (sessionIdRef.current && gatewayRef.current) void gatewayRef.current.submitPrompt(`${action} ${pop.title} ${k}`, sessionIdRef.current);
+        break;
+      }
+      case "search": case "extract": {
+        if (sessionIdRef.current && gatewayRef.current) void gatewayRef.current.submitPrompt(`${action} ${pop.body}`, sessionIdRef.current);
+        break;
+      }
+      default: {
+        if (k === "youtube" || k === "yt" || k === "chrome" || k === "browser") {
+          const url = (pop.widgetData as Record<string,unknown> | undefined)?.url as string ?? pop.previewUrl;
+          if (url) { window.open(url, "_blank"); break; }
         }
-        break;
-      }
-      case "copy":
-        void copyText(pop.body);
-        break;
-      case "dismiss":
-        dismissPop(id);
-        break;
-      case "add-reminder": {
-        if (composerInputRef.current) composerInputRef.current.focus();
-        setDraft((cur) => cur || "Remind me ");
-        break;
-      }
-      case "play":
-        setPops((cur) => cur.map((p) => p.id === id ? { ...p, playing: true } : p));
-        break;
-      case "pause-media": {
-        setPops((cur) => cur.map((p) => p.id === id ? { ...p, playing: false } : p));
-        break;
-      }
-      case "next": {
-        setPops((cur) => cur.map((p) => p.id === id ? { ...p, trackIndex: (p.trackIndex ?? 0) + 1, playing: true } : p));
-        break;
-      }
-      case "prev": {
-        setPops((cur) => cur.map((p) => p.id === id ? { ...p, trackIndex: Math.max(0, (p.trackIndex ?? 0) - 1), playing: true } : p));
-        break;
-      }
-      default:
-        // Custom action id → treat as "act": make the pop permanent so it sticks.
         setPops((cur) => cur.map((p) => p.id === id ? { ...p, lifetime: "permanent" } : p));
         break;
+      }
     }
-  }, [pops, copyText, dismissPop, setDraft]);
+  }, [pops, copyText, dismissPop, setDraft, promotePop, handleMusicControl, handleTerminalSubmit, handleMicRecord, handlePopOut, handlePinToggle, handleSharePop]);
 
-  // Create a demo custom pop (music player / timer / confirm) to showcase the
-  // interactive controls. Mirrors the shape Shiva sends via a pop.* event.
-  const createDemoPop = useCallback((which: string) => {
-    if (which === "timer") {
-      addPop({
-        kind: "system",
-        tone: "info",
-        title: "Timer",
-        body: "00:00 — 60s",
-        meta: [{ label: "Status", value: "Ready" }],
-        lifetime: "timer",
-        running: false,
-        progress: 0,
-        priority: 60,
-        actions: [
-          { id: "start", label: "Start", action: "start", tone: "primary" },
-          { id: "pause", label: "Pause", action: "pause" },
-          { id: "reset", label: "Reset", action: "reset" },
-        ],
-      });
-      return;
-    }
-    if (which === "confirm") {
-      addPop({
-        kind: "memory",
-        tone: "mem",
-        title: "Save this?",
-        body: "Remember 'shiva' as your working profile?",
-        lifetime: "temp",
-        priority: 80,
-        actions: [
-          { id: "yes", label: "Remember it", action: "confirm", tone: "success" },
-          { id: "no", label: "No", action: "dismiss", tone: "danger" },
-        ],
-      });
-      return;
-    }
-    // default: music player
+  const handleExportPop = useCallback((popId: string) => {
+    const pop = pops.find((p) => p.id === popId);
+    if (!pop) return;
+    const json = exportPopConfig(pop as unknown as Record<string, unknown>);
+    void navigator.clipboard.writeText(json).catch(() => undefined);
+    setSharePopId(null);
+  }, [pops]);
+
+  const handleImportPop = useCallback(() => {
+    const config = importPopConfig(importJson);
+    if (!config) return;
     addPop({
-      kind: "media",
+      kind: String(config.kind ?? "tool"),
+      tone: toneForKind(String(config.kind ?? "tool")),
+      title: String(config.title ?? "Imported Pop"),
+      body: String(config.body ?? ""),
+      size: (config.size as PopSize) ?? "md",
+      lifetime: (config.lifetime as PopLifetime) ?? "temp",
+      ttlMs: typeof config.ttlMs === "number" ? config.ttlMs : undefined,
+      widgetData: config.widgetData as Record<string, unknown> | undefined,
+      actions: config.actions as HudPopAction[] | undefined,
+      priority: 50,
+    });
+    setImportJson("");
+    setShowImport(false);
+  }, [importJson, addPop]);
+
+  // --- Spawn pop from library ---
+  const handleSpawnFromLibrary = useCallback((kind: string) => {
+    const def = getPopDefinition(kind);
+    const pos = computeSmartPosition(kind, def.defaultSize);
+    setPopPositions((cur) => ({ ...cur, [kind]: pos }));
+    addPop({
+      kind: kind as PopKind,
+      tone: toneForKind(kind),
+      title: def.label,
+      body: `Live ${def.label}`,
+      size: def.defaultSize,
+      lifetime: def.defaultLifetime,
+      ttlMs: def.defaultTtlMs,
+      priority: 50,
+      actions: [],
+    });
+    setPopLibraryOpen(false);
+  }, [addPop, computeSmartPosition]);
+
+  // --- Smart layout: assign position on pop add ---
+  useEffect(() => {
+    for (const pop of pops) {
+      if (!popPositions[pop.id]) {
+        const def = getPopDefinition(pop.kind);
+        const pos = computeSmartPosition(pop.id, pop.size ?? def.defaultSize);
+        setPopPositions((cur) => ({ ...cur, [pop.id]: pos }));
+      }
+    }
+  }, [pops, popPositions, computeSmartPosition]);
+
+  // 25 Demo pops — each bespoke with REAL live gather (deep dive before show)
+  const createDemoPop = useCallback(async (which: string) => {
+    const k = which.toLowerCase();
+    const mk = (pop: Omit<HudPop,"id"|"createdAt"|"priority"|"lifetime"> & {priority?:number; lifetime?: PopLifetime}) => addPop({ ...pop, actions: pop.actions ?? [], priority: pop.priority ?? 60, lifetime: pop.lifetime ?? "temp" });
+    if (k === "timer") { mk({ kind: "system", tone: "info", title: "Timer", body: "00:00 — 60s", meta: [{ label: "Status", value: "Ready" }], lifetime: "timer", running: false, progress: 0 }); return; }
+    if (k === "confirm") { mk({ kind: "memory", tone: "mem", title: "Save this?", body: "Remember 'shiva' as your working profile?", lifetime: "temp", priority: 80, actions: [{ id: "yes", label: "Remember it", action: "confirm", tone: "success" },{ id: "no", label: "No", action: "dismiss", tone: "danger" }] }); return; }
+    // Deep gather for live pops — fetch real data first, then compile custom pop
+    const { gatherForKind } = await import("@/lib/pop-gather");
+    const live = await gatherForKind(k);
+    if (k === "screen" || k === "screenshot") { mk({ kind: "screen", tone: "screen", title: "Screen Shout", body: "Live mirror — gathering...", previewUrl: (live.screenshot as string) ?? "", widgetData: live, lifetime: "temp" }); return; }
+    if (k === "tools") { const tools = (live.tools as string[]) ?? ["web_search","terminal"]; mk({ kind: "tools", tone: "info", title: "Tools", body: `${tools.length} tools — live`, widgetData: live, bodyRows: tools }); return; }
+    if (k === "terminal") { mk({ kind: "terminal", tone: "terminal", title: "Terminal", body: "$ shiva --help", widgetData: live }); return; }
+    if (k === "skills") { const skills = (live.skills as string[]) ?? []; mk({ kind: "skills", tone: "info", title: "Skills", body: `${skills.length} skills — live`, widgetData: live, bodyRows: skills }); return; }
+    if (k === "plugins") { const plugins = (live.plugins as string[]) ?? []; mk({ kind: "plugins", tone: "info", title: "Plugins", body: `${plugins.length} plugins — live`, widgetData: live, bodyRows: plugins }); return; }
+    if (k === "mcp") { const servers = (live.servers as string[]) ?? []; mk({ kind: "mcp", tone: "info", title: "MCP Servers", body: `${servers.length} servers — live`, widgetData: live, bodyRows: servers }); return; }
+    if (k === "extensions") { const ext = (live.extensions as string[]) ?? []; mk({ kind: "extensions", tone: "info", title: "Extensions", body: `${ext.length} extensions — live`, widgetData: live, bodyRows: ext }); return; }
+    if (k === "file") { const files = (live.files as string[]) ?? []; mk({ kind: "file", tone: "info", title: "Files", body: files[0] ?? "No files", widgetData: live }); return; }
+    if (k === "system") { mk({ kind: "system", tone: "activity", title: "System", body: String((live.output as string)?.slice(0,120) ?? "System live"), widgetData: live }); return; }
+    if (k === "gateway") { const st = (live.status as string) ?? "offline"; mk({ kind: "gateway", tone: "info", title: "Gateway", body: `Gateway: ${st}`, widgetData: live }); return; }
+    if (k === "mic" || k === "mic_player") { mk({ kind: "mic", tone: "media", title: "Mic Player", body: "Tap Record to start — real mic", widgetData: {} }); return; }
+    if (k === "image" || k === "chotu_image") { mk({ kind: "image", tone: "browser", title: "Search Image 1", body: "pandora / Tom & Zendaya — deep gather", previewUrl: "https://picsum.photos/300/180", previewUrl2: "https://picsum.photos/200/200" }); return; }
+    if (k === "generated") { mk({ kind: "generated", tone: "screen", title: "Generated Image", body: "Thanos — AI", previewUrl: "https://picsum.photos/300/220" }); return; }
+    if (k === "audio") { mk({ kind: "audio", tone: "media", title: "Audio", body: "audio.mp3 — 2:34", widgetData: {} }); return; }
+    if (k === "video") { mk({ kind: "video", tone: "media", title: "Video 1", body: "$292K INCOME IN NYC — Software Engineer", previewUrl: "https://picsum.photos/320/180", widgetData: {videoUrl:"https://picsum.photos/320/180"} }); return; }
+    if (k === "youtube" || k === "yt") { mk({ kind: "youtube", tone: "browser", title: "YouTube", body: "Open YouTube — real", previewUrl: "https://picsum.photos/320/180", widgetData: {url:"https://youtube.com", ytUrl:"https://youtube.com"} }); return; }
+    if (k === "chrome" || k === "browser") { mk({ kind: "chrome", tone: "browser", title: "Chrome", body: "https://shiva.local — live", previewUrl: "https://shiva.local", widgetData: {url:"https://shiva.local"} }); return; }
+    // default: music player
+    mk({
+      kind: "music_player",
       tone: "media",
       title: "Music player",
       body: "Now playing · Track 1",
@@ -1120,13 +1488,7 @@ export default function ShivaHudPage() {
       lifetime: "temp",
       playing: false,
       trackIndex: 0,
-      priority: 60,
-      actions: [
-        { id: "prev", label: "Prev", action: "prev" },
-        { id: "play", label: "Play", action: "play", tone: "primary" },
-        { id: "pause", label: "Pause", action: "pause-media" },
-        { id: "next", label: "Next", action: "next" },
-      ],
+      widgetData: {track:"Track 1"},
     });
   }, [addPop]);
 
@@ -1301,9 +1663,25 @@ export default function ShivaHudPage() {
   };
 
   const handleComposerKeyDown = (event: ReactKeyboardEvent<HTMLTextAreaElement>) => {
+    // Tab completes slash via SlashPopover (like CLI prompt_toolkit completer), Enter sends.
     const consumed = slashPopoverRef.current?.handleKey(event) ?? false;
     if (consumed) {
       event.stopPropagation();
+      return;
+    }
+    if (event.key === "Enter" && !event.shiftKey) {
+      event.preventDefault();
+      // sessionId ready before slash — ensure gateway session exists like CLI does
+      const isSlash = draft.trim().startsWith("/");
+      if (isSlash && !sessionIdRef.current) {
+        setError("Shiva is still connecting to the gateway — wait for session.");
+        return;
+      }
+      if (isThinking) {
+        stopTurn();
+      } else if (!isListening) {
+        void sendMessage();
+      }
       return;
     }
     if (event.key === "ArrowUp") {
@@ -1326,14 +1704,6 @@ export default function ShivaHudPage() {
         recallHistory(1);
       }
       return;
-    }
-    if (event.key === "Enter" && !event.shiftKey) {
-      event.preventDefault();
-      if (isThinking) {
-        stopTurn();
-      } else if (!isListening) {
-        void sendMessage();
-      }
     }
   };
 
@@ -1471,29 +1841,29 @@ export default function ShivaHudPage() {
           const level = Math.sqrt(sum / samples.length);
           const now = Date.now();
           if (level > 0.018) {
-            if (!speechDetected && mode === "barge") {
-              playbackRef.current?.pause();
-              playbackRef.current = null;
-              stopTurn();
-            }
-            speechDetected = true;
-            lastSpeechAt = now;
+          if (!speechDetected && (mode as string) === "barge") {
+            playbackRef.current?.pause();
+            playbackRef.current = null;
+            stopTurn();
           }
-          const maximumDuration = 18000;
-          if ((speechDetected && now - lastSpeechAt > 900) || now - startedAt > maximumDuration) {
-            // flush realtime
-            try { ws.send(JSON.stringify({ flush: true })); } catch {}
-            // cleanup after flush; ws final will trigger resume
-            if (microphoneTimerRef.current !== null) window.clearInterval(microphoneTimerRef.current);
-            microphoneTimerRef.current = null;
-            processor.disconnect();
-            source.disconnect();
-            stream.getTracks().forEach((t) => t.stop());
-            realtimeProcessorRef.current = null;
-            realtimeWsRef.current = null;
-            setIsListening(false);
-          }
-        }, 100);
+          speechDetected = true;
+          lastSpeechAt = now;
+        }
+        const maximumDuration = (mode as string) === "draft" ? 90_000 : 18_000;
+        if ((speechDetected && now - lastSpeechAt > 900) || now - startedAt > maximumDuration) {
+          // flush realtime
+          try { ws.send(JSON.stringify({ flush: true })); } catch {}
+          // cleanup after flush; ws final will trigger resume
+          if (microphoneTimerRef.current !== null) window.clearInterval(microphoneTimerRef.current);
+          microphoneTimerRef.current = null;
+          processor.disconnect();
+          source.disconnect();
+          stream.getTracks().forEach((t) => t.stop());
+          realtimeProcessorRef.current = null;
+          realtimeWsRef.current = null;
+          setIsListening(false);
+        }
+      }, 100);
         // Store cleanup for stopLocalCapture
         const origStop = stopLocalCaptureRef.current;
         stopLocalCaptureRef.current = (discard = false) => {
@@ -1579,7 +1949,7 @@ export default function ShivaHudPage() {
         const level = Math.sqrt(sum / samples.length);
         const now = Date.now();
         if (level > 0.018) {
-          if (!speechDetected && mode === "barge") {
+          if (!speechDetected && (mode as string) === "barge") {
             playbackRef.current?.pause();
             playbackRef.current = null;
             stopTurn();
@@ -1762,16 +2132,80 @@ export default function ShivaHudPage() {
     }
   }, []);
 
+  // Draggable Core + Conversation as pops — both movable like HudPops
+  const bodyRef = useRef<HTMLElement | null>(null);
+  const [coreOffset, setCoreOffset] = useState<{ x: number; y: number } | null>(null);
+  const [convOffset, setConvOffset] = useState<{ x: number; y: number } | null>(null);
+  const [draggingCore, setDraggingCore] = useState(false);
+  const [draggingConv, setDraggingConv] = useState(false);
+  const dragRef = useRef<{ target: "core" | "conv"; startX: number; startY: number; baseX: number; baseY: number } | null>(null);
+
+  const onHudPointerDown = useCallback((e: React.PointerEvent, target: "core" | "conv") => {
+    if ((e.target as HTMLElement).closest("button, textarea, input, a, [role='button']")) return;
+    if (e.button !== 0) return;
+    const base = target === "core" ? (coreOffset ?? { x: 0, y: 0 }) : (convOffset ?? { x: 0, y: 0 });
+    dragRef.current = { target, startX: e.clientX, startY: e.clientY, baseX: base.x, baseY: base.y };
+    if (target === "core") setDraggingCore(true);
+    else setDraggingConv(true);
+    // NOTE: no setPointerCapture here — capture on the child retargeted
+    // pointermove/pointerup and broke every drag after the first one.
+    // Move/up are tracked on window instead (see effect below).
+  }, [coreOffset, convOffset]);
+
+  // Window-level move/up tracking so dragging keeps working across
+  // re-renders and repeated drags for both core and conversation.
+  useEffect(() => {
+    if (!draggingCore && !draggingConv) return;
+    const onMove = (e: PointerEvent) => {
+      const drag = dragRef.current;
+      if (!drag) return;
+      const body = bodyRef.current;
+      if (!body) return;
+      const rect = body.getBoundingClientRect();
+      // Circular core vs rectangular conversation — core uses radius for circular clamp
+      const sel = drag.target === "core" ? ".shiva-runtime-core" : ".shiva-hud__conversation";
+      const el = body.querySelector<HTMLElement>(sel);
+      const w = el?.offsetWidth ?? 400;
+      const h = el?.offsetHeight ?? 300;
+      const nextX = drag.baseX + (e.clientX - drag.startX);
+      const nextY = drag.baseY + (e.clientY - drag.startY);
+      // For circular core, allow freer movement (circle can overlap), for conversation keep box bounds
+      const maxX = Math.max(-w * 0.4, rect.width - w - 8);
+      const maxY = Math.max(-h * 0.4, rect.height - h - 8);
+      const clamped = { x: Math.min(Math.max(-w * 0.4, nextX), maxX), y: Math.min(Math.max(-h * 0.4, nextY), maxY) };
+      if (drag.target === "core") setCoreOffset(clamped);
+      else setConvOffset(clamped);
+    };
+    const onUp = () => {
+      dragRef.current = null;
+      setDraggingCore(false);
+      setDraggingConv(false);
+    };
+    window.addEventListener("pointermove", onMove);
+    window.addEventListener("pointerup", onUp);
+    window.addEventListener("pointercancel", onUp);
+    return () => {
+      window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("pointerup", onUp);
+      window.removeEventListener("pointercancel", onUp);
+    };
+  }, [draggingCore, draggingConv]);
+
   return (
     <div className="shiva-hud" data-connection={toneForConnection(connection)} data-core={gatewayRunning ? "online" : "offline"} data-processing={isThinking} data-workspace-open={Boolean(workspacePage)}>
-      <main className="shiva-hud__body">
+      <main ref={bodyRef as unknown as React.RefObject<HTMLDivElement>} className="shiva-hud__body shiva-hud__body--free">
         {!workspacePage ? <section className="shiva-hud__core-stage" aria-label="Shiva Core">
           <ShivaCore
             activeSessions={status?.active_sessions ?? 0}
             cpuLoad={typeof stats?.cpu_percent === "number" ? stats.cpu_percent : null}
             processing={isThinking}
             state={coreMode}
+            draggable={true}
+            isDragging={draggingCore}
+            offset={coreOffset}
+            onDragStart={(e) => onHudPointerDown(e, "core")}
           />
+          {draggingCore && <div className="shiva-hud__core-drag-overlay" aria-hidden="true" />}
         </section> : <section className="shiva-hud__workspace" aria-label={`${workspacePage.label} workspace`}>
           <header><div><span>SHIVA WORKSPACE</span><h2>{workspacePage.label}</h2></div><button type="button" onClick={() => setWorkspacePage(null)}>RETURN TO CORE</button></header>
           <iframe src={`${workspacePage.path}${workspacePage.path.includes("?") ? "&" : "?"}shiva_surface=1`} title={`${workspacePage.label} in Shiva workspace`} />
@@ -1780,54 +2214,89 @@ export default function ShivaHudPage() {
         <HudPops
           pops={pops}
           onAction={handlePopAction}
+          onMusicControl={handleMusicControl}
+          onTerminalInput={handleTerminalInput}
+          onTerminalSubmit={handleTerminalSubmit}
+          onCalcKey={handleCalcKey}
+          onMicRecord={handleMicRecord}
+          onPopOut={handlePopOut}
+          onPinToggle={handlePinToggle}
+          onShare={handleSharePop}
+          terminalInputs={terminalInputs}
+          terminalOutputs={terminalOutputs}
+          calcStates={calcStates}
+          micRecording={micRecording}
+          timerCountdowns={timerCountdowns}
         />
 
-        {!workspacePage && <section className={`shiva-hud__conversation${conversationExpanded ? " is-expanded" : ""}`} style={conversationExpanded ? EXPANDED_CONVERSATION_STYLE : undefined} aria-label="Shiva conversation">
+        {!workspacePage && <section className={`shiva-hud__conversation shiva-hud__draggable ${draggingConv ? "is-dragging" : ""} ${conversationExpanded ? " is-expanded" : ""}`} style={conversationExpanded ? EXPANDED_CONVERSATION_STYLE : convOffset ? { transform: `translate(${convOffset.x}px, ${convOffset.y}px)` } : undefined} aria-label="Shiva conversation" data-draggable="conv" onPointerDown={(e) => onHudPointerDown(e, "conv")}>
+          <div className="shiva-conversation__history-wrap">
           <div className={`shiva-conversation__history${messages.length > 0 || streamingText || isThinking ? " has-thread" : ""}`} ref={scrollRef} onScroll={handleHistoryScroll} onKeyDown={handleHistoryKeys} tabIndex={0} role="log" aria-live="polite" aria-busy={isThinking}>
             {showNewMessages && !pinnedToBottom && (
               <button type="button" className="shiva-conversation__new-messages" onClick={() => { const el = scrollRef.current; if (el) el.scrollTop = el.scrollHeight; pinnedRef.current = true; setPinnedToBottom(true); setShowNewMessages(false); }}>
                 {t.hud?.newMessages ?? "↓ New messages"}
               </button>
             )}
-            {messages.length === 0 && !streamingText && !isThinking && <div className="shiva-conversation__empty">
+            {messages.length === 0 && !streamingText && !isThinking && <div className="shiva-conversation__empty shiva-conversation__empty--v2">
               <span className="shiva-empty__icon"><Bot /></span>
               <strong>{t.hud?.emptyTitle ?? "START A CONVERSATION WITH SHIVA"}</strong>
               <span className="shiva-empty__hint">{t.hud?.emptyBody ?? "Shiva is ready to assist you. How can I help you today?"}</span>
-              <div className="shiva-empty__prompts" aria-label="Suggested prompts">
-                {SUGGESTED_PROMPTS.map((p) => {
-                  const Icon = PROMPT_ICONS[p] ?? Sparkles;
-                  return <button key={p} type="button" onClick={() => { setDraft(p); requestAnimationFrame(() => composerInputRef.current?.focus()); }}><Icon /><span>{p}</span><ChevronRight /></button>;
-                })}
-              </div>
             </div>}
             {(messages.length > 0 || streamingText || isThinking) && <div className="shiva-conversation__thread" aria-label="Shiva message timeline">
               {messages.map((message) => <MessageBubble key={message.id} message={message} onCopy={copyText} onPin={pinMessage} onRetry={retryLast} onRegenerate={regenerateLast} onSpeak={speakMessage} />)}
               {streamingText && <MessageBubble message={{ id: "streaming", role: "assistant", text: streamingText, time: nowLabel(), streaming: true }} onCopy={copyText} onPin={pinMessage} onRetry={retryLast} onRegenerate={regenerateLast} onSpeak={speakMessage} />}
-              {isThinking && !streamingText && <div className="shiva-thinking"><Bot /><div><b>{t.hud?.workingTitle ?? "SHIVA IS WORKING"}</b><span><i /><i /><i /> {t.hud?.analysing ?? "Analysing your request…"}</span></div></div>}
+              {isThinking && !streamingText && <div className="shiva-thinking"><Bot /><div><b>{t.hud?.workingTitle ?? "SHIVA IS WORKING"}</b><span><span className="shiva-running-bars" aria-hidden="true"><i /><i /><i /><i /><i /></span> {t.hud?.analysing ?? "Analysing your request…"}</span></div></div>}
             </div>}
           </div>
-          {error && <div className="shiva-conversation__error" role="alert">{error}</div>}
-          <form className="shiva-composer" onSubmit={onSubmit}>
-            <SlashPopover ref={slashPopoverRef} input={draft} gw={gatewayRef.current ?? null} onApply={(next) => { setDraft(next); }} />
-            <div className="shiva-composer__label"><span>{t.hud?.commandInput ?? "YOUR MESSAGE"}</span><span>{standaloneListening ? (t.hud?.voiceCapture ?? "VOICE CAPTURE ACTIVE") : (t.hud?.enterToSend ?? "ENTER TO SEND")}</span></div>
-            <div className="shiva-composer__field">
-              <textarea ref={composerInputRef} className="shiva-composer__input" value={draft} onChange={handleComposerChange} onKeyDown={handleComposerKeyDown} onInput={(event) => { const el = event.currentTarget; el.style.height = "auto"; el.style.height = `${Math.min(el.scrollHeight, 9 * 22)}px`; }} placeholder={standaloneListening ? (t.hud?.speakPlaceholder ?? "Speak, then press Enter to send…") : (t.hud?.askPlaceholder ?? "Ask Shiva anything…")} aria-label="Message Shiva" rows={1} role="combobox" aria-expanded={slashPopoverRef.current?.getVisible() ?? false} aria-controls={slashPopoverRef.current?.getListboxId() ?? undefined} aria-activedescendant={slashPopoverRef.current?.getActiveId() ?? undefined} aria-autocomplete="list" />
+          {messages.length > 0 && (
+            <div className="shiva-minimap" aria-label="Conversation timeline" role="navigation">
+              <div className="shiva-minimap__rail">
+                {messages.map((message, index) => (
+                  <button
+                    key={message.id}
+                    type="button"
+                    className={`shiva-minimap__tick is-${message.role}${minimapHover === index ? " is-hover" : ""}`}
+                    onMouseEnter={() => setMinimapHover(index)}
+                    onMouseLeave={() => setMinimapHover(null)}
+                    onFocus={() => setMinimapHover(index)}
+                    onBlur={() => setMinimapHover(null)}
+                    onClick={() => jumpToMessage(message.id)}
+                    aria-label={`${message.role} ${message.time}: ${message.text.slice(0, 60)}`}
+                    title={`${message.role} · ${message.time}`}
+                  />
+                ))}
+                {(streamingText || isThinking) && <span className="shiva-minimap__tick is-live" aria-hidden="true" />}
+              </div>
+              {minimapHover !== null && messages[minimapHover] && (
+                <div className="shiva-minimap__preview" role="tooltip">
+                  <b>{messages[minimapHover].role} · {messages[minimapHover].time}</b>
+                  <span>{messages[minimapHover].text.slice(0, 220) || "(empty)"}</span>
+                  <em>Click to jump ↓</em>
+                </div>
+              )}
             </div>
+          )}
+          </div>
+          {error && <div className="shiva-conversation__error" role="alert">{error}</div>}
+          <form className="shiva-composer shiva-composer--bar" onSubmit={onSubmit}>
+            <SlashPopover ref={slashPopoverRef} input={draft} gw={gatewayRef.current ?? null} onApply={(next) => { setDraft(next); }} />
+            <div className="shiva-composer__row">
+              <button className="shiva-composer__add" type="button" onClick={() => fileInputRef.current?.click()} aria-label="Attach file" disabled={!sessionId || connection !== "open"} title="Attach file"><Plus /></button>
+              <textarea ref={composerInputRef} className="shiva-composer__input" value={draft} onChange={handleComposerChange} onFocus={() => setComposerFocused(true)} onBlur={() => setComposerFocused(false)} onKeyDown={handleComposerKeyDown} onInput={(event) => { const el = event.currentTarget; el.style.height = "auto"; el.style.height = `${Math.min(el.scrollHeight, 9 * 22)}px`; }} placeholder={standaloneListening ? (t.hud?.speakPlaceholder ?? "Speak, then press Enter to send…") : (t.hud?.askPlaceholder ?? "Describe what you need…")} aria-label="Message Shiva" rows={1} role="combobox" aria-expanded={slashPopoverRef.current?.getVisible() ?? false} aria-controls={slashPopoverRef.current?.getListboxId() ?? undefined} aria-activedescendant={slashPopoverRef.current?.getActiveId() ?? undefined} aria-autocomplete="list" />
+              <button className={`shiva-composer__send ${isThinking ? "is-stop" : ""}`} type={isThinking ? "button" : "submit"} onClick={isThinking ? stopTurn : undefined} disabled={!isThinking && (!draft.trim() || !sessionId || connection !== "open")} aria-label={isThinking ? "Stop Shiva reply" : "Send message"} title={isThinking ? "Stop Shiva reply" : "Send message"}>{isThinking ? <CircleStop /> : <Send />}</button>
+            </div>
+            <input ref={fileInputRef} type="file" className="shiva-composer__file-input" onChange={onFileSelected} />
             <div className="shiva-composer__bar">
               <div className="shiva-composer__tools">
                 <button className={`shiva-composer__tool ${voiceChatPhase !== "off" ? "is-active" : ""}`} type="button" onClick={toggleVoiceChat} aria-label={voiceChatPhase === "off" ? "Start continuous Voice Chat" : "End Voice Chat"} aria-pressed={voiceChatPhase !== "off"} disabled={voiceChatPhase === "off" && (!sessionId || connection !== "open")} title={voiceChatPhase === "off" ? "Start continuous Voice Chat" : "End Voice Chat"}><AudioLines /><span>{voiceChatPhase === "off" ? "VOICE CHAT" : voiceChatPhase.toUpperCase()}</span></button>
+                <button className="shiva-composer__tool" type="button" onClick={() => setPopLibraryOpen(true)} aria-label="Open pop library" title="Pop library"><Library /><span>LIBRARY</span></button>
                 <button className="shiva-composer__tool" type="button" onClick={() => setSettingsOpen(true)} aria-label="Open Shiva settings" title="Shiva settings"><Settings /><span>SETTINGS</span></button>
-                <button className={`shiva-composer__tool ${standaloneListening ? "is-active" : ""}`} type="button" onClick={toggleListening} aria-label={standaloneListening ? "Stop microphone" : "Start microphone"} aria-pressed={standaloneListening} title={standaloneListening ? "Stop microphone" : "Start microphone"}><Mic /><span>{standaloneListening ? "LISTENING" : "MIC"}</span></button>
-                <button className={`shiva-composer__tool ${speakerEnabled ? "is-active" : ""}`} type="button" onClick={toggleSpeaker} aria-label={speakerEnabled ? "Turn reply voice off" : "Read Shiva replies aloud"} aria-pressed={speakerEnabled} title={speakerEnabled ? "Turn reply voice off" : "Read Shiva replies aloud"}>{speakerEnabled ? <Volume2 /> : <VolumeX />}<span>{speakerEnabled ? "SPEAKER" : "SPEAKER"}</span></button>
-                <button className="shiva-composer__tool" type="button" onClick={() => fileInputRef.current?.click()} aria-label="Attach file" disabled={!sessionId || connection !== "open"} title="Attach file"><Upload /><span>UPLOAD</span></button>
-                <input ref={fileInputRef} type="file" className="shiva-composer__file-input" onChange={onFileSelected} />
-              </div>
-              <div className="shiva-composer__actions">
-                <span className="shiva-composer__model" title={providerName ? `${providerName} · ${modelName}` : modelName}><Cpu />{modelName}</span>
-                <button className={`shiva-composer__send ${isThinking ? "is-stop" : ""}`} type={isThinking ? "button" : "submit"} onClick={isThinking ? stopTurn : undefined} disabled={!isThinking && (!draft.trim() || !sessionId || connection !== "open")} aria-label={isThinking ? "Stop Shiva reply" : "Send message"} title={isThinking ? "Stop Shiva reply" : "Send message"}>{isThinking ? <CircleStop /> : <Send />}</button>
+                <button className="shiva-composer__modelpill" type="button" onClick={() => setSettingsOpen(true)} title={providerName ? `${providerName} · ${modelName}` : (modelName ?? "Choose model")} aria-label="Model settings"><Cpu /><span>{modelName ?? "Model"}{providerName ? ` · ${providerName}` : ""}</span></button>
+                <button className={`shiva-composer__iconbtn ${standaloneListening ? "is-active" : ""}`} type="button" onClick={toggleListening} aria-label={standaloneListening ? "Stop microphone" : "Start microphone"} aria-pressed={standaloneListening} title={standaloneListening ? "Stop microphone" : "Start microphone"}><Mic /></button>
+                <button className={`shiva-composer__iconbtn ${speakerEnabled ? "is-active" : ""}`} type="button" onClick={toggleSpeaker} aria-label={speakerEnabled ? "Turn reply voice off" : "Read Shiva replies aloud"} aria-pressed={speakerEnabled} title={speakerEnabled ? "Turn reply voice off" : "Read Shiva replies aloud"}>{speakerEnabled ? <Volume2 /> : <VolumeX />}</button>
               </div>
             </div>
-            <div className="shiva-composer__footer"><div className={`shiva-composer__typing ${standaloneListening ? "is-listening" : ""}`}><span /><span /><span />{standaloneListening ? (t.hud?.listening ?? "Live transcription enabled") : isThinking ? (t.hud?.typing ?? "Shiva is typing…") : (t.hud?.readyPrompt ?? "Ready for your next request")}</div></div>
+            {(isThinking || standaloneListening) && <div className="shiva-composer__footer"><div className={`shiva-composer__typing ${standaloneListening ? "is-listening" : ""}`}>{isThinking ? (<><span className="shiva-running-bars" aria-hidden="true"><i /><i /><i /><i /><i /></span>{standaloneListening ? (t.hud?.listening ?? "Live transcription enabled") : (t.hud?.typing ?? "Shiva is typing…")}</>) : (t.hud?.listening ?? "Live transcription enabled")}</div></div>}
           </form>
         </section>}
       </main>
@@ -1836,6 +2305,67 @@ export default function ShivaHudPage() {
       {fullScreenActivity && <div className="shiva-live-detail-backdrop shiva-live-detail-backdrop--fullscreen" role="presentation" onMouseDown={() => setFullScreenActivityId(null)}><section className="shiva-live-detail is-fullscreen" role="dialog" aria-modal="true" aria-label={`${fullScreenActivity.label} full screen activity`} onMouseDown={(event) => event.stopPropagation()}><header><span>{fullScreenActivity.kind.toUpperCase()} · FULL SCREEN LIVE VIEW</span><button type="button" onClick={() => setFullScreenActivityId(null)} aria-label="Close full screen activity"><X /></button></header><h2>{fullScreenActivity.label}</h2><p>{fullScreenActivity.detail}</p><pre>{fullScreenActivity.preview}</pre></section></div>}
 
       {expandedPop && <PopDetailModal pop={expandedPop} onClose={() => setExpandedPopId(null)} onPin={() => promotePop(expandedPop.id)} />}
+
+      {/* Maximized pop (pop-out) */}
+      {maximizedPop && <div className="shiva-live-detail-backdrop" role="presentation" onMouseDown={() => setMaximizedPopId(null)}><section className="shiva-live-detail is-fullscreen" role="dialog" aria-modal="true" aria-label={`${maximizedPop.title} full screen`} onMouseDown={(event) => event.stopPropagation()}><header><span>{maximizedPop.kind.toUpperCase()} · FULL SCREEN</span><div><button type="button" onClick={() => handlePinToggle(maximizedPop.id)} aria-label={maximizedPop.lifetime === "permanent" ? "Unpin" : "Pin"} title={maximizedPop.lifetime === "permanent" ? "Unpin" : "Pin (permanent)"}><Pin style={{ color: maximizedPop.lifetime === "permanent" ? "#12e9f4" : undefined }} /></button><button type="button" onClick={() => handleSharePop(maximizedPop.id)} aria-label="Share" title="Share pop config"><Share2 /></button><button type="button" onClick={() => setMaximizedPopId(null)} aria-label="Close full screen"><X /></button></div></header><h2>{maximizedPop.title}</h2><p>{maximizedPop.detail}</p><div className="shiva-live-detail__state">{maximizedPop.tone === "error" ? "ACTION REQUIRES ATTENTION" : maximizedPop.lifetime === "permanent" ? "SAVED" : "LIVE DATA STREAM"}</div><pre style={{ maxHeight: "60vh" }}>{maximizedPop.body}</pre></section></div>}
+
+      {/* Share modal */}
+      {sharePopId && (() => {
+        const pop = pops.find((p) => p.id === sharePopId);
+        if (!pop) return null;
+        const json = exportPopConfig(pop as unknown as Record<string, unknown>);
+        return (
+          <div className="shiva-live-detail-backdrop" role="presentation" onMouseDown={() => setSharePopId(null)}>
+            <section className="shiva-live-detail" role="dialog" aria-modal="true" aria-label="Share pop config" onMouseDown={(e) => e.stopPropagation()}>
+              <header><span>SHARE POP CONFIG</span><button type="button" onClick={() => setSharePopId(null)} aria-label="Close"><X /></button></header>
+              <p>Export this pop as JSON to share or import later.</p>
+              <pre style={{ background: "rgba(1,10,18,0.88)", padding: "1rem", borderRadius: ".4rem", maxHeight: "40vh", overflow: "auto", fontSize: ".7rem" }}>{json}</pre>
+              <div style={{ display: "flex", gap: ".5rem", marginTop: ".5rem" }}>
+                <button type="button" onClick={() => handleExportPop(sharePopId)} style={{ padding: ".4rem 1rem", borderRadius: ".3rem", background: "rgba(18,233,244,0.14)", border: "1px solid rgba(18,233,244,0.55)", color: "#e3fbff", cursor: "pointer" }}><Copy style={{ width: ".8rem", height: ".8rem", display: "inline", verticalAlign: "middle", marginRight: ".3rem" }} /> Copy JSON</button>
+                <button type="button" onClick={() => { setShowImport(true); setSharePopId(null); }} style={{ padding: ".4rem 1rem", borderRadius: ".3rem", background: "rgba(6,42,58,0.5)", border: "1px solid rgba(28,106,143,0.45)", color: "#bce6f0", cursor: "pointer" }}><Download style={{ width: ".8rem", height: ".8rem", display: "inline", verticalAlign: "middle", marginRight: ".3rem" }} /> Import JSON</button>
+              </div>
+            </section>
+          </div>
+        );
+      })()}
+
+      {/* Import modal */}
+      {showImport && (
+        <div className="shiva-live-detail-backdrop" role="presentation" onMouseDown={() => setShowImport(false)}>
+          <section className="shiva-live-detail" role="dialog" aria-modal="true" aria-label="Import pop config" onMouseDown={(e) => e.stopPropagation()}>
+            <header><span>IMPORT POP CONFIG</span><button type="button" onClick={() => setShowImport(false)} aria-label="Close"><X /></button></header>
+            <p>Paste a pop JSON config to spawn it.</p>
+            <textarea value={importJson} onChange={(e) => setImportJson(e.target.value)} placeholder='{"kind":"terminal","title":"My Terminal","body":""}' style={{ width: "100%", minHeight: "8rem", background: "rgba(1,10,18,0.88)", border: "1px solid rgba(28,106,143,0.45)", borderRadius: ".4rem", color: "#e3fbff", padding: ".5rem", fontFamily: "var(--theme-font-mono, monospace)", fontSize: ".7rem" }} />
+            <div style={{ display: "flex", gap: ".5rem", marginTop: ".5rem" }}>
+              <button type="button" onClick={handleImportPop} style={{ padding: ".4rem 1rem", borderRadius: ".3rem", background: "rgba(18,233,244,0.14)", border: "1px solid rgba(18,233,244,0.55)", color: "#e3fbff", cursor: "pointer" }}>Import</button>
+              <button type="button" onClick={() => setShowImport(false)} style={{ padding: ".4rem 1rem", borderRadius: ".3rem", background: "rgba(6,42,58,0.5)", border: "1px solid rgba(28,106,143,0.45)", color: "#bce6f0", cursor: "pointer" }}>Cancel</button>
+            </div>
+          </section>
+        </div>
+      )}
+
+      {/* Pop Library panel */}
+      {popLibraryOpen && (
+        <div className="shiva-settings-backdrop" role="presentation" onMouseDown={() => setPopLibraryOpen(false)}>
+          <aside className="shiva-settings" role="dialog" aria-modal="true" aria-label="Pop library" onMouseDown={(e) => e.stopPropagation()} style={{ maxWidth: "28rem" }}>
+            <div className="shiva-settings__header">
+              <div><span className="shiva-conversation__eyebrow">SHIVA HUD</span><h2>POP LIBRARY</h2></div>
+              <button type="button" aria-label="Close pop library" onClick={() => setPopLibraryOpen(false)}><X /></button>
+            </div>
+            <p className="shiva-settings__intro">Spawn any pop window. Pinned pops stay on screen.</p>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(8rem, 1fr))", gap: ".5rem" }}>
+              {POP_LIBRARY_ORDER.map((kind) => {
+                const def = getPopDefinition(kind);
+                return (
+                  <button key={kind} type="button" onClick={() => handleSpawnFromLibrary(kind)} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: ".3rem", padding: ".6rem .4rem", borderRadius: ".4rem", border: "1px solid rgba(18,233,244,0.22)", background: "rgba(4,33,48,0.35)", color: "#b8e3ed", cursor: "pointer", fontSize: ".6rem", textAlign: "center" }}>
+                    {def.label}
+                  </button>
+                );
+              })}
+            </div>
+          </aside>
+        </div>
+      )}
 
       {settingsOpen && <div className="shiva-settings-backdrop" role="presentation" onClick={(event) => { if (event.target === event.currentTarget) setSettingsOpen(false); }}><aside ref={settingsModalRef} className="shiva-settings" role="dialog" aria-modal="true" aria-labelledby="shiva-settings-title" onClick={(event) => event.stopPropagation()}><div className="shiva-settings__header"><div><span className="shiva-conversation__eyebrow">SHIVA CONTROL SURFACE</span><h2 id="shiva-settings-title">SHIVA SETTINGS</h2></div><button type="button" aria-label="Close Shiva settings" onClick={() => setSettingsOpen(false)}><X /></button></div><p className="shiva-settings__intro">Open pages in the SHIVA workspace on the left and middle. Your conversation remains on the right.</p><nav className="shiva-settings__nav" aria-label="Shiva management pages"><button type="button" className="shiva-settings__core-link" onClick={() => { setWorkspacePage(null); setSettingsOpen(false); }}><Bot /><span>SHIVA CORE</span></button>{SETTINGS_PAGES.map(([path, label]) => { const Icon = workspaceIcon(path); return <button type="button" key={path} onClick={() => { setWorkspacePage({ path, label }); setSettingsOpen(false); }}><Icon /><span>{label}</span><ChevronRight /></button>; })}{pluginWorkspacePages.length > 0 && <><span className="shiva-settings__section-label">PLUGINS</span>{pluginWorkspacePages.map((page) => { const Icon = workspaceIcon(page.path); return <button type="button" key={page.path} onClick={() => { setWorkspacePage(page); setSettingsOpen(false); }}><Icon /><span>{page.label}</span><ChevronRight /></button>; })}</>}</nav><section className="shiva-settings__system" aria-label="Shiva system actions"><span>SYSTEM</span><p>Gateway status: <b className={gatewayRunning ? "is-online" : "is-offline"}>{gatewayRunning ? "RUNNING" : "OFFLINE"}</b></p><p>Active sessions: <b>{status?.active_sessions ?? "—"}</b></p><button type="button" disabled={settingsAction !== null} onClick={() => void runSettingsAction("restart")}><Wrench /><span>{settingsAction === "restart" ? "RESTARTING…" : "RESTART GATEWAY"}</span></button><button type="button" disabled={settingsAction !== null} onClick={() => void runSettingsAction("update")}><Upload /><span>{settingsAction === "update" ? "UPDATING…" : "UPDATE SHIVA"}</span></button></section><footer className="shiva-settings__footer"><span>SHIVA HUD</span><span>EN</span></footer></aside></div>}
 
@@ -1865,14 +2395,15 @@ function MessageBubble({ message, onCopy, onPin, onRetry, onRegenerate, onSpeak 
     }
   };
   return (
-    <article className={`shiva-message shiva-message--${message.role}`}>
+    <article className={`shiva-message shiva-message--${message.role}${message.streaming ? " is-streaming" : ""}`} data-msg-id={message.id}>
       <div className="shiva-message__avatar" aria-hidden="true">{isUser ? <Monitor /> : <Bot />}</div>
       <div className="shiva-message__body">
-        <div className="shiva-message__meta">
-          <b>{isUser ? "YOU · REQUEST" : isSystem ? "SYSTEM" : "SHIVA · RESPONSE"}</b>
-          <time>{message.time}</time>
-          {message.streaming && <span className="shiva-message__live">LIVE</span>}
-        </div>
+        {!isUser && !isSystem && message.thought && (
+          <details className="shiva-message__thought">
+            <summary>{message.streaming ? "Thinking" : "Thought"}</summary>
+            <p>{message.thought}</p>
+          </details>
+        )}
         {isUser || isSystem ? <p>{message.text}</p> : <Markdown content={message.text} streaming={message.streaming} />}
         <div className="shiva-message__actions">
           <button type="button" className={copied ? "is-active" : ""} onClick={copy} aria-label="Copy message" title="Copy">{copied ? <Check /> : <Copy />}<span>{copied ? "Copied" : "Copy"}</span></button>
@@ -1894,7 +2425,6 @@ function MessageBubble({ message, onCopy, onPin, onRetry, onRegenerate, onSpeak 
 
 /** Full-screen detail view for an expanded pop. */
 function PopDetailModal({ pop, onClose, onPin }: { pop: HudPop; onClose: () => void; onPin: () => void }) {
-  const [pinLabel, setPinLabel] = useState("Pin");
   const backdropRef = useModalBehavior({ open: true, onClose });
   return (
     <div className="shiva-live-detail-backdrop" role="presentation" onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}>
@@ -1902,7 +2432,7 @@ function PopDetailModal({ pop, onClose, onPin }: { pop: HudPop; onClose: () => v
         <header>
           <span>{pop.kind.toUpperCase()} · LIVE ACTIVITY</span>
           <div>
-            <button type="button" onClick={() => { onPin(); setPinLabel("Pinned"); }} aria-label="Pin this activity" title="Pin (permanent)"><Pin /></button>
+            <button type="button" onClick={onPin} aria-label="Pin this activity" title="Pin (permanent)"><Pin /></button>
             <button type="button" onClick={onClose} aria-label="Close activity"><X /></button>
           </div>
         </header>

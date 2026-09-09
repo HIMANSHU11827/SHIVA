@@ -1,3 +1,5 @@
+// 25 pops widgetData contract — hud-pops.ts defines 25 kinds × widgetData, pop-gather.ts gathers live data
+// Contract: ALL_POP_KINDS (25) ↔ widgetData per kind via gatherForKind(); mirrored in hud-pops.test.ts
 /**
  * HUD pop model — the real-time live-preview windows that float around the
  * Shiva HUD (never over the conversation) showing what Shiva is doing.
@@ -22,26 +24,36 @@ export type PopTone =
   | "screen";
 
 export type PopKind =
+  // 25+ bespoke real-live kinds — each with its own design + live actions
+  | "screen" | "screenshot"
+  | "tools" | "tool"
   | "terminal"
-  | "browser"
-  | "websearch"
-  | "screen"
-  | "gui"
-  | "cloud"
-  | "media"
-  | "app"
-  | "tool"
+  | "skills" | "skill"
+  | "plugins" | "plugin"
+  | "mcp"
+  | "extensions" | "extension"
+  | "mic" | "mic_player"
+  | "image" | "imagesearch" | "generated" | "chotu_image"
+  | "audio"
+  | "video" | "youtube" | "yt"
+  | "music" | "music_player"
+  | "chrome" | "browser"
+  | "calculator" | "calc"
+  | "weather"
+  | "todo"
+  | "time" | "clock"
   | "file"
   | "memory"
-  | "subagent"
-  | "mcp"
-  | "plugin"
-  | "skill"
   | "gateway"
-  | "search"
+  | "search" | "websearch"
   | "document"
   | "system"
-  | "error";
+  | "app" | "window"
+  | "error"
+  // Unlimited — Shiva can invent more
+  | (string & {});
+
+export const ALL_POP_KINDS: PopKind[] = ["screen","tools","terminal","skills","plugins","mcp","extensions","mic","image","audio","video","music","youtube","chrome","calculator","weather","todo","time","file","memory","gateway","search","document","system","app"]; // 25
 
 export type PopLifetime = "temp" | "timer" | "permanent";
 
@@ -71,6 +83,8 @@ export interface HudPopAction {
   confirmedLabel?: string;
 }
 
+export type PopSize = "sm" | "md" | "lg" | "max";
+
 export interface HudPop {
   id: string;
   kind: PopKind;
@@ -86,6 +100,8 @@ export interface HudPop {
   progress?: number;
   /** Optional media/visual URL carried by the event. */
   previewUrl?: string;
+  /** Optional second URL for IMAGE-search result cards (thumb + result). */
+  previewUrl2?: string;
   lifetime: PopLifetime;
   /** For timer pops: ms to live from createdAt. */
   ttlMs?: number;
@@ -104,21 +120,22 @@ export interface HudPop {
   playing?: boolean;
   /** For media pops: current track index / label. */
   trackIndex?: number;
+  /** Unlimited widget config — size, memory flag, widget data. */
+  size?: PopSize;
+  /** If true, this pop is a saved template reused later. */
+  isTemplate?: boolean;
+  /** Template key for save/reuse (e.g. "weather:nyc", "calc:default") */
+  templateKey?: string;
+  /** Opaque widget payload — Shiva decides shape per kind (weather data, calc history, todo items, etc.) */
+  widgetData?: Record<string, unknown>;
 }
 
-/** Built-in action ids the HUD recognizes and implements directly. */
+/** Built-in action ids the HUD recognizes and implements directly — real live actions. */
 export const BUILTIN_POP_ACTIONS = new Set([
-  "start",
-  "pause",
-  "reset",
-  "confirm",
-  "dismiss",
-  "copy",
-  "play",
-  "pause-media",
-  "next",
-  "prev",
-  "add-reminder",
+  "start","pause","reset","confirm","dismiss","copy","play","pause-media","next","prev","add-reminder",
+  // 25 real actions
+  "screenshot","refresh","open","open_chrome","open_yt","record","stop","save","mirror","preview",
+  "run","enable","disable","install","open_file","open_app","search","extract",
 ]);
 
 /** Priority ladder: critical errors roll over confirmations/task results/etc. */
@@ -141,45 +158,67 @@ export function createPopId(): string {
 }
 
 export function toneForKind(kind: PopKind): PopTone {
-  switch (kind) {
-    case "terminal":
-      return "terminal";
+  const k = String(kind).toLowerCase();
+  if (k === "terminal") return "terminal";
+  if (k === "chrome" || k === "browser" || k === "websearch" || k === "search" || k === "youtube" || k === "yt") return "browser";
+  if (k === "media" || k === "video" || k === "audio" || k === "music" || k === "music_player" || k === "mic" || k === "mic_player") return "media";
+  if (k === "screen" || k === "screenshot" || k === "gui" || k === "cloud" || k === "app" || k === "generated" || k === "chotu_image" || k === "window") return "screen";
+  if (k === "memory" || k === "todo" || k === "remembered" || k === "pinned") return "mem";
+  if (k === "image" || k === "imagesearch" || k === "search image" || k === "chotu_image") return "browser";
+  if (k === "weather" || k === "skills" || k === "skill" || k === "plugins" || k === "plugin" || k === "extensions" || k === "extension" || k === "mcp" || k === "tools" || k === "tool") return "info";
+  if (k === "calculator" || k === "calc" || k === "system") return "activity";
+  if (k === "time" || k === "clock") return "info";
+  if (k === "file" || k === "document") return "info";
+  if (k === "error") return "error";
+  if (k === "success") return "success";
+  // fallback for unlimited kinds
+  switch (kind as string) {
+    case "terminal": return "terminal";
     case "browser":
     case "websearch":
-    case "search":
-      return "browser";
-    case "media":
-      return "media";
+    case "search": return "browser";
+    case "media": return "media";
     case "screen":
     case "gui":
     case "cloud":
-    case "app":
-      return "screen";
-    case "memory":
-      return "mem";
-    case "error":
-      return "error";
-    default:
-      return "activity";
+    case "app": return "screen";
+    case "memory": return "mem";
+    case "error": return "error";
+    default: return "activity";
   }
 }
 
-/** Map a normalized gateway activity into a pop kind. */
+/** Map a normalized gateway activity into a pop kind — 25 bespoke. */
 export function kindFromLabel(
   label: string,
   eventType = "",
 ): PopKind {
   const value = `${label} ${eventType}`.toLowerCase();
   if (/error/.test(value)) return "error";
+  if (/(screenshot|screen.*shout|screen capture|mirror|preview)/.test(value)) return "screen";
+  if (/(chotu.*image|thumbnail|small image)/.test(value)) return "chotu_image";
+  if (/(generated.*image|thanos|ai image)/.test(value)) return "generated";
+  if (/(image.*search|search.*image|pandora|sirius)/.test(value)) return "image";
+  if (/(music.*player|music player|spotify|play.*music)/.test(value)) return "music_player";
+  if (/(youtube|yt |open.*yt|yt.*open)/.test(value)) return "youtube";
+  if (/(chrome|open.*chrome|chrome.*open|open.*browser)/.test(value)) return "chrome";
+  if (/(mic.*player|mic player|microphone|record.*audio)/.test(value)) return "mic_player";
+  if (/(audio|sound|voice)/.test(value)) return "audio";
+  if (/(video|income.*nyc|software engineer)/.test(value)) return "video";
+  if (/(calculator|calc)/.test(value)) return "calculator";
+  if (/(weather|temperature|forecast)/.test(value)) return "weather";
+  if (/(todo|to do|task list)/.test(value)) return "todo";
+  if (/(time|clock)/.test(value)) return "time";
   if (/(terminal|shell|command|exec|bash|sh |powershell|zsh|fish|cmd)/.test(value)) return "terminal";
+  if (/(extensions|extension)/.test(value)) return "extensions";
+  if (/(tools)/.test(value)) return "tools";
+  if (/(mcp)/.test(value)) return "mcp";
+  if (/(plugin)/.test(value)) return "plugin";
+  if (/(skill)/.test(value)) return "skills";
   if (/(browser|web|search)/.test(value)) return "websearch";
-  if (/(video|audio|media|music|player|song|track|spotify|youtube)/.test(value)) return "media";
   if (/(screen|display|monitor|gui|cloud|computer)/.test(value)) return "screen";
   if (/(memory|remember|recall)/.test(value)) return "memory";
   if (/(subagent|agent)/.test(value)) return "subagent";
-  if (/(mcp)/.test(value)) return "mcp";
-  if (/(plugin)/.test(value)) return "plugin";
-  if (/(skill)/.test(value)) return "skill";
   if (/(document|pdf|sheet|slide)/.test(value)) return "document";
   if (/(file|edit|write|read)/.test(value)) return "file";
   if (/(app|window)/.test(value)) return "app";
@@ -219,4 +258,102 @@ export function formatNowWithSeconds(): string {
 /** CSS-safe z-index tier for a pop, derived from a base ladder. */
 export function popZIndex(priority: number): number {
   return 20 + Math.min(priority, 40);
+}
+
+// ── Template store (save / reuse custom pops) ──────────────────────────
+// Shiva builds a custom pop once → saves as template → reuses next time.
+
+export interface PopTemplate {
+  key: string;
+  kind: PopKind;
+  tone: PopTone;
+  title: string;
+  size?: PopSize;
+  actions?: HudPopAction[];
+  widgetData?: Record<string, unknown>;
+  savedAt: number;
+}
+
+const TEMPLATE_KEY = "shiva-hud-pop-templates";
+
+export function loadPopTemplates(): PopTemplate[] {
+  try {
+    const raw = localStorage.getItem(TEMPLATE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw) as PopTemplate[];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+export function savePopTemplate(tpl: PopTemplate): void {
+  try {
+    const all = loadPopTemplates().filter((t) => t.key !== tpl.key);
+    all.push(tpl);
+    localStorage.setItem(TEMPLATE_KEY, JSON.stringify(all.slice(-20)));
+  } catch { /* storage unavailable */ }
+}
+
+export function templateToPop(tpl: PopTemplate, overrides?: Partial<HudPop>): HudPop {
+  return {
+    id: createPopId(),
+    kind: tpl.kind,
+    tone: tpl.tone,
+    title: tpl.title,
+    body: (overrides?.body ?? tpl.widgetData?.body ?? "") as string,
+    bodyRows: overrides?.bodyRows,
+    meta: overrides?.meta,
+    previewUrl: overrides?.previewUrl,
+    previewUrl2: overrides?.previewUrl2,
+    lifetime: overrides?.lifetime ?? "temp",
+    ttlMs: overrides?.ttlMs,
+    createdAt: Date.now(),
+    priority: overrides?.priority ?? POP_PRIORITY[tpl.tone as PopTone] ?? 50,
+    requested: true,
+    detail: overrides?.detail,
+    actions: overrides?.actions ?? tpl.actions,
+    size: overrides?.size ?? tpl.size ?? "md",
+    isTemplate: true,
+    templateKey: tpl.key,
+    widgetData: tpl.widgetData,
+  };
+}
+
+// ── Auto-pin logic ──────────────────────────────────────────────────────
+// Shiva auto-pins pops based on content/priority.
+
+export function shouldAutoPinPop(pop: HudPop): boolean {
+  // Auto-pin permanent pops
+  if (pop.lifetime === "permanent") return true;
+  // Auto-pin high-priority pops
+  if (pop.priority >= 70) return true;
+  // Auto-pin memory pops
+  if (pop.kind === "memory" || pop.kind === "todo") return true;
+  // Auto-pin if Shiva explicitly requested it
+  if (pop.requested) return true;
+  return false;
+}
+
+// ── Timer system ────────────────────────────────────────────────────────
+// Timer pops count down and auto-dismiss at zero.
+
+export function getTimeRemaining(pop: HudPop): number {
+  if (pop.lifetime !== "timer" || !pop.ttlMs) return 0;
+  const elapsed = Date.now() - pop.createdAt;
+  return Math.max(0, pop.ttlMs - elapsed);
+}
+
+export function isTimerExpired(pop: HudPop): boolean {
+  if (pop.lifetime !== "timer") return false;
+  return getTimeRemaining(pop) <= 0;
+}
+
+export function formatTimeRemaining(ms: number): string {
+  const seconds = Math.ceil(ms / 1000);
+  if (seconds <= 0) return "0s";
+  if (seconds < 60) return `${seconds}s`;
+  const minutes = Math.floor(seconds / 60);
+  const remainingSeconds = seconds % 60;
+  return `${minutes}m ${remainingSeconds}s`;
 }

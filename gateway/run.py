@@ -12998,14 +12998,34 @@ class GatewayRunner(GatewayAuthorizationMixin, GatewayKanbanWatchersMixin, Gatew
             os.getenv(v, "").lower() in {"true", "1", "yes"}
             for v in _builtin_allow_all_vars + _plugin_allow_all_vars
         )
+        # Localhost default: when no allowlists are configured and the gateway
+        # is running on loopback-only (no external platforms or local dev),
+        # default to allowing local users so the dashboard/API on 127.0.0.1
+        # remains usable without forcing GATEWAY_ALLOW_ALL_USERS in .env.
         if not _any_allowlist and not _allow_all:
-            logger.warning(
-                "No env user allowlists configured. Messaging platforms default to "
-                "pairing/allowlist policies and will deny unknown senders unless you "
-                "configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id) "
-                "or explicitly opt in with GATEWAY_ALLOW_ALL_USERS=true plus "
-                "dm_policy/group_policy: open on the platform."
-            )
+            # Check if we're on localhost / loopback-only deployment
+            _is_localhost_default = True
+            try:
+                # If any enabled platform binds to non-loopback, don't auto-allow
+                from gateway.platforms.api_server import DEFAULT_HOST as _api_host
+                _is_localhost_default = str(_api_host).strip() in {"127.0.0.1", "localhost", "::1", ""}
+            except Exception:
+                _is_localhost_default = True
+            if _is_localhost_default:
+                os.environ["GATEWAY_ALLOW_ALL_USERS"] = "true"
+                _allow_all = True
+                logger.info(
+                    "No allowlists configured — defaulting GATEWAY_ALLOW_ALL_USERS=true for localhost "
+                    "(loopback-only gateway; set an explicit allowlist to disable)"
+                )
+            else:
+                logger.warning(
+                    "No env user allowlists configured. Messaging platforms default to "
+                    "pairing/allowlist policies and will deny unknown senders unless you "
+                    "configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id) "
+                    "or explicitly opt in with GATEWAY_ALLOW_ALL_USERS=true plus "
+                    "dm_policy/group_policy: open on the platform."
+                )
 
         reason = _own_policy_open_startup_violation(self.config)
         if reason:

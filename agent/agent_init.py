@@ -1157,6 +1157,25 @@ def init_agent(
     # router-based implicit auth) can apply it consistently.  Bedrock
     # Claude uses its own timeout path and is not covered here.
     _provider_timeout = get_provider_request_timeout(agent.provider, agent.model)
+    # Shiva Inference local GGUF takes up to startup_timeout (600s in
+    # C:\Users\himan\AppData\Local\shiva\config.yaml) to mmap + load the
+    # model. A short provider timeout would kill the first request before
+    # the child is ready, so the gateway would exit before ready (task
+    # agent_init.py:1159). For shiva_inference, either no cap or >=600s.
+    if agent.provider == "shiva_inference":
+        try:
+            from shiva_cli.config import load_config_readonly as _load_si_cfg
+            _si_cfg = _load_si_cfg()
+            _si_startup = float((_si_cfg.get("shiva_inference", {}) or {}).get("startup_timeout", 600))
+        except Exception:
+            _si_startup = 600.0
+        if _provider_timeout is not None and _provider_timeout < _si_startup:
+            logger.info("shiva_inference startup_timeout %.0fs exceeds provider timeout %.0fs — removing cap so model can load", _si_startup, _provider_timeout)
+            _provider_timeout = None
+        # Ensure the agent's wall-clock budget (if any) also covers the load
+        if getattr(agent, "run_budget_seconds", None) is not None and agent.run_budget_seconds < _si_startup:
+            logger.info("Extending run_budget_seconds to %.0fs to cover shiva_inference startup", _si_startup)
+            agent.run_budget_seconds = _si_startup + 30
 
     if agent.api_mode == "anthropic_messages":
         from agent.anthropic_adapter import build_anthropic_client, resolve_anthropic_token

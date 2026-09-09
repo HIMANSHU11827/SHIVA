@@ -24,7 +24,7 @@ describe("hud-pops", () => {
   it("detects kinds from labels", () => {
     expect(kindFromLabel("Running bash", "tool.start")).toBe("terminal");
     expect(kindFromLabel("Web search", "tool.progress")).toBe("websearch");
-    expect(kindFromLabel("Music player", "media.progress")).toBe("media");
+    expect(kindFromLabel("Music player", "media.progress")).toBe("music_player");
     expect(kindFromLabel("Reading file", "tool.complete")).toBe("file");
   });
 

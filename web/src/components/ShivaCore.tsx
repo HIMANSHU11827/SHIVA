@@ -266,7 +266,7 @@ function drawCore(
   context.restore();
 }
 
-export function ShivaCore({ activeSessions, cpuLoad, processing, state }: ShivaCoreProps) {
+export function ShivaCore({ activeSessions, cpuLoad, processing, state, draggable, isDragging, offset, onDragStart }: ShivaCoreProps & { draggable?: boolean; isDragging?: boolean; offset?: { x: number; y: number } | null; onDragStart?: (e: React.PointerEvent) => void }) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const stateLabel = state === "online" ? "CORE ONLINE" : state === "ready" ? "CORE READY" : "CORE OFFLINE";
   const modeLabel = processing ? "PROCESSING" : state === "offline" ? "STANDBY" : "MONITORING";
@@ -315,18 +315,26 @@ export function ShivaCore({ activeSessions, cpuLoad, processing, state }: ShivaC
     });
     observer.observe(canvas);
     reducedMotionQuery.addEventListener("change", onMotionChange);
+    // Window resize must also trigger canvas density resize (ResizeObserver on canvas alone may not fire in all layouts)
+    const onWindowResize = () => {
+      resize();
+      if (reducedMotion) render(0);
+    };
+    window.addEventListener("resize", onWindowResize);
     resize();
     frame = window.requestAnimationFrame(render);
 
     return () => {
       observer.disconnect();
       reducedMotionQuery.removeEventListener("change", onMotionChange);
+      window.removeEventListener("resize", onWindowResize);
       window.cancelAnimationFrame(frame);
     };
   }, [cpuLoad, processing, state]);
 
   return (
-    <div className="shiva-runtime-core" data-processing={processing} data-state={state} role="status" aria-label={runtimeLabel}>
+    <div className={`shiva-runtime-core ${draggable ? "is-draggable" : ""} ${isDragging ? "is-dragging" : ""}`} data-processing={processing} data-state={state} role="status" aria-label={runtimeLabel} style={offset ? { transform: `translate(${offset.x}px, ${offset.y}px)` } : undefined} onPointerDown={onDragStart}>
+      <div className="shiva-runtime-core__drag-hit" aria-hidden="true" />
       <canvas ref={canvasRef} className="shiva-runtime-core__canvas" aria-hidden="true" />
       <div className="shiva-runtime-core__identity" aria-hidden="true">
         <span className="shiva-runtime-core__eyebrow">AUTONOMOUS INTELLIGENCE CORE</span>

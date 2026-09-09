@@ -569,6 +569,9 @@ async def loop_heartbeat_forever(
                 logger.debug(
                     "stale loop-tick socket sweep failed", exc_info=True
                 )
+        # Fix 1: Windows has no start_unix_server — guard
+        if not hasattr(asyncio, "start_unix_server"):
+            raise RuntimeError("start_unix_server not available on Windows")
         tick_server = await asyncio.start_unix_server(
             _tick_socket_handler, path=str(tick_socket_path)
         )

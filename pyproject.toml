@@ -2,7 +2,7 @@
 
 [project]
 name = "shiva-agent"
-version = "0.20.6"
+version = "0.20.7-shiva"
 description = "The self-improving AI agent — creates skills from experience, improves them during use, and runs anywhere"
 readme = "README.md"
 # Upper bound is load-bearing, not cosmetic. uv resolves the project's
@@ -244,6 +244,7 @@ vision = []
 # MediaPipe is wheel-only and pulls a native build, so it stays out of the
 # base install. Keep pins in sync with the lazy entry
 # (tests/test_project_metadata.py enforces it).
+# Keep pins in sync with tools/lazy_deps.py face.mediapipe (enforced by tests/test_project_metadata.py)
 face = [
   "mediapipe==1.0.1",
   "numpy==2.4.3",
@@ -506,9 +507,10 @@ preview = true  # required for PLW1514 (unspecified-encoding) — preview rule
 # which silently corrupts any non-ASCII file content.  We had three
 # separate Windows sandbox regressions in one debug session before
 # adding the explicit encoding.  This rule keeps new code honest.
-select = ["PLW1514"]
+select = ["PLW1514","ASYNC210","ASYNC220","ASYNC221","ASYNC251"]
 
 [tool.ruff.lint.per-file-ignores]
+# ASYNC gates restored per #91912
 # Tests can intentionally exercise locale-encoding edge cases.
 "tests/**" = ["PLW1514"]
 # Skills and plugins are partially user-authored — their own conventions.

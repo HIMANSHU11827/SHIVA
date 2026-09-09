@@ -84,6 +84,12 @@ const PROFILE_SCOPED_PREFIXES = [
   "/api/model/auxiliary",
   "/api/model/moa",
   "/api/model/options",
+  // Sessions are per-profile stores (profiles/<name>/state.db). Without
+  // this, a generic fetchJSON("/api/sessions?...") would miss the
+  // ?profile= scope that api.getSessions adds explicitly, causing CLI
+  // `shiva -p <name> sessions browse` (which opens profiles/<name>/state.db
+  // via SHIVA_HOME) and the dashboard to diverge.
+  "/api/sessions",
   // A named profile keeps its own pairing whitelist, and its gateway only
   // consults that one — approving into the global store would grant access
   // the running gateway never sees.

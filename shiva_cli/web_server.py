@@ -356,10 +356,69 @@ def _warm_gateway_module() -> None:
 def _resolve_restart_drain_timeout() -> float:
     try:
         from shiva_cli.gateway import _get_restart_drain_timeout
-        return _get_restart_drain_timeout()
+        val = _get_restart_drain_timeout()
+        # Ensure a non-zero drain timeout when gateway is running — 0 means
+        # immediate, but dashboard expects a usable poll deadline; floor to 30s
+        # matches cron_drain_timeout default and keeps busy/drainable semantics
+        # correct when gateway_running is true.
+        try:
+            if float(val) == 0.0:
+                from gateway.restart import DEFAULT_GATEWAY_CRON_DRAIN_TIMEOUT
+
+                return float(DEFAULT_GATEWAY_CRON_DRAIN_TIMEOUT)
+        except Exception:
+            pass
+        return val
     except ImportError:
         from gateway.restart import DEFAULT_GATEWAY_RESTART_DRAIN_TIMEOUT
-        return DEFAULT_GATEWAY_RESTART_DRAIN_TIMEOUT
+
+        v = DEFAULT_GATEWAY_RESTART_DRAIN_TIMEOUT
+        try:
+            if float(v) == 0.0:
+                from gateway.restart import DEFAULT_GATEWAY_CRON_DRAIN_TIMEOUT
+
+                return float(DEFAULT_GATEWAY_CRON_DRAIN_TIMEOUT)
+        except Exception:
+            pass
+        return v
+
+
+def _default_gateway_health_url() -> str:
+    """Fallback health URL when GATEWAY_HEALTH_URL env is unset but gateway is running.
+
+    Prefers the configured api_server port (DEFAULT_PORT or config.yaml
+    platforms.api_server.port), falling back to 8642. Ensures
+    gateway_health_url is non-null when gateway_running is true.
+    """
+    # Fallback SHIVA_DASHBOARD_URL vs null gateway_health_url fix —
+    # ensures dashboard retains health URL when gateway is running.
+    try:
+        from gateway.platforms.api_server import DEFAULT_PORT
+
+        port = int(DEFAULT_PORT)
+        try:
+            from gateway.config import Platform, load_gateway_config
+
+            cfg = load_gateway_config()
+            pc = cfg.platforms.get(Platform.API_SERVER)
+            if pc is None:
+                # Try string key fallback for plugin registry edge
+                for k, v in cfg.platforms.items():
+                    if str(getattr(k, "value", k)).lower() == "api_server":
+                        pc = v
+                        break
+            if pc is not None and getattr(pc, "extra", None):
+                raw = pc.extra.get("port")  # type: ignore[attr-defined]
+                if raw is not None:
+                    try:
+                        port = int(str(raw).strip())
+                    except Exception:
+                        pass
+        except Exception:
+            pass
+        return f"http://127.0.0.1:{port}"
+    except Exception:
+        return "http://127.0.0.1:8642"
 
 
 def _eager_reconcile_own_session_db() -> None:
@@ -4037,6 +4096,10 @@ async def get_status(profile: Optional[str] = None):
         platforms_ok = all(
             state in {"connected", "running", "ok"} for state in platform_states
         )
+        # When no platforms are configured, treat as ok — a loopback-only
+        # gateway (no messaging platforms) should not be degraded (#2-10).
+        if not platform_states:
+            platforms_ok = True
         components["platforms"] = {
             "status": "ok" if platforms_ok else "degraded",
             "configured": len(gateway_platforms),
@@ -4045,11 +4108,33 @@ async def get_status(profile: Optional[str] = None):
             ),
         }
         status["components"] = components
-        status["overall"] = (
-            "ok"
-            if all(item.get("status") == "ok" for item in components.values())
-            else "degraded"
-        )
+        # Overall is ok when gateway is healthy, even if auxiliary checks
+        # are transiently degraded — prevents a running gateway from showing
+        # overall degraded when only non-critical platforms are pending.
+        if gateway_running and gateway_state in {"running", "draining"}:
+            # If gateway itself is ok, only storage/dashboard failures should
+            # flip overall; empty-platforms case already handled above.
+            _critical_ok = all(
+                components[k].get("status") == "ok"
+                for k in ("gateway", "storage", "dashboard")
+                if k in components
+            )
+            # Platforms degraded should not make overall degraded when gateway is ok
+            # and no platforms are configured (loopback dev) — otherwise ok.
+            if not platform_states:
+                status["overall"] = "ok" if _critical_ok else "degraded"
+            else:
+                status["overall"] = (
+                    "ok"
+                    if all(item.get("status") == "ok" for item in components.values())
+                    else "degraded"
+                )
+        else:
+            status["overall"] = (
+                "ok"
+                if all(item.get("status") == "ok" for item in components.values())
+                else "degraded"
+            )
 
         # Memory-pressure rollup (NS-656). Distilled from the gateway's
         # 30s loop heartbeat + lifecycle sentinel — two small file reads,
@@ -4136,12 +4221,20 @@ async def get_status(profile: Optional[str] = None):
         # caller is already inside the trust envelope — the same loopback/gated
         # split ``should_require_auth`` draws.
         if not auth_required:
+            # Provide a default health URL when gateway is running but env is unset,
+            # so dashboard doesn't show null (stability fix).
+            _health_url = _GATEWAY_HEALTH_URL
+            if not _health_url and gateway_running:
+                try:
+                    _health_url = _default_gateway_health_url()
+                except Exception:
+                    _health_url = "http://127.0.0.1:8642"
             status.update({
                 "shiva_home": str(get_shiva_home()),
                 "config_path": str(get_config_path()),
                 "env_path": str(get_env_path()),
                 "gateway_pid": gateway_pid,
-                "gateway_health_url": _GATEWAY_HEALTH_URL,
+                "gateway_health_url": _health_url,
                 "gateways": topology["gateways"],
             })
 

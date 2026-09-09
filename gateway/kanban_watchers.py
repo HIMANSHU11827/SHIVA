@@ -7,6 +7,7 @@ notifications/artifacts, and drive the multi-agent dispatcher. They use only
 ``self._kanban_*`` call sites resolve identically via the MRO, making this a
 behavior-neutral move that lifts ~1,000 LOC out of run.py.
 """
+# NOTE(throttle): kanban watcher loops are intentionally throttled via asyncio.sleep intervals (notifier 5s, dispatcher 60s) — avoid unthrottled busy polling; keep sleeps intact
 
 from __future__ import annotations
 
@@ -151,7 +152,60 @@ def _acquire_singleton_lock(lock_path) -> "tuple[Optional[object], str]":
         return None, "unavailable"
     if not _try_acquire_file_lock(handle):
         handle.close()
+        # On contention, re-check if holder PID from file is dead (Windows mandatory
+        # lock can linger briefly after SIGKILL). If so, treat as stale and allow
+        # retry on next tick rather than permanently contended.
+        try:
+            _p = Path(lock_path)
+            _content = ""
+            try:
+                _content = _p.read_text(encoding="utf-8", errors="ignore").strip()
+            except Exception:
+                _content = ""
+            if _content:
+                _pid = None
+                try:
+                    import json as _json
+
+                    _data = _json.loads(_content)
+                    if isinstance(_data, dict):
+                        _pid = _data.get("pid")
+                except Exception:
+                    try:
+                        _pid = int(_content.strip().split()[0])
+                    except Exception:
+                        _pid = None
+                if _pid is not None:
+                    try:
+                        from gateway.status import _pid_exists
+
+                        if not _pid_exists(int(_pid)):
+                            try:
+                                _p.unlink(missing_ok=True)
+                            except Exception:
+                                pass
+                    except Exception:
+                        pass
+        except Exception:
+            pass
         return None, "contended"
+    # Successfully holding lock — stamp with PID for future stale detection
+    try:
+        handle.seek(0)
+        handle.truncate()
+        import json as _json
+        import os as _os
+
+        _json.dump({"pid": _os.getpid(), "time": __import__("time").time()}, handle)
+        handle.flush()
+        try:
+            import os as _os2
+
+            _os2.fsync(handle.fileno())
+        except Exception:
+            pass
+    except Exception:
+        pass
     return handle, "held"
 
 

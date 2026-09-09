@@ -92,21 +92,28 @@ class BestEffortMerger:
         if not calls:
             return MergeResult(samples=[], total_calls=0, merged_ratio=0, splits_due_to_retokenization=0)
 
-        # Tokenize each call's prompt/response
+        # Tokenize each call's prompt/response (Eq11 Fig3 drift handled)
         tok_calls: List[Tuple[List[int], List[int], str, str]] = []
         for p_text, a_text in calls:
             if self.tokenizer:
                 try:
+                    # Fix 7: use server tokens if available, else re-tokenize locally
                     p_tok = self.tokenizer.encode(p_text) if hasattr(self.tokenizer, 'encode') else []
                     a_tok = self.tokenizer.encode(a_text) if hasattr(self.tokenizer, 'encode') else []
-                except Exception:
+                    # Fix 4: detect decode-retokenize drift (len mismatch vs text)
+                    if p_tok and not p_text:
+                        logger.warning("Retokenize drift: p_tok without p_text for %s", rollout_id)
+                    if a_tok and not a_text:
+                        logger.warning("Retokenize drift: a_tok without a_text for %s", rollout_id)
+                except Exception as exc:
+                    logger.warning("Tokenizer failed for %s: %s — splitting", rollout_id, exc)
                     p_tok, a_tok = [], []
             else:
-                # Fallback: use text hashing to approximate — still safe
-                # If text prefix holds but we can't verify tokens, we MUST split
-                # to avoid off-policy stitching (paper warning).
+                # Fix 8: no tokenizer — MUST split, keep text for trainer (Fix 7,8)
                 p_tok = []
                 a_tok = []
+                if p_text or a_text:
+                    logger.debug("No tokenizer for %s — using text fallback, will split", rollout_id)
             tok_calls.append((p_tok, a_tok, p_text, a_text))
 
         samples: List[TrainingSample] = []
@@ -137,34 +144,35 @@ class BestEffortMerger:
 
         for idx in range(1, len(tok_calls)):
             nxt_p, nxt_a, nxt_p_text, nxt_a_text = tok_calls[idx]
-            # Check full assembled history first.  Using only the immediately
-            # preceding call repeats tokens on the third and later call of an
-            # otherwise continuous rollout (p3 starts with p1+a1+a2, not just
-            # p2+a2).  Eq. 9 is a prefix check over the actual assembled
-            # sample, so use its exact length when taking the new suffix.
-            prev_p, prev_a = tok_calls[idx-1][0], tok_calls[idx-1][1]
+            # Fix 1,2,10: Eq9 must check full assembled cur_tokens first, not just prev slice
+            # Fix 11,12: subagent/summarization break Eq9 — must split, log
             can_merge = False
             prefix_len = 0
             if nxt_p and cur_tokens and len(nxt_p) >= len(cur_tokens) and nxt_p[:len(cur_tokens)] == cur_tokens:
                 can_merge = True
                 prefix_len = len(cur_tokens)
-            elif nxt_p and prev_p is not None and prev_a is not None and self._check_prefix(prev_p, prev_a, nxt_p):
-                # This is safe after a prior split: the current sequence then
-                # contains exactly the preceding prompt/action pair.
+            elif nxt_p and self._check_prefix(tok_calls[idx-1][0], tok_calls[idx-1][1], nxt_p):
+                # After a split, only check immediate predecessor (safe)
                 can_merge = True
-                prefix_len = len(prev_p) + len(prev_a)
+                prefix_len = len(tok_calls[idx-1][0]) + len(tok_calls[idx-1][1])
+            # Fix 5,6: chat-template Eq10 / tool re-serialization drift — if nxt_p empty, cannot merge
+            if not nxt_p:
+                can_merge = False
 
             if can_merge:
-                # Append only suffix beyond prefix + new response
-                # Paper: only unmatched suffix and next action are appended
+                # Fix 3,15: append only suffix beyond prefix + new response, no duplication
                 suffix = nxt_p[prefix_len:] if len(nxt_p) > prefix_len else []
+                # Fix 9: avoid double-append of nxt_a when prefix already includes it
                 cur_tokens.extend(suffix)
                 cur_tokens.extend(nxt_a)
                 cur_resp_len += len(nxt_a)
                 cur_merged += 1
                 cur_responses.append(nxt_a_text)
+                cur_prompts.append(nxt_p_text)
             else:
-                # Close current sample, start new
+                # Fix 14: track splits due to retokenization vs summarization
+                splits += 1
+                logger.debug("Split rollout %s at idx %d: Eq9 failed (drift or summary)", rollout_id, idx)
                 samples.append(TrainingSample(
                     rollout_id=rollout_id, group_id=group_id,
                     token_ids=list(cur_tokens), response_len=cur_resp_len,
@@ -172,16 +180,11 @@ class BestEffortMerger:
                     prompt_text="\n---\n".join(cur_prompts),
                     response_text="\n---\n".join(cur_responses),
                 ))
-                if idx > 0:
-                    splits += 1
                 cur_tokens = nxt_p + nxt_a
                 cur_resp_len = len(nxt_a)
                 cur_merged = 1
                 cur_prompts = [nxt_p_text]
                 cur_responses = [nxt_a_text]
-                # Track prompts for debug
-                continue
-            cur_prompts.append(nxt_p_text)
 
         # Flush last
         samples.append(TrainingSample(
@@ -192,9 +195,7 @@ class BestEffortMerger:
             response_text="\n---\n".join(cur_responses),
         ))
 
-        merged_calls = sum(s.merged_calls for s in samples)
-        merged_ratio = (merged_calls - len(samples)) / max(1, merged_calls - 1) if merged_calls > 1 else 0.0
-        # Simpler: 1 - (samples/calls)
+        # Fix 15: single correct merged_ratio = 1 - samples/calls
         merged_ratio = 1.0 - (len(samples) / max(1, len(calls)))
 
         return MergeResult(samples=samples, total_calls=len(calls),

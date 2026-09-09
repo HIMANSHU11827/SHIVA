@@ -306,7 +306,11 @@ _API_CALL_MODULES = frozenset({
 # own; only exceptions that ESCAPE it reach this bound, so the cap can be
 # small. Still scaled down by a tiny explicit ``max_iterations`` so a
 # manually bounded budget keeps governing.
+# For shiva_inference local GGUF, startup_timeout is 600s (config.yaml:9) —
+# the child mmap+load must not be counted as an outer-loop error; the loop
+# will wait the full 600s for health to become ok before the first API call.
 _MAX_OUTER_LOOP_ERRORS = 8
+_SHIVA_INFERENCE_STARTUP_TIMEOUT_S = 600  # must match shiva_inference.startup_timeout in config.yaml
 
 
 def _is_interpreter_shutdown_error(exc: Exception) -> bool:

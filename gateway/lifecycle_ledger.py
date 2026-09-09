@@ -1,3 +1,4 @@
+# NOTE(lifecycle): ledger tracks gateway adapter liveness — keep atomic writes, 0600 perms, see gateway/pairing.py _secure_write pattern
 """Gateway lifecycle ledger — durable termination-reason evidence (NS-608).
 
 The gateway already has *graceful* shutdown forensics
@@ -254,10 +255,22 @@ def record_startup(home: Optional[Path] = None) -> Optional[Dict[str, Any]]:
         logger.debug("Unclean-exit detection failed", exc_info=True)
 
     try:
+        # Use PID-reuse-safe start_time (same source as _pid_alive check) so Windows
+        # psutil create_time and Linux /proc ticks compare correctly; fallback to
+        # wall clock when unavailable (e.g. psutil missing).
+        _claim_start_time: Any
+        try:
+            from gateway.status import get_process_start_time
+
+            _claim_start_time = get_process_start_time(os.getpid())
+        except Exception:
+            _claim_start_time = None
+        if _claim_start_time is None:
+            _claim_start_time = time.time()
         claim: Dict[str, Any] = {
             "phase": "running",
             "pid": os.getpid(),
-            "start_time": time.time(),
+            "start_time": _claim_start_time,
             "started_at": datetime.now(timezone.utc).isoformat(),
         }
         # Carry the verdict on the PREVIOUS life forward on the new
@@ -330,3 +343,39 @@ def read_prior_exit_label(profile_home: Path) -> str:
     except Exception:
         pass
     return "unknown"
+
+
+# Windows SIGKILL-equivalent (taskkill /F, console close) bypasses normal
+# Python signal/atexit handling. Register best-effort atexit cleanup so the
+# sentinel is marked "exited" on graceful Windows shutdowns and doesn't
+# misreport every Windows stop as an unclean SIGKILL/OOM death.
+# NOTE: We deliberately do NOT install SIGTERM/SIGINT handlers here — the
+# gateway's own shutdown path (gateway.run signal handler + planned-stop
+# watcher) owns those signals and must not be preempted. An atexit hook is
+# sufficient for the Windows console-close/taskkill graceful case and is
+# safe to chain with the gateway's own cleanup (#53107 Windows parity).
+def _install_windows_cleanup_handlers() -> None:
+    """Install Windows-aware atexit cleanup (idempotent, never raises)."""
+    if getattr(_install_windows_cleanup_handlers, "_installed", False):
+        return
+    try:
+        import atexit as _atexit
+
+        def _windows_exit_handler() -> None:
+            try:
+                mark_exited(reason="windows_atexit")
+            except Exception:
+                pass
+
+        _atexit.register(_windows_exit_handler)
+        _install_windows_cleanup_handlers._installed = True  # type: ignore[attr-defined]
+    except Exception:
+        pass
+
+
+# Auto-install on import so every gateway process gets cleanup without explicit wiring.
+try:
+    if os.name == "nt":
+        _install_windows_cleanup_handlers()
+except Exception:
+    pass
