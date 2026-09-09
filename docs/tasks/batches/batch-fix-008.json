@@ -1,0 +1,2806 @@
+{
+  "batch": 8,
+  "range": "FIX 0701-0800",
+  "tasks": [
+    {
+      "id": "SHIVA-FIX-0701",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #1",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #1 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0702",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #2",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #2 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0703",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #3",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #3 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0704",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #4",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #4 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0705",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #5",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #5 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0706",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #6",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #6 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0707",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #7",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #7 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0708",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #8",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #8 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0709",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #9",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #9 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0710",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #10",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #10 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0711",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #11",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #11 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0712",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #12",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #12 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0713",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #13",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #13 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0714",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #14",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #14 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0715",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #15",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #15 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0716",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #16",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #16 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0717",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #17",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #17 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0718",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #18",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #18 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0719",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #19",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #19 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0720",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #20",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #20 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0721",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #21",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #21 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0722",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #22",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #22 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0723",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #23",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #23 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0724",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #24",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #24 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0725",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #25",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #25 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0726",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #26",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #26 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0727",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #27",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #27 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0728",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #28",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #28 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0729",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #29",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #29 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0730",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #30",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #30 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0731",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #31",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #31 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0732",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #32",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #32 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0733",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #33",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #33 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0734",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #34",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #34 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0735",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #35",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #35 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0736",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #36",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #36 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0737",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #37",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #37 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0738",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #38",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #38 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0739",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #39",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #39 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0740",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #40",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #40 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0741",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #41",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #41 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0742",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #42",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #42 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0743",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #43",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #43 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0744",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #44",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #44 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0745",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #45",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #45 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0746",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #46",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #46 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0747",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #47",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #47 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0748",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #48",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #48 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0749",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #49",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #49 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0750",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #50",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #50 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0751",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #51",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #51 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0752",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #52",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #52 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0753",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #53",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #53 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0754",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #54",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #54 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0755",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #55",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #55 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0756",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #56",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #56 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0757",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #57",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #57 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0758",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #58",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #58 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0759",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #59",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #59 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0760",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #60",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #60 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0761",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #61",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #61 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0762",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #62",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #62 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0763",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #63",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #63 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0764",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #64",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #64 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0765",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #65",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #65 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0766",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #66",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #66 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0767",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #67",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #67 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0768",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #68",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #68 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0769",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #69",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #69 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0770",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #70",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #70 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0771",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #71",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #71 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0772",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #72",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #72 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0773",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #73",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #73 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0774",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #74",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #74 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0775",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #75",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #75 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0776",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #76",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #76 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0777",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #77",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #77 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0778",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #78",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #78 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0779",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #79",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #79 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0780",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #80",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #80 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0781",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #81",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #81 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0782",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #82",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #82 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0783",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #83",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #83 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0784",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #84",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #84 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0785",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #85",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #85 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0786",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #86",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #86 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0787",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #87",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #87 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0788",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #88",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #88 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0789",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #89",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #89 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0790",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #90",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #90 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0791",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #91",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #91 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0792",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #92",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #92 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0793",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #93",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #93 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0794",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #94",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #94 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0795",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #95",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #95 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0796",
+      "category": "3-AgentLightning",
+      "title": "Add tests for agent_lightning/advantage.py #96",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/advantage.py:1"
+      ],
+      "root_cause": "No tests, 5300B",
+      "spec": "Fix Add tests for agent_lightning/advantage.py #96 in 3-AgentLightning. Check agent/agent_lightning/advantage.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0797",
+      "category": "3-AgentLightning",
+      "title": "Validate arXiv:2608.17528 future date #97",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/__init__.py:1"
+      ],
+      "root_cause": "Future date spec risk",
+      "spec": "Fix Validate arXiv:2608.17528 future date #97 in 3-AgentLightning. Check agent/agent_lightning/__init__.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0798",
+      "category": "3-AgentLightning",
+      "title": "Wire HACKING_PATTERNS monitor to loop #98",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/monitor.py:20"
+      ],
+      "root_cause": "Monitor exists but not wired to conversation_loop.py",
+      "spec": "Fix Wire HACKING_PATTERNS monitor to loop #98 in 3-AgentLightning. Check agent/agent_lightning/monitor.py:20, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0799",
+      "category": "3-AgentLightning",
+      "title": "Add docs for merger.py RL merger #99",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/merger.py:1"
+      ],
+      "root_cause": "9002B no docs",
+      "spec": "Fix Add docs for merger.py RL merger #99 in 3-AgentLightning. Check agent/agent_lightning/merger.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0800",
+      "category": "3-AgentLightning",
+      "title": "Fix loss.py reward calc #100",
+      "severity": "P1",
+      "affected_files": [
+        "agent/agent_lightning/loss.py:1"
+      ],
+      "root_cause": "4335B unreviewed",
+      "spec": "Fix Fix loss.py reward calc #100 in 3-AgentLightning. Check agent/agent_lightning/loss.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    }
+  ]
+}

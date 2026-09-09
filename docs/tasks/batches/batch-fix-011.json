@@ -1,0 +1,2806 @@
+{
+  "batch": 11,
+  "range": "FIX 1001-1100",
+  "tasks": [
+    {
+      "id": "SHIVA-FIX-1001",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #1",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #1 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1002",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #2",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #2 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1003",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #3",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #3 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1004",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #4",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #4 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1005",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #5",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #5 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1006",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #6",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #6 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1007",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #7",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #7 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1008",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #8",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #8 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1009",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #9",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #9 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1010",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #10",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #10 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1011",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #11",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #11 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1012",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #12",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #12 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1013",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #13",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #13 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1014",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #14",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #14 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1015",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #15",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #15 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1016",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #16",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #16 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1017",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #17",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #17 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1018",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #18",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #18 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1019",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #19",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #19 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1020",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #20",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #20 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1021",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #21",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #21 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1022",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #22",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #22 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1023",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #23",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #23 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1024",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #24",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #24 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1025",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #25",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #25 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1026",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #26",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #26 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1027",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #27",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #27 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1028",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #28",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #28 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1029",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #29",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #29 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1030",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #30",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #30 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1031",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #31",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #31 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1032",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #32",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #32 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1033",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #33",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #33 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1034",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #34",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #34 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1035",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #35",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #35 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1036",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #36",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #36 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1037",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #37",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #37 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1038",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #38",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #38 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1039",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #39",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #39 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1040",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #40",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #40 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1041",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #41",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #41 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1042",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #42",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #42 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1043",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #43",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #43 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1044",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #44",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #44 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1045",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #45",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #45 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1046",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #46",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #46 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1047",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #47",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #47 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1048",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #48",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #48 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1049",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #49",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #49 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1050",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #50",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #50 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1051",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #51",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #51 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1052",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #52",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #52 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1053",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #53",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #53 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1054",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #54",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #54 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1055",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #55",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #55 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1056",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #56",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #56 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1057",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #57",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #57 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1058",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #58",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #58 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1059",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #59",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #59 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1060",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #60",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #60 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1061",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #61",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #61 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1062",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #62",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #62 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1063",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #63",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #63 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1064",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #64",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #64 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1065",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #65",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #65 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1066",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #66",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #66 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1067",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #67",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #67 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1068",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #68",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #68 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1069",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #69",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #69 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1070",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #70",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #70 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1071",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #71",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #71 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1072",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #72",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #72 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1073",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #73",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #73 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1074",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #74",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #74 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1075",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #75",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #75 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1076",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #76",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #76 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1077",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #77",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #77 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1078",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #78",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #78 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1079",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #79",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #79 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1080",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #80",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #80 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1081",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #81",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #81 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1082",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #82",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #82 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1083",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #83",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #83 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1084",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #84",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #84 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1085",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #85",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #85 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1086",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #86",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #86 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1087",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #87",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #87 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1088",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #88",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #88 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1089",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #89",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #89 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1090",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #90",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #90 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1091",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #91",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #91 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1092",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #92",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #92 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1093",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #93",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #93 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1094",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #94",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #94 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1095",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #95",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #95 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1096",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #96",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #96 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1097",
+      "category": "4-Inference",
+      "title": "Ignore .shiva_inference temp demo.gguf #97",
+      "severity": "P1",
+      "affected_files": [
+        ".gitignore:1"
+      ],
+      "root_cause": "Temp demo.gguf/llama-server.exe left in repo",
+      "spec": "Fix Ignore .shiva_inference temp demo.gguf #97 in 4-Inference. Check .gitignore:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1098",
+      "category": "4-Inference",
+      "title": "Test shiva_inference.py Vulkan offload #98",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:1"
+      ],
+      "root_cause": "35KB +81/- unstaged, no Vulkan test",
+      "spec": "Fix Test shiva_inference.py Vulkan offload #98 in 4-Inference. Check shiva_cli/shiva_inference.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1099",
+      "category": "4-Inference",
+      "title": "Add runner timeout & cleanup #99",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference_runner.py:1"
+      ],
+      "root_cause": "2725B no timeout",
+      "spec": "Fix Add runner timeout & cleanup #99 in 4-Inference. Check shiva_cli/shiva_inference_runner.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1100",
+      "category": "4-Inference",
+      "title": "Handle vision.gguf missing #100",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:200"
+      ],
+      "root_cause": "No graceful missing model handling",
+      "spec": "Fix Handle vision.gguf missing #100 in 4-Inference. Check shiva_cli/shiva_inference.py:200, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    }
+  ]
+}

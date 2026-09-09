@@ -1,0 +1,2806 @@
+{
+  "batch": 21,
+  "range": "FIX 2001-2100",
+  "tasks": [
+    {
+      "id": "SHIVA-FIX-2001",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #1",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #1 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2002",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #2",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #2 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2003",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #3",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #3 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2004",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #4",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #4 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2005",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #5",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #5 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2006",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #6",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #6 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2007",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #7",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #7 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2008",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #8",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #8 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2009",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #9",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #9 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2010",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #10",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #10 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2011",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #11",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #11 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2012",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #12",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #12 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2013",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #13",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #13 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2014",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #14",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #14 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2015",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #15",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #15 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2016",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #16",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #16 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2017",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #17",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #17 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2018",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #18",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #18 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2019",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #19",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #19 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2020",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #20",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #20 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2021",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #21",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #21 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2022",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #22",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #22 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2023",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #23",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #23 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2024",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #24",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #24 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2025",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #25",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #25 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2026",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #26",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #26 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2027",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #27",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #27 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2028",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #28",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #28 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2029",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #29",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #29 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2030",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #30",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #30 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2031",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #31",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #31 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2032",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #32",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #32 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2033",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #33",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #33 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2034",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #34",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #34 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2035",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #35",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #35 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2036",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #36",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #36 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2037",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #37",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #37 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2038",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #38",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #38 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2039",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #39",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #39 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2040",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #40",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #40 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2041",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #41",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #41 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2042",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #42",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #42 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2043",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #43",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #43 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2044",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #44",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #44 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2045",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #45",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #45 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2046",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #46",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #46 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2047",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #47",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #47 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2048",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #48",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #48 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2049",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #49",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #49 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2050",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #50",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #50 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2051",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #51",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #51 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2052",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #52",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #52 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2053",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #53",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #53 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2054",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #54",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #54 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2055",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #55",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #55 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2056",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #56",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #56 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2057",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #57",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #57 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2058",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #58",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #58 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2059",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #59",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #59 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2060",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #60",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #60 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2061",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #61",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #61 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2062",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #62",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #62 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2063",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #63",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #63 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2064",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #64",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #64 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2065",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #65",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #65 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2066",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #66",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #66 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2067",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #67",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #67 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2068",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #68",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #68 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2069",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #69",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #69 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2070",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #70",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #70 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2071",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #71",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #71 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2072",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #72",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #72 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2073",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #73",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #73 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2074",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #74",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #74 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2075",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #75",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #75 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2076",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #76",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #76 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2077",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #77",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #77 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2078",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #78",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #78 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2079",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #79",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #79 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2080",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #80",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #80 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2081",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #81",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #81 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2082",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #82",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #82 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2083",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #83",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #83 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2084",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #84",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #84 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2085",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #85",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #85 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2086",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #86",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #86 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2087",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #87",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #87 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2088",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #88",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #88 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2089",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #89",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #89 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2090",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #90",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #90 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2091",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #91",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #91 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2092",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #92",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #92 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2093",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #93",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #93 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2094",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #94",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #94 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2095",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #95",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #95 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2096",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #96",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #96 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2097",
+      "category": "7-Build",
+      "title": "Regenerate uv.lock after face extra #97",
+      "severity": "P1",
+      "affected_files": [
+        "uv.lock:1"
+      ],
+      "root_cause": "uv sync will fail parity check",
+      "spec": "Fix Regenerate uv.lock after face extra #97 in 7-Build. Check uv.lock:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2098",
+      "category": "7-Build",
+      "title": "Build web to shiva_cli/web_dist verify #98",
+      "severity": "P1",
+      "affected_files": [
+        "shiva_cli/web_dist:1"
+      ],
+      "root_cause": "Untracked build output",
+      "spec": "Fix Build web to shiva_cli/web_dist verify #98 in 7-Build. Check shiva_cli/web_dist:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2099",
+      "category": "7-Build",
+      "title": "Fix Dockerfile s6-overlay cache #99",
+      "severity": "P1",
+      "affected_files": [
+        "Dockerfile:92"
+      ],
+      "root_cause": "Supervision stage cache",
+      "spec": "Fix Fix Dockerfile s6-overlay cache #99 in 7-Build. Check Dockerfile:92, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2100",
+      "category": "7-Build",
+      "title": "Add windows-venv-e2e SHIVA_HOME lane #100",
+      "severity": "P1",
+      "affected_files": [
+        ".github/workflows/tests.yml:1"
+      ],
+      "root_cause": "No lane for profile switching",
+      "spec": "Fix Add windows-venv-e2e SHIVA_HOME lane #100 in 7-Build. Check .github/workflows/tests.yml:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    }
+  ]
+}

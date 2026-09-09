@@ -1,0 +1,264 @@
+/* Music pop animation identity: spinning vinyl disc + glowing tonearm while playing.
+   Entrance: pop-in on the widget root + staggered child-in for track rows.
+   Theme glow: var(--pop-accent) / var(--pop-glow) with fallbacks. Layout lives in shared pop styles. */
+
+@keyframes shiva-music-pop-in {
+  from { opacity: 0; transform: scale(0.92) translateY(12px); }
+  60% { opacity: 1; transform: scale(1.02) translateY(-1px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes shiva-music-child-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes shiva-vinyl-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shiva-music-sheen {
+  0% { transform: translateX(-120%) skewX(-18deg); opacity: 0; }
+  25% { opacity: 1; }
+  100% { transform: translateX(320%) skewX(-18deg); opacity: 0; }
+}
+
+@keyframes shiva-music-tonearm-glow {
+  0%, 100% { box-shadow: 0 0 0.4rem var(--pop-glow, rgba(168, 85, 247, 0.45)), 0 0 1rem rgba(168, 85, 247, 0.25); }
+  50% { box-shadow: 0 0 0.9rem var(--pop-glow, rgba(168, 85, 247, 0.65)), 0 0 1.8rem rgba(168, 85, 247, 0.4); }
+}
+
+.shiva-pop__widget--music {
+  --music-accent: var(--pop-accent, #c084fc);
+  --music-glow: var(--pop-glow, rgba(168, 85, 247, 0.35));
+  position: relative;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--music-accent) 55%, transparent);
+  border-radius: 0.75rem;
+  background:
+    linear-gradient(135deg, rgba(168, 85, 247, 0.12), transparent 40%),
+    radial-gradient(110% 80% at 50% 0%, rgba(192, 132, 252, 0.14), transparent 60%),
+    rgba(14, 6, 24, 0.78);
+  box-shadow:
+    0 0 1rem var(--music-glow),
+    0 0.6rem 1.6rem rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  animation: shiva-music-pop-in 0.4s cubic-bezier(0.2, 0.9, 0.25, 1.15) backwards;
+  transition: translate 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.shiva-pop__widget--music::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--music-accent), transparent);
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.shiva-pop__widget--music:hover {
+  translate: 0 -2px;
+  border-color: color-mix(in srgb, var(--music-accent) 80%, white 10%);
+  box-shadow:
+    0 0 1.5rem var(--music-glow),
+    0 0.9rem 2rem rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* Staggered entrance for direct children — CSS nth-child only, no inline delays */
+.shiva-pop__widget--music > * {
+  animation: shiva-music-child-in 0.34s ease-out backwards;
+}
+
+.shiva-pop__widget--music > :nth-child(2) { animation-delay: 0.05s; }
+.shiva-pop__widget--music > :nth-child(3) { animation-delay: 0.1s; }
+.shiva-pop__widget--music > :nth-child(4) { animation-delay: 0.15s; }
+.shiva-pop__widget--music > :nth-child(5) { animation-delay: 0.2s; }
+.shiva-pop__widget--music > :nth-child(n + 6) { animation-delay: 0.25s; }
+
+.shiva-pop__vinyl {
+  position: relative;
+  width: 4.5rem;
+  height: 4.5rem;
+  flex: none;
+  align-self: center;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at center, var(--music-accent) 0 11%, #2a1230 12% 14%, transparent 15%),
+    conic-gradient(from 0deg, rgba(255, 255, 255, 0.09), transparent 22%, rgba(255, 255, 255, 0.05) 40%, transparent 58%, rgba(255, 255, 255, 0.09) 78%, transparent),
+    repeating-radial-gradient(circle at center, #1c0b26 0 2px, #2e1540 2px 4px);
+  border: 1px solid color-mix(in srgb, var(--music-accent) 60%, transparent);
+  box-shadow: 0 0 1rem rgba(168, 85, 247, 0.25), inset 0 0 0.8rem rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.shiva-pop__vinyl::after {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background: linear-gradient(115deg, transparent 42%, rgba(255, 255, 255, 0.16) 50%, transparent 58%);
+  pointer-events: none;
+  opacity: 0;
+}
+
+.shiva-pop__vinyl-label {
+  position: relative;
+  z-index: 1;
+  max-width: 90%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.5rem;
+  letter-spacing: 0.04em;
+  color: #f5e8ff;
+  text-shadow: 0 0 0.4rem rgba(192, 132, 252, 0.7);
+}
+
+.shiva-pop__vinyl--spinning {
+  animation: shiva-vinyl-spin 6s linear infinite;
+  border-color: var(--music-accent);
+  box-shadow: 0 0 1.4rem var(--music-glow), inset 0 0 0.8rem rgba(0, 0, 0, 0.6);
+}
+
+.shiva-pop__vinyl--spinning::after {
+  opacity: 1;
+  animation: shiva-vinyl-spin 6s linear infinite;
+}
+
+/* Tonearm: decorative arm parked top-right; swings on + glows while playing */
+.shiva-pop__tonearm {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.9rem;
+  width: 3px;
+  height: 3.4rem;
+  border-radius: 999px;
+  background: linear-gradient(to bottom, #f5e8ff, var(--music-accent));
+  opacity: 0.65;
+  transform-origin: top center;
+  transform: rotate(-24deg);
+  transition: transform 0.45s cubic-bezier(0.3, 1.2, 0.4, 1), opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.shiva-pop__tonearm::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  background: radial-gradient(circle at 35% 35%, #fff, var(--music-accent) 60%, #4c1d95);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.shiva-pop__tonearm::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  background: var(--music-accent);
+  opacity: 0.7;
+}
+
+.shiva-pop__widget--music.shiva-pop__widget--playing .shiva-pop__tonearm {
+  transform: rotate(8deg);
+  opacity: 1;
+  animation: shiva-music-tonearm-glow 2.2s ease-in-out infinite;
+}
+
+.shiva-pop__music-title {
+  text-shadow: 0 0 0.6rem rgba(192, 132, 252, 0.45);
+}
+
+.shiva-pop__music-progress {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--music-accent) 35%, transparent);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.shiva-pop__music-progress:hover {
+  border-color: var(--music-accent);
+  box-shadow: 0 0 0.7rem var(--music-glow);
+}
+
+.shiva-pop__music-progress-fill {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(90deg, #7c3aed, var(--music-accent));
+  box-shadow: 0 0 0.6rem var(--music-glow);
+  transition: width 0.2s linear;
+}
+
+.shiva-pop__music-progress-fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+  animation: shiva-music-sheen 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.shiva-pop__music-controls > button {
+  transition: translate 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+  display: inline-grid;
+  place-items: center;
+  font-size: 0;
+}
+
+.shiva-pop__music-controls > button:hover {
+  translate: 0 -1px;
+  border-color: var(--music-accent);
+  box-shadow: 0 0 0.7rem var(--music-glow);
+}
+
+.shiva-pop__music-controls > button:active {
+  translate: 0 0;
+}
+
+.shiva-pop__music-controls > button:focus-visible {
+  outline: 2px solid var(--music-accent);
+  outline-offset: 2px;
+}
+
+.shiva-pop__music-play {
+  box-shadow: 0 0 0.6rem rgba(168, 85, 247, 0.3);
+}
+
+.shiva-pop__music-controls > button svg {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--music,
+  .shiva-pop__widget--music > *,
+  .shiva-pop__vinyl--spinning,
+  .shiva-pop__vinyl--spinning::after,
+  .shiva-pop__music-progress-fill::after {
+    animation: none;
+  }
+  .shiva-pop__widget--music.shiva-pop__widget--playing .shiva-pop__tonearm {
+    animation: none;
+    transform: rotate(8deg);
+  }
+  .shiva-pop__widget--music:hover,
+  .shiva-pop__music-controls > button:hover {
+    translate: none;
+  }
+}

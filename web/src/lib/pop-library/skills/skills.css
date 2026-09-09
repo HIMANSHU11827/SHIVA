@@ -1,0 +1,127 @@
+@keyframes shiva-skills-cascade {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shiva-skills-twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.8) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15) rotate(20deg);
+  }
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list {
+  list-style: none;
+  margin: 0.1rem 0 0;
+  padding: 0;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-row {
+  animation: shiva-skills-cascade 0.45s ease both;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(53, 120, 145, 0.22);
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-row:last-child {
+  border-bottom: 0;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(1) {
+  animation-delay: 0.03s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(2) {
+  animation-delay: 0.06s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(3) {
+  animation-delay: 0.09s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(4) {
+  animation-delay: 0.12s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(5) {
+  animation-delay: 0.15s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(6) {
+  animation-delay: 0.18s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(7) {
+  animation-delay: 0.21s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(8) {
+  animation-delay: 0.24s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(9) {
+  animation-delay: 0.27s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(10) {
+  animation-delay: 0.3s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(11) {
+  animation-delay: 0.33s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-list > .shiva-pop__skills-row:nth-child(12) {
+  animation-delay: 0.36s;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-twinkle {
+  animation: shiva-skills-twinkle 2.2s ease-in-out infinite;
+}
+
+/* Polish: gradient border + hover lift (in-folder only). */
+.shiva-pop__widget--skills {
+  border: 1px solid var(--pop-accent, rgba(18, 233, 244, 0.45));
+  box-shadow:
+    0 0 0 1px var(--pop-glow, rgba(18, 233, 244, 0.12)),
+    0 8px 24px -12px var(--pop-glow, rgba(18, 233, 244, 0.35));
+  background:
+    linear-gradient(135deg, var(--pop-glow, rgba(18, 233, 244, 0.14)), transparent 40%) border-box;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-button {
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-button:hover {
+  transform: translateY(-2px);
+  border-color: var(--pop-accent, rgba(18, 233, 244, 0.7));
+  box-shadow: 0 6px 16px -8px var(--pop-glow, rgba(18, 233, 244, 0.5));
+}
+
+.shiva-pop__widget--skills .shiva-pop__skills-button:active {
+  transform: translateY(0) scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--skills .shiva-pop__skills-row,
+  .shiva-pop__widget--skills .shiva-pop__skills-twinkle {
+    animation: none;
+  }
+  .shiva-pop__widget--skills .shiva-pop__skills-button {
+    transition: none;
+  }
+  .shiva-pop__widget--skills .shiva-pop__skills-button:hover {
+    transform: none;
+  }
+}

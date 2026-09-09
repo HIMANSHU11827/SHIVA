@@ -1,0 +1,2806 @@
+{
+  "batch": 14,
+  "range": "UPD 1301-1400",
+  "tasks": [
+    {
+      "id": "SHIVA-UPD-1301",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #1",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #1 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1302",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #2",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #2 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1303",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #3",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #3 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1304",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #4",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #4 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1305",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #5",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #5 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1306",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #6",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #6 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1307",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #7",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #7 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1308",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #8",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #8 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1309",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #9",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #9 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1310",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #10",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #10 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1311",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #11",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #11 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1312",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #12",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #12 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1313",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #13",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #13 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1314",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #14",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #14 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1315",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #15",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #15 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1316",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #16",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #16 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1317",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #17",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #17 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1318",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #18",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #18 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1319",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #19",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #19 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1320",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #20",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #20 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1321",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #21",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #21 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1322",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #22",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #22 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1323",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #23",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #23 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1324",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #24",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #24 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1325",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #25",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #25 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1326",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #26",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #26 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1327",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #27",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #27 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1328",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #28",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #28 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1329",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #29",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #29 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1330",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #30",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #30 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1331",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #31",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #31 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1332",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #32",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #32 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1333",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #33",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #33 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1334",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #34",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #34 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1335",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #35",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #35 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1336",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #36",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #36 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1337",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #37",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #37 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1338",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #38",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #38 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1339",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #39",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #39 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1340",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #40",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #40 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1341",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #41",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #41 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1342",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #42",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #42 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1343",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #43",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #43 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1344",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #44",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #44 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1345",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #45",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #45 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1346",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #46",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #46 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1347",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #47",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #47 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1348",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #48",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #48 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1349",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #49",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #49 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1350",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #50",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #50 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1351",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #51",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #51 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1352",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #52",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #52 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1353",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #53",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #53 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1354",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #54",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #54 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1355",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #55",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #55 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1356",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #56",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #56 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1357",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #57",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #57 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1358",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #58",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #58 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1359",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #59",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #59 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1360",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #60",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #60 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1361",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #61",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #61 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1362",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #62",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #62 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1363",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #63",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #63 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1364",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #64",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #64 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1365",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #65",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #65 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1366",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #66",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #66 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1367",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #67",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #67 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1368",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #68",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #68 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1369",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #69",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #69 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1370",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #70",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #70 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1371",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #71",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #71 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1372",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #72",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #72 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1373",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #73",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #73 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1374",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #74",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #74 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1375",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #75",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #75 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1376",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #76",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #76 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1377",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #77",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #77 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1378",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #78",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #78 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1379",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #79",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #79 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1380",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #80",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #80 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1381",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #81",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #81 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1382",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #82",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #82 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1383",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #83",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #83 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1384",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #84",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #84 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1385",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #85",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #85 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1386",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #86",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #86 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1387",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #87",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #87 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1388",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #88",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #88 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1389",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #89",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #89 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1390",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #90",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #90 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1391",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #91",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #91 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1392",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #92",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #92 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1393",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #93",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #93 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1394",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #94",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #94 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1395",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #95",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #95 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1396",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #96",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #96 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1397",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #97",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #97 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1398",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #98",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #98 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1399",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #99",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #99 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1400",
+      "category": "5-Gateway",
+      "title": "Add gateway metrics endpoint #100",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/run.py:500"
+      ],
+      "root_cause": "Observability",
+      "spec": "Update Add gateway metrics endpoint #100 in 5-Gateway. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    }
+  ]
+}

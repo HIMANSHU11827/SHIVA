@@ -1,0 +1,75 @@
+@keyframes shiva-image-fade-zoom {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Entrance: grid zooms in with stagger. */
+@keyframes shiva-image-grid-in {
+  from { opacity: 0; transform: scale(0.9) translateY(8px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* Signature loop: selected-frame glow pulse. */
+@keyframes shiva-image-selected-glow {
+  0%, 100% { box-shadow: 0 0 0 1px var(--pop-accent, rgba(18, 233, 244, 0.6)), 0 0 8px 0 var(--pop-glow, rgba(18, 233, 244, 0.3)); }
+  50% { box-shadow: 0 0 0 2px var(--pop-accent, rgba(18, 233, 244, 0.9)), 0 0 18px 2px var(--pop-glow, rgba(18, 233, 244, 0.55)); }
+}
+
+.shiva-pop__widget--image {
+  border: 1px solid var(--pop-accent, rgba(18, 233, 244, 0.45));
+  box-shadow:
+    0 0 0 1px var(--pop-glow, rgba(18, 233, 244, 0.12)),
+    0 8px 24px -12px var(--pop-glow, rgba(18, 233, 244, 0.35));
+  background:
+    linear-gradient(135deg, var(--pop-glow, rgba(18, 233, 244, 0.14)), transparent 40%) border-box;
+}
+
+.shiva-pop__widget--image .shiva-pop__image-main {
+  animation: shiva-image-fade-zoom 0.4s ease-out both;
+}
+
+.shiva-pop__widget--image .shiva-pop__image-grid .shiva-pop__image-thumb {
+  animation: shiva-image-grid-in 0.35s ease-out both;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, filter 0.2s ease;
+}
+
+.shiva-pop__widget--image .shiva-pop__image-grid .shiva-pop__image-thumb:nth-child(2) { animation-delay: 0.05s; }
+.shiva-pop__widget--image .shiva-pop__image-grid .shiva-pop__image-thumb:nth-child(3) { animation-delay: 0.1s; }
+.shiva-pop__widget--image .shiva-pop__image-grid .shiva-pop__image-thumb:nth-child(4) { animation-delay: 0.15s; }
+.shiva-pop__widget--image .shiva-pop__image-grid .shiva-pop__image-thumb:nth-child(5) { animation-delay: 0.2s; }
+.shiva-pop__widget--image .shiva-pop__image-grid .shiva-pop__image-thumb:nth-child(n+6) { animation-delay: 0.25s; }
+
+/* Signature: hover zoom. */
+.shiva-pop__widget--image .shiva-pop__image-thumb:hover {
+  transform: scale(1.06);
+  border-color: var(--pop-accent, rgba(18, 233, 244, 0.7));
+  filter: brightness(1.08);
+  z-index: 1;
+}
+
+/* Signature: selected-frame glow. */
+.shiva-pop__widget--image .shiva-pop__image-thumb[aria-current="true"] {
+  border-color: var(--pop-accent, rgba(18, 233, 244, 0.8));
+  animation:
+    shiva-image-grid-in 0.35s ease-out both,
+    shiva-image-selected-glow 2.2s ease-in-out 0.4s infinite;
+}
+
+.shiva-pop__widget--image .shiva-pop__image-thumb:focus-visible {
+  outline: 2px solid var(--pop-accent, rgba(18, 233, 244, 0.7));
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--image .shiva-pop__image-main,
+  .shiva-pop__widget--image .shiva-pop__image-grid .shiva-pop__image-thumb,
+  .shiva-pop__widget--image .shiva-pop__image-thumb[aria-current="true"] {
+    animation: none;
+  }
+  .shiva-pop__widget--image .shiva-pop__image-grid .shiva-pop__image-thumb {
+    transition: none;
+  }
+  .shiva-pop__widget--image .shiva-pop__image-thumb:hover {
+    transform: none;
+  }
+}

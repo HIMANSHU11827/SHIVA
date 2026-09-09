@@ -1,0 +1,140 @@
+@keyframes shiva-chotu-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.12) translate(-1.5%, 1.5%);
+  }
+}
+
+/* Entrance: monitor fade-in */
+@keyframes shiva-chotu-monitor-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Entrance: ken-burns start (frame settles before loop takes over) */
+@keyframes shiva-chotu-frame-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Entrance: rows cascade */
+@keyframes shiva-chotu-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Entrance: status fade (sun badge) */
+@keyframes shiva-chotu-status-in {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.shiva-pop__widget--chotu_image {
+  animation: shiva-chotu-monitor-in 0.45s ease-out both;
+}
+
+.shiva-pop__chotu-sun {
+  animation: shiva-chotu-status-in 0.5s ease-out 0.1s both;
+}
+
+.shiva-pop__chotu-frame {
+  overflow: hidden;
+  border-radius: 0.5rem;
+  animation: shiva-chotu-frame-in 0.5s ease-out both;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.shiva-pop__widget--chotu_image:hover .shiva-pop__chotu-frame {
+  border-color: var(--pop-accent, #f4c412);
+  box-shadow: 0 0 1rem var(--pop-glow, rgba(244, 196, 18, 0.25));
+}
+
+.shiva-pop__chotu-image {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.shiva-pop__chotu-image--zoom {
+  animation: shiva-chotu-kenburns 12s ease-in-out infinite alternate;
+}
+
+.shiva-pop__chotu-caption {
+  animation: shiva-chotu-row-in 0.35s ease-out 0.1s both;
+}
+
+.shiva-pop__chotu-rows > li {
+  animation: shiva-chotu-row-in 0.35s ease-out both;
+}
+
+.shiva-pop__chotu-rows > :nth-child(2) {
+  animation-delay: 0.06s;
+}
+
+.shiva-pop__chotu-rows > :nth-child(3) {
+  animation-delay: 0.12s;
+}
+
+.shiva-pop__chotu-rows > :nth-child(4) {
+  animation-delay: 0.18s;
+}
+
+.shiva-pop__chotu-rows > :nth-child(n + 5) {
+  animation-delay: 0.24s;
+}
+
+.shiva-pop__chotu-actions button {
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.shiva-pop__chotu-actions button:hover {
+  border-color: var(--pop-accent, #f4c412);
+  box-shadow: 0 0 0.6rem var(--pop-glow, rgba(244, 196, 18, 0.3));
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.08),
+    transparent
+  );
+  transform: translateY(-1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--chotu_image,
+  .shiva-pop__chotu-frame,
+  .shiva-pop__chotu-sun,
+  .shiva-pop__chotu-caption,
+  .shiva-pop__chotu-rows > li {
+    animation: none;
+  }
+  .shiva-pop__chotu-image--zoom {
+    animation: none;
+  }
+}

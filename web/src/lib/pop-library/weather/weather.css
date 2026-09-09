@@ -1,0 +1,163 @@
+/* Weather pop animation identity: drifting clouds + rain/snow particles.
+   Co-located styles extracted from WeatherPop inline <style> (keyframe names preserved). */
+
+@keyframes shiva-weather-drift {
+  from { transform: translateX(-14%); }
+  to { transform: translateX(14%); }
+}
+
+@keyframes shiva-weather-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes shiva-weather-enter {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes shiva-weather-fall {
+  from { background-position: 0 -3rem, 2rem -3rem; }
+  to { background-position: -1rem 8rem, 1rem 9rem; }
+}
+
+.shiva-pop__widget--weather {
+  position: relative;
+  overflow: hidden;
+  animation: shiva-weather-enter 0.35s ease-out;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* JARVIS arc dial: ring fill carries the value, one huge temp in the middle. */
+.shiva-pop__widget--weather.shiva-pop__widget--dial {
+  display: grid;
+  place-items: center;
+  padding: 0.4rem;
+}
+
+.shiva-pop__weather-ring {
+  width: min(100%, 11rem);
+}
+
+.shiva-pop__weather-arc-bg {
+  fill: none;
+  stroke: rgba(125, 211, 252, 0.2);
+  stroke-width: 3;
+}
+
+.shiva-pop__weather-arc-fg {
+  fill: none;
+  stroke: var(--pop-accent, #38bdf8);
+  stroke-width: 3;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 5px var(--pop-glow, rgba(56, 189, 248, 0.5)));
+  transition: stroke-dashoffset 0.8s ease;
+}
+
+.shiva-pop__widget--weather .shiva-pop__dial-readout {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.1rem;
+  text-align: center;
+  pointer-events: none;
+}
+
+.shiva-pop__widget--weather .shiva-pop__dial-eyebrow {
+  font-size: 0.9rem;
+  animation: shiva-weather-bob 4s ease-in-out infinite;
+}
+
+.shiva-pop__widget--weather .shiva-pop__dial-value {
+  color: var(--pop-text, #e8f6ff);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  text-shadow: 0 0 1rem var(--pop-glow, rgba(56, 189, 248, 0.5));
+}
+
+.shiva-pop__widget--weather .shiva-pop__dial-sub {
+  color: var(--pop-muted, #7dd3fc);
+  font-size: 0.52rem;
+  letter-spacing: 0.24em;
+}
+
+.shiva-pop__widget--weather:hover {
+  border-color: var(--pop-accent, rgba(56, 189, 248, 0.65));
+  box-shadow: 0 0 1.25rem var(--pop-glow, rgba(56, 189, 248, 0.22)), 0 0.6rem 1.4rem rgba(0, 0, 0, 0.35);
+}
+
+/* Rain/snow particle layer: two staggered dot fields drifting downward. */
+.shiva-pop__widget--weather::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.55;
+  background-image:
+    radial-gradient(circle, rgba(186, 230, 253, 0.85) 1px, transparent 1.4px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.7) 1px, transparent 1.4px);
+  background-size: 3.2rem 3.2rem, 4.6rem 4.6rem;
+  animation: shiva-weather-fall 7s linear infinite;
+}
+
+.shiva-pop__weather-cloud {
+  position: absolute;
+  top: 0.4rem;
+  border-radius: 999px;
+  background: rgba(125, 211, 252, 0.16);
+  filter: blur(1px);
+  animation: shiva-weather-drift 9s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.shiva-pop__weather-cloud--a {
+  left: 4%;
+  width: 5.5rem;
+  height: 1.1rem;
+}
+
+.shiva-pop__weather-cloud--b {
+  left: 44%;
+  width: 4rem;
+  height: 0.85rem;
+  animation-duration: 12s;
+  animation-delay: -4s;
+}
+
+.shiva-pop__weather-cloud--c {
+  left: 68%;
+  width: 6.5rem;
+  height: 1.25rem;
+  animation-duration: 15s;
+  animation-delay: -8s;
+}
+
+.shiva-pop__weather-icon {
+  animation: shiva-weather-bob 4s ease-in-out infinite;
+}
+
+.shiva-pop__weather-refresh {
+  transition: box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.shiva-pop__weather-refresh:hover {
+  border-color: var(--pop-accent, rgba(56, 189, 248, 0.65));
+  background: linear-gradient(135deg, var(--pop-accent, #38bdf8), transparent 160%);
+  box-shadow: 0 0 0.8rem var(--pop-glow, rgba(56, 189, 248, 0.25));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--weather,
+  .shiva-pop__widget--weather::after,
+  .shiva-pop__weather-cloud,
+  .shiva-pop__weather-icon {
+    animation: none;
+  }
+  .shiva-pop__widget--weather::after {
+    display: none;
+  }
+}

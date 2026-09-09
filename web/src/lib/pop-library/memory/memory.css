@@ -1,0 +1,135 @@
+/* Memory pop animation identity: floating tags + breathing orb.
+   Co-located styles extracted from MemoryPop inline <style> (keyframe names preserved). */
+
+@keyframes shiva-memory-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes shiva-memory-glow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+@keyframes shiva-memory-enter {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes shiva-memory-breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+.shiva-pop__widget--memory {
+  animation: shiva-memory-enter 0.35s ease-out;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.shiva-pop__widget--memory:hover {
+  border-color: var(--pop-accent, rgba(192, 132, 252, 0.6));
+  box-shadow: 0 0 1.25rem var(--pop-glow, rgba(192, 132, 252, 0.22)), 0 0.6rem 1.4rem rgba(0, 0, 0, 0.35);
+}
+
+.shiva-pop__memory-orb {
+  animation:
+    shiva-memory-glow 3.2s ease-in-out infinite,
+    shiva-memory-breathe 5s ease-in-out infinite;
+}
+
+/* Orb hero: the breathing orb IS the identity — count rides beside it. */
+.shiva-pop__memory-hero {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(53, 120, 145, 0.3);
+}
+
+.shiva-pop__memory-hero .shiva-pop__memory-orb {
+  width: 1.9rem;
+  height: 1.9rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, var(--pop-text, #fdf0ff), var(--pop-accent, #c084fc) 55%, transparent 75%);
+  box-shadow: 0 0 1rem var(--pop-glow, rgba(192, 132, 252, 0.4));
+}
+
+.shiva-pop__memory-hero-count {
+  color: var(--pop-text, #e3fbff);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 0.7rem var(--pop-glow, rgba(192, 132, 252, 0.4));
+}
+
+.shiva-pop__memory-hero-label {
+  color: var(--pop-muted, #8fb4c3);
+  font-size: 0.5rem;
+  letter-spacing: 0.26em;
+}
+
+.shiva-pop__widget--memory:hover .shiva-pop__memory-orb {
+  box-shadow: 0 0 1rem var(--pop-glow, rgba(192, 132, 252, 0.4));
+}
+
+.shiva-pop__memory-tags {
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+}
+
+.shiva-pop__memory-tag {
+  animation: shiva-memory-float 4s ease-in-out infinite;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.28rem 0;
+  border-bottom: 1px solid rgba(53, 120, 145, 0.22);
+}
+
+.shiva-pop__memory-tag:last-child {
+  border-bottom: 0;
+}
+
+.shiva-pop__memory-tag:nth-child(2n) {
+  animation-delay: -1.3s;
+}
+
+.shiva-pop__memory-tag:nth-child(3n) {
+  animation-delay: -2.6s;
+}
+
+.shiva-pop__memory-tag:hover {
+  border-color: var(--pop-accent, rgba(192, 132, 252, 0.6));
+  background: linear-gradient(135deg, var(--pop-glow, rgba(192, 132, 252, 0.2)), transparent 75%);
+  box-shadow: 0 0 0.7rem var(--pop-glow, rgba(192, 132, 252, 0.25));
+}
+
+.shiva-pop__memory-confirm {
+  transition: box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.shiva-pop__memory-confirm svg {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
+.shiva-pop__memory-confirm:hover {
+  border-color: var(--pop-accent, rgba(192, 132, 252, 0.6));
+  background: linear-gradient(135deg, var(--pop-accent, #c084fc), transparent 170%);
+  box-shadow: 0 0 0.8rem var(--pop-glow, rgba(192, 132, 252, 0.25));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--memory,
+  .shiva-pop__memory-orb,
+  .shiva-pop__memory-tag {
+    animation: none;
+  }
+}

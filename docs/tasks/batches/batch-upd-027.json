@@ -1,0 +1,2806 @@
+{
+  "batch": 27,
+  "range": "UPD 2601-2700",
+  "tasks": [
+    {
+      "id": "SHIVA-UPD-2601",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #1",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #1 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2602",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #2",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #2 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2603",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #3",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #3 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2604",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #4",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #4 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2605",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #5",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #5 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2606",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #6",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #6 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2607",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #7",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #7 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2608",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #8",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #8 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2609",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #9",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #9 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2610",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #10",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #10 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2611",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #11",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #11 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2612",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #12",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #12 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2613",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #13",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #13 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2614",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #14",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #14 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2615",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #15",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #15 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2616",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #16",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #16 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2617",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #17",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #17 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2618",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #18",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #18 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2619",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #19",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #19 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2620",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #20",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #20 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2621",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #21",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #21 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2622",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #22",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #22 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2623",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #23",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #23 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2624",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #24",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #24 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2625",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #25",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #25 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2626",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #26",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #26 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2627",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #27",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #27 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2628",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #28",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #28 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2629",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #29",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #29 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2630",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #30",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #30 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2631",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #31",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #31 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2632",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #32",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #32 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2633",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #33",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #33 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2634",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #34",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #34 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2635",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #35",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #35 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2636",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #36",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #36 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2637",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #37",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #37 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2638",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #38",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #38 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2639",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #39",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #39 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2640",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #40",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #40 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2641",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #41",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #41 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2642",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #42",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #42 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2643",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #43",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #43 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2644",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #44",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #44 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2645",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #45",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #45 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2646",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #46",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #46 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2647",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #47",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #47 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2648",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #48",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #48 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2649",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #49",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #49 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2650",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #50",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #50 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2651",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #51",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #51 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2652",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #52",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #52 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2653",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #53",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #53 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2654",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #54",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #54 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2655",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #55",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #55 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2656",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #56",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #56 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2657",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #57",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #57 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2658",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #58",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #58 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2659",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #59",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #59 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2660",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #60",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #60 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2661",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #61",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #61 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2662",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #62",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #62 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2663",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #63",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #63 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2664",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #64",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #64 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2665",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #65",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #65 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2666",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #66",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #66 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2667",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #67",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #67 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2668",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #68",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #68 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2669",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #69",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #69 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2670",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #70",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #70 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2671",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #71",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #71 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2672",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #72",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #72 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2673",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #73",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #73 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2674",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #74",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #74 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2675",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #75",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #75 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2676",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #76",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #76 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2677",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #77",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #77 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2678",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #78",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #78 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2679",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #79",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #79 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2680",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #80",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #80 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2681",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #81",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #81 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2682",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #82",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #82 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2683",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #83",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #83 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2684",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #84",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #84 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2685",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #85",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #85 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2686",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #86",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #86 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2687",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #87",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #87 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2688",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #88",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #88 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2689",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #89",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #89 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2690",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #90",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #90 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2691",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #91",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #91 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2692",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #92",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #92 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2693",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #93",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #93 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2694",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #94",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #94 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2695",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #95",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #95 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2696",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #96",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #96 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2697",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #97",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #97 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2698",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #98",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #98 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2699",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #99",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #99 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2700",
+      "category": "9-Testing",
+      "title": "Add e2e for StudentAtoz #100",
+      "severity": "P2",
+      "affected_files": [
+        "tests/e2e:1"
+      ],
+      "root_cause": "Coverage",
+      "spec": "Update Add e2e for StudentAtoz #100 in 9-Testing. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    }
+  ]
+}

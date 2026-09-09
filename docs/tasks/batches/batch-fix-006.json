@@ -1,0 +1,2806 @@
+{
+  "batch": 6,
+  "range": "FIX 0501-0600",
+  "tasks": [
+    {
+      "id": "SHIVA-FIX-0501",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #201",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #201 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0502",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #202",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #202 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0503",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #203",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #203 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0504",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #204",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #204 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0505",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #205",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #205 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0506",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #206",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #206 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0507",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #207",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #207 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0508",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #208",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #208 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0509",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #209",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #209 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0510",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #210",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #210 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0511",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #211",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #211 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0512",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #212",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #212 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0513",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #213",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #213 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0514",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #214",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #214 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0515",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #215",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #215 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0516",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #216",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #216 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0517",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #217",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #217 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0518",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #218",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #218 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0519",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #219",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #219 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0520",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #220",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #220 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0521",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #221",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #221 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0522",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #222",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #222 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0523",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #223",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #223 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0524",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #224",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #224 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0525",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #225",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #225 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0526",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #226",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #226 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0527",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #227",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #227 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0528",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #228",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #228 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0529",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #229",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #229 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0530",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #230",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #230 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0531",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #231",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #231 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0532",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #232",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #232 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0533",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #233",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #233 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0534",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #234",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #234 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0535",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #235",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #235 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0536",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #236",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #236 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0537",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #237",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #237 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0538",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #238",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #238 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0539",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #239",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #239 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0540",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #240",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #240 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0541",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #241",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #241 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0542",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #242",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #242 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0543",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #243",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #243 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0544",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #244",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #244 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0545",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #245",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #245 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0546",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #246",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #246 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0547",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #247",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #247 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0548",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #248",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #248 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0549",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #249",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #249 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0550",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #250",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #250 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0551",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #251",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #251 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0552",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #252",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #252 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0553",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #253",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #253 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0554",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #254",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #254 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0555",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #255",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #255 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0556",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #256",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #256 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0557",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #257",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #257 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0558",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #258",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #258 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0559",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #259",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #259 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0560",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #260",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #260 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0561",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #261",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #261 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0562",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #262",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #262 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0563",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #263",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #263 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0564",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #264",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #264 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0565",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #265",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #265 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0566",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #266",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #266 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0567",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #267",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #267 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0568",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #268",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #268 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0569",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #269",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #269 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0570",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #270",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #270 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0571",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #271",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #271 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0572",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #272",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #272 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0573",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #273",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #273 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0574",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #274",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #274 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0575",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #275",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #275 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0576",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #276",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #276 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0577",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #277",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #277 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0578",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #278",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #278 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0579",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #279",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #279 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0580",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #280",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #280 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0581",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #281",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #281 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0582",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #282",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #282 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0583",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #283",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #283 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0584",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #284",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #284 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0585",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #285",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #285 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0586",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #286",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #286 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0587",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #287",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #287 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0588",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #288",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #288 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0589",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #289",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #289 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0590",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #290",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #290 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0591",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #291",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #291 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0592",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #292",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #292 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0593",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #293",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #293 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0594",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #294",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #294 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0595",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #295",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #295 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0596",
+      "category": "2-SupplyChain",
+      "title": "Restore firecrawl-anydoc or document lazy-only #296",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:34"
+      ],
+      "root_cause": "Removed core PDF extraction, reintroduces #40490 deadlock",
+      "spec": "Fix Restore firecrawl-anydoc or document lazy-only #296 in 2-SupplyChain. Check pyproject.toml:34, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0597",
+      "category": "2-SupplyChain",
+      "title": "Restore ASYNC210/220/221/251 ruff gates #297",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:303"
+      ],
+      "root_cause": "Allows blocking Popen/sleep in async def, reopens #91912",
+      "spec": "Fix Restore ASYNC210/220/221/251 ruff gates #297 in 2-SupplyChain. Check pyproject.toml:303, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0598",
+      "category": "2-SupplyChain",
+      "title": "Fix mediapipe wheel for Termux aarch64 #298",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:face"
+      ],
+      "root_cause": "No wheel for linux/aarch64 Bionic",
+      "spec": "Fix Fix mediapipe wheel for Termux aarch64 #298 in 2-SupplyChain. Check pyproject.toml:face, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0599",
+      "category": "2-SupplyChain",
+      "title": "Pin undici/lodash overrides audit #299",
+      "severity": "P2",
+      "affected_files": [
+        "package.json:46"
+      ],
+      "root_cause": "Overrides need verification",
+      "spec": "Fix Pin undici/lodash overrides audit #299 in 2-SupplyChain. Check package.json:46, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0600",
+      "category": "2-SupplyChain",
+      "title": "Add exclude-newer-package for face #300",
+      "severity": "P2",
+      "affected_files": [
+        "pyproject.toml:320"
+      ],
+      "root_cause": "Missing guard for new extra",
+      "spec": "Fix Add exclude-newer-package for face #300 in 2-SupplyChain. Check pyproject.toml:320, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    }
+  ]
+}

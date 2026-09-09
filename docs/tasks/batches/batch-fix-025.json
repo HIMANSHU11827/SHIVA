@@ -1,0 +1,2806 @@
+{
+  "batch": 25,
+  "range": "FIX 2401-2500",
+  "tasks": [
+    {
+      "id": "SHIVA-FIX-2401",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #201",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #201 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2402",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #202",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #202 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2403",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #203",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #203 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2404",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #204",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #204 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2405",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #205",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #205 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2406",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #206",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #206 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2407",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #207",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #207 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2408",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #208",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #208 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2409",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #209",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #209 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2410",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #210",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #210 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2411",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #211",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #211 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2412",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #212",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #212 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2413",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #213",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #213 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2414",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #214",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #214 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2415",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #215",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #215 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2416",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #216",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #216 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2417",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #217",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #217 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2418",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #218",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #218 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2419",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #219",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #219 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2420",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #220",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #220 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2421",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #221",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #221 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2422",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #222",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #222 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2423",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #223",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #223 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2424",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #224",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #224 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2425",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #225",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #225 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2426",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #226",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #226 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2427",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #227",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #227 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2428",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #228",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #228 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2429",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #229",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #229 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2430",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #230",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #230 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2431",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #231",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #231 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2432",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #232",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #232 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2433",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #233",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #233 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2434",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #234",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #234 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2435",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #235",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #235 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2436",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #236",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #236 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2437",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #237",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #237 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2438",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #238",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #238 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2439",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #239",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #239 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2440",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #240",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #240 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2441",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #241",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #241 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2442",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #242",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #242 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2443",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #243",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #243 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2444",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #244",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #244 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2445",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #245",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #245 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2446",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #246",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #246 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2447",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #247",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #247 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2448",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #248",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #248 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2449",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #249",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #249 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2450",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #250",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #250 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2451",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #251",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #251 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2452",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #252",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #252 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2453",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #253",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #253 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2454",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #254",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #254 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2455",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #255",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #255 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2456",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #256",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #256 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2457",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #257",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #257 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2458",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #258",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #258 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2459",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #259",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #259 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2460",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #260",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #260 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2461",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #261",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #261 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2462",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #262",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #262 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2463",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #263",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #263 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2464",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #264",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #264 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2465",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #265",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #265 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2466",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #266",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #266 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2467",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #267",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #267 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2468",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #268",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #268 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2469",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #269",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #269 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2470",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #270",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #270 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2471",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #271",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #271 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2472",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #272",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #272 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2473",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #273",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #273 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2474",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #274",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #274 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2475",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #275",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #275 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2476",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #276",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #276 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2477",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #277",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #277 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2478",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #278",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #278 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2479",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #279",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #279 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2480",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #280",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #280 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2481",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #281",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #281 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2482",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #282",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #282 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2483",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #283",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #283 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2484",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #284",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #284 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2485",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #285",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #285 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2486",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #286",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #286 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2487",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #287",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #287 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2488",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #288",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #288 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2489",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #289",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #289 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2490",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #290",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #290 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2491",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #291",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #291 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2492",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #292",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #292 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2493",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #293",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #293 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2494",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #294",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #294 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2495",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #295",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #295 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2496",
+      "category": "8-Security",
+      "title": "Fix pairing write-through per-profile #296",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "High severity isolation gap",
+      "spec": "Fix Fix pairing write-through per-profile #296 in 8-Security. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2497",
+      "category": "8-Security",
+      "title": "Complete plugin ownership ledger #297",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:5721"
+      ],
+      "root_cause": "TODO #64229 central ledger missing",
+      "spec": "Fix Complete plugin ownership ledger #297 in 8-Security. Check shiva_cli/plugins.py:5721, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2498",
+      "category": "8-Security",
+      "title": "Extend explicit identity checks #298",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:3809"
+      ],
+      "root_cause": "TODO #64178 guarded checks incomplete",
+      "spec": "Fix Extend explicit identity checks #298 in 8-Security. Check shiva_cli/plugins.py:3809, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2499",
+      "category": "8-Security",
+      "title": "Swap per-server allowlist #299",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "TODO #64228 allowlist not swapped",
+      "spec": "Fix Swap per-server allowlist #299 in 8-Security. Check shiva_cli/plugins.py:1915, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2500",
+      "category": "8-Security",
+      "title": "Redact secrets in HUD sanitizeForHud #300",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/shiva-hud-gateway.ts:184"
+      ],
+      "root_cause": "Depth 8, 12k cap needs review",
+      "spec": "Fix Redact secrets in HUD sanitizeForHud #300 in 8-Security. Check web/src/lib/shiva-hud-gateway.ts:184, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": true
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    }
+  ]
+}

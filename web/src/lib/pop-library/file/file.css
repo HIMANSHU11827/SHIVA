@@ -1,0 +1,180 @@
+@keyframes shiva-file-grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* Entrance: monitor fade-in */
+@keyframes shiva-file-monitor-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Entrance: rows cascade */
+@keyframes shiva-file-row-in {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Entrance: status fade (count badge) */
+@keyframes shiva-file-status-in {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.shiva-pop__widget--file {
+  animation: shiva-file-monitor-in 0.45s ease-out both;
+}
+
+/* Folder-tab hero: the tab IS the identity — no ring, no shared hero. */
+.shiva-pop__file-hero {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(53, 120, 145, 0.3);
+}
+
+.shiva-pop__file-tab {
+  width: 1.6rem;
+  height: 1.1rem;
+  flex: 0 0 auto;
+  border: 1px solid var(--pop-accent, rgba(18, 233, 244, 0.55));
+  border-bottom: 0;
+  border-radius: 0.25rem 0.5rem 0 0;
+  background: linear-gradient(180deg, var(--pop-glow, rgba(18, 233, 244, 0.22)), transparent);
+  box-shadow: 0 0 0.6rem var(--pop-glow, rgba(18, 233, 244, 0.25));
+}
+
+.shiva-pop__file-hero-label {
+  color: var(--pop-muted, #8fb4c3);
+  font-size: 0.5rem;
+  letter-spacing: 0.26em;
+  padding-bottom: 0.15rem;
+}
+
+.shiva-pop__file-hero-total {
+  margin-left: auto;
+  color: var(--pop-text, #e3fbff);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 0.7rem var(--pop-glow, rgba(18, 233, 244, 0.4));
+}
+
+.shiva-pop__file-count-badge {
+  animation: shiva-file-status-in 0.4s ease-out 0.1s both;
+}
+
+.shiva-pop__file-list > li,
+.shiva-pop__file-notes > li {
+  animation: shiva-file-row-in 0.32s ease-out both;
+}
+
+.shiva-pop__file-list > :nth-child(2),
+.shiva-pop__file-notes > :nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.shiva-pop__file-list > :nth-child(3),
+.shiva-pop__file-notes > :nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+.shiva-pop__file-list > :nth-child(4),
+.shiva-pop__file-notes > :nth-child(4) {
+  animation-delay: 0.15s;
+}
+
+.shiva-pop__file-list > :nth-child(n + 5),
+.shiva-pop__file-notes > :nth-child(n + 5) {
+  animation-delay: 0.2s;
+}
+
+.shiva-pop__file-row {
+  border-radius: 0;
+  border-bottom: 1px solid rgba(53, 120, 145, 0.22);
+  transition:
+    background 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.shiva-pop__file-row:last-child {
+  border-bottom: 0;
+}
+
+.shiva-pop__file-row:hover {
+  background: linear-gradient(
+    to right,
+    var(--pop-glow, rgba(18, 233, 244, 0.14)),
+    transparent 70%
+  );
+  box-shadow: inset 2px 0 0 var(--pop-accent, #12e9f4);
+  transform: translateX(2px);
+}
+
+.shiva-pop__file-name {
+  transition: color 0.2s ease;
+}
+
+.shiva-pop__file-row:hover .shiva-pop__file-name {
+  color: var(--pop-accent, #12e9f4);
+}
+
+.shiva-pop__file-bar {
+  display: block;
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.shiva-pop__file-bar-fill {
+  display: block;
+  height: 100%;
+  transform-origin: left center;
+  background: linear-gradient(
+    to right,
+    var(--pop-accent, #12e9f4),
+    var(--pop-glow, rgba(18, 233, 244, 0.35))
+  );
+  animation: shiva-file-grow 0.6s ease-out both;
+}
+
+.shiva-pop__file-row:hover .shiva-pop__file-bar-fill {
+  filter: brightness(1.25);
+  box-shadow: 0 0 0.5rem var(--pop-glow, rgba(18, 233, 244, 0.4));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--file,
+  .shiva-pop__file-count-badge,
+  .shiva-pop__file-list > li,
+  .shiva-pop__file-notes > li {
+    animation: none;
+  }
+  .shiva-pop__file-bar-fill {
+    animation: none;
+  }
+}

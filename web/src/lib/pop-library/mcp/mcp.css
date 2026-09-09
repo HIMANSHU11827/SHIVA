@@ -1,0 +1,155 @@
+@keyframes shiva-mcp-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shiva-mcp-dot-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.72);
+  }
+}
+
+@keyframes shiva-mcp-latency-shimmer {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-dot--online {
+  animation: shiva-mcp-dot-pulse 1.8s ease-in-out infinite;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-status {
+  animation: shiva-mcp-latency-shimmer 2.6s ease-in-out infinite;
+}
+
+/* Polish: entrance stagger per row (in-folder only). */
+.shiva-pop__widget--mcp .shiva-pop__mcp-row {
+  animation: shiva-mcp-row-in 0.4s ease both;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(1) {
+  animation-delay: 0.03s;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(2) {
+  animation-delay: 0.06s;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(3) {
+  animation-delay: 0.09s;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(4) {
+  animation-delay: 0.12s;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(5) {
+  animation-delay: 0.15s;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(6) {
+  animation-delay: 0.18s;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(7) {
+  animation-delay: 0.21s;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(8) {
+  animation-delay: 0.24s;
+}
+
+/* Polish: gradient border + hover lift (in-folder only). */
+.shiva-pop__widget--mcp {
+  border: 1px solid var(--pop-accent, rgba(18, 233, 244, 0.45));
+  box-shadow:
+    0 0 0 1px var(--pop-glow, rgba(18, 233, 244, 0.12)),
+    0 8px 24px -12px var(--pop-glow, rgba(18, 233, 244, 0.35));
+  background:
+    linear-gradient(135deg, var(--pop-glow, rgba(18, 233, 244, 0.14)), transparent 40%) border-box;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list {
+  list-style: none;
+  margin: 0.1rem 0 0;
+  padding: 0;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-row {
+  padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(53, 120, 145, 0.22);
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-row:last-child {
+  border-bottom: 0;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-server-button {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  width: 100%;
+  text-align: left;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-server-button:hover {
+  transform: translateY(-2px);
+  border-color: var(--pop-accent, rgba(18, 233, 244, 0.7));
+  box-shadow: 0 6px 16px -8px var(--pop-glow, rgba(18, 233, 244, 0.5));
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-server-button:active {
+  transform: translateY(0) scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--mcp .shiva-pop__mcp-row,
+  .shiva-pop__widget--mcp .shiva-pop__mcp-dot--online,
+  .shiva-pop__widget--mcp .shiva-pop__mcp-status {
+    animation: none;
+  }
+  .shiva-pop__widget--mcp .shiva-pop__mcp-server-button {
+    transition: none;
+  }
+  .shiva-pop__widget--mcp .shiva-pop__mcp-server-button:hover {
+    transform: none;
+  }
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(2) .shiva-pop__mcp-status {
+  animation-delay: 0.3s;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(3) .shiva-pop__mcp-status {
+  animation-delay: 0.6s;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(4) .shiva-pop__mcp-status {
+  animation-delay: 0.9s;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(5) .shiva-pop__mcp-status {
+  animation-delay: 1.2s;
+}
+
+.shiva-pop__widget--mcp .shiva-pop__mcp-list > .shiva-pop__mcp-row:nth-child(6) .shiva-pop__mcp-status {
+  animation-delay: 1.5s;
+}

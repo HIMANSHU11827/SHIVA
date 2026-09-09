@@ -1,0 +1,24 @@
+.shiva-pop__widget--core {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.shiva-pop__core-stage {
+  width: min(100%, 19rem);
+  aspect-ratio: 1;
+  min-height: 0;
+}
+
+.shiva-pop__core-stage .shiva-runtime-core {
+  width: 100%;
+  height: 100%;
+}
+
+.shiva-pop__core-caption {
+  color: var(--pop-muted, #8fb4c3);
+  font-size: 0.6rem;
+  letter-spacing: 0.22em;
+  text-align: center;
+}

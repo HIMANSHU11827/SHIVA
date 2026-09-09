@@ -1,0 +1,2806 @@
+{
+  "batch": 2,
+  "range": "UPD 0101-0200",
+  "tasks": [
+    {
+      "id": "SHIVA-UPD-0101",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #101",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #101 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0102",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #102",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #102 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0103",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #103",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #103 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0104",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #104",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #104 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0105",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #105",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #105 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0106",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #106",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #106 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0107",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #107",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #107 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0108",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #108",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #108 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0109",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #109",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #109 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0110",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #110",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #110 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0111",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #111",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #111 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0112",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #112",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #112 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0113",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #113",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #113 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0114",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #114",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #114 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0115",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #115",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #115 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0116",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #116",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #116 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0117",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #117",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #117 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0118",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #118",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #118 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0119",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #119",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #119 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0120",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #120",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #120 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0121",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #121",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #121 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0122",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #122",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #122 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0123",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #123",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #123 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0124",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #124",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #124 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0125",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #125",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #125 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0126",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #126",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #126 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0127",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #127",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #127 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0128",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #128",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #128 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0129",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #129",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #129 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0130",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #130",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #130 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0131",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #131",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #131 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0132",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #132",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #132 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0133",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #133",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #133 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0134",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #134",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #134 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0135",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #135",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #135 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0136",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #136",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #136 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0137",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #137",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #137 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0138",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #138",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #138 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0139",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #139",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #139 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0140",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #140",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #140 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0141",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #141",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #141 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0142",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #142",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #142 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0143",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #143",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #143 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0144",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #144",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #144 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0145",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #145",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #145 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0146",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #146",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #146 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0147",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #147",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #147 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0148",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #148",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #148 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0149",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #149",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #149 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0150",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #150",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #150 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0151",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #151",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #151 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0152",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #152",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #152 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0153",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #153",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #153 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0154",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #154",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #154 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0155",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #155",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #155 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0156",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #156",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #156 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0157",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #157",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #157 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0158",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #158",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #158 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0159",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #159",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #159 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0160",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #160",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #160 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0161",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #161",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #161 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0162",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #162",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #162 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0163",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #163",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #163 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0164",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #164",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #164 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0165",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #165",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #165 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0166",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #166",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #166 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0167",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #167",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #167 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0168",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #168",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #168 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0169",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #169",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #169 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0170",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #170",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #170 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0171",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #171",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #171 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0172",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #172",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #172 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0173",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #173",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #173 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0174",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #174",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #174 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0175",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #175",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #175 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0176",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #176",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #176 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0177",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #177",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #177 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0178",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #178",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #178 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0179",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #179",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #179 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0180",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #180",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #180 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0181",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #181",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #181 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0182",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #182",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #182 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0183",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #183",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #183 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0184",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #184",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #184 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0185",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #185",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #185 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0186",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #186",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #186 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0187",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #187",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #187 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0188",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #188",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #188 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0189",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #189",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #189 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0190",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #190",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #190 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0191",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #191",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #191 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0192",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #192",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #192 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0193",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #193",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #193 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0194",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #194",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #194 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0195",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #195",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #195 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0196",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #196",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #196 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0197",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #197",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #197 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0198",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #198",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #198 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0199",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #199",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #199 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0200",
+      "category": "1-Rebrand",
+      "title": "Add Shiva branding CLI banner #200",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/banner.py:72"
+      ],
+      "root_cause": "Replace hermes banner",
+      "spec": "Update Add Shiva branding CLI banner #200 in 1-Rebrand. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    }
+  ]
+}

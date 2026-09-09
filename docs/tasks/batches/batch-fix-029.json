@@ -1,0 +1,2806 @@
+{
+  "batch": 29,
+  "range": "FIX 2801-2900",
+  "tasks": [
+    {
+      "id": "SHIVA-FIX-2801",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #1",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #1 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2802",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #2",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #2 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2803",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #3",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #3 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2804",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #4",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #4 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2805",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #5",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #5 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2806",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #6",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #6 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2807",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #7",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #7 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2808",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #8",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #8 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2809",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #9",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #9 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2810",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #10",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #10 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2811",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #11",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #11 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2812",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #12",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #12 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2813",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #13",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #13 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2814",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #14",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #14 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2815",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #15",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #15 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2816",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #16",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #16 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2817",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #17",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #17 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2818",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #18",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #18 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2819",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #19",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #19 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2820",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #20",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #20 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2821",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #21",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #21 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2822",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #22",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #22 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2823",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #23",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #23 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2824",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #24",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #24 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2825",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #25",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #25 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2826",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #26",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #26 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2827",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #27",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #27 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2828",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #28",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #28 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2829",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #29",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #29 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2830",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #30",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #30 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2831",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #31",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #31 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2832",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #32",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #32 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2833",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #33",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #33 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2834",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #34",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #34 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2835",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #35",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #35 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2836",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #36",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #36 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2837",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #37",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #37 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2838",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #38",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #38 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2839",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #39",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #39 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2840",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #40",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #40 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2841",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #41",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #41 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2842",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #42",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #42 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2843",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #43",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #43 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2844",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #44",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #44 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2845",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #45",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #45 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2846",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #46",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #46 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2847",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #47",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #47 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2848",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #48",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #48 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2849",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #49",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #49 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2850",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #50",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #50 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2851",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #51",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #51 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2852",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #52",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #52 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2853",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #53",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #53 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2854",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #54",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #54 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2855",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #55",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #55 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2856",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #56",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #56 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2857",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #57",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #57 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2858",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #58",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #58 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2859",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #59",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #59 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2860",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #60",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #60 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2861",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #61",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #61 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2862",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #62",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #62 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2863",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #63",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #63 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2864",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #64",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #64 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2865",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #65",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #65 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2866",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #66",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #66 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2867",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #67",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #67 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2868",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #68",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #68 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2869",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #69",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #69 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2870",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #70",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #70 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2871",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #71",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #71 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2872",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #72",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #72 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2873",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #73",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #73 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2874",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #74",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #74 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2875",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #75",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #75 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2876",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #76",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #76 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2877",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #77",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #77 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2878",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #78",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #78 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2879",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #79",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #79 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2880",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #80",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #80 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2881",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #81",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #81 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2882",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #82",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #82 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2883",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #83",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #83 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2884",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #84",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #84 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2885",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #85",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #85 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2886",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #86",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #86 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2887",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #87",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #87 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2888",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #88",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #88 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2889",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #89",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #89 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2890",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #90",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #90 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2891",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #91",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #91 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2892",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #92",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #92 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2893",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #93",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #93 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2894",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #94",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #94 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2895",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #95",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #95 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2896",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #96",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #96 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2897",
+      "category": "10-Docs",
+      "title": "Update docs ADR hermes refs #97",
+      "severity": "P1",
+      "affected_files": [
+        "docs/ADR.md:1"
+      ],
+      "root_cause": "Stale examples",
+      "spec": "Fix Update docs ADR hermes refs #97 in 10-Docs. Check docs/ADR.md:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2898",
+      "category": "10-Docs",
+      "title": "Add design-qa for HUD 25 pops #98",
+      "severity": "P1",
+      "affected_files": [
+        "design-qa.md:59"
+      ],
+      "root_cause": "Only Sessions QA passed, no HUD QA",
+      "spec": "Fix Add design-qa for HUD 25 pops #98 in 10-Docs. Check design-qa.md:59, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2899",
+      "category": "10-Docs",
+      "title": "Write shiva_inference docs #99",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for new inference runtime",
+      "spec": "Fix Write shiva_inference docs #99 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2900",
+      "category": "10-Docs",
+      "title": "Write agent_lightning docs #100",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "No docs for RL stack",
+      "spec": "Fix Write agent_lightning docs #100 in 10-Docs. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    }
+  ]
+}

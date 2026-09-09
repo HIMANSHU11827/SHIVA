@@ -1,0 +1,2806 @@
+{
+  "batch": 18,
+  "range": "FIX 1701-1800",
+  "tasks": [
+    {
+      "id": "SHIVA-FIX-1701",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #101",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #101 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1702",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #102",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #102 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1703",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #103",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #103 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1704",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #104",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #104 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1705",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #105",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #105 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1706",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #106",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #106 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1707",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #107",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #107 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1708",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #108",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #108 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1709",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #109",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #109 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1710",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #110",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #110 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1711",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #111",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #111 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1712",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #112",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #112 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1713",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #113",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #113 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1714",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #114",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #114 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1715",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #115",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #115 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1716",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #116",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #116 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1717",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #117",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #117 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1718",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #118",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #118 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1719",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #119",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #119 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1720",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #120",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #120 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1721",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #121",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #121 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1722",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #122",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #122 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1723",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #123",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #123 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1724",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #124",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #124 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1725",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #125",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #125 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1726",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #126",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #126 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1727",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #127",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #127 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1728",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #128",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #128 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1729",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #129",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #129 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1730",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #130",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #130 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1731",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #131",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #131 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1732",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #132",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #132 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1733",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #133",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #133 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1734",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #134",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #134 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1735",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #135",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #135 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1736",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #136",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #136 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1737",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #137",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #137 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1738",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #138",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #138 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1739",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #139",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #139 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1740",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #140",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #140 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1741",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #141",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #141 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1742",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #142",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #142 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1743",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #143",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #143 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1744",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #144",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #144 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1745",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #145",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #145 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1746",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #146",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #146 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1747",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #147",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #147 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1748",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #148",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #148 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1749",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #149",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #149 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1750",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #150",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #150 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1751",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #151",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #151 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1752",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #152",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #152 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1753",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #153",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #153 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1754",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #154",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #154 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1755",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #155",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #155 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1756",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #156",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #156 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1757",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #157",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #157 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1758",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #158",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #158 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1759",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #159",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #159 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1760",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #160",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #160 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1761",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #161",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #161 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1762",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #162",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #162 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1763",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #163",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #163 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1764",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #164",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #164 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1765",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #165",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #165 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1766",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #166",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #166 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1767",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #167",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #167 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1768",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #168",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #168 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1769",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #169",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #169 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1770",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #170",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #170 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1771",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #171",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #171 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1772",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #172",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #172 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1773",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #173",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #173 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1774",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #174",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #174 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1775",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #175",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #175 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1776",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #176",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #176 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1777",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #177",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #177 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1778",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #178",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #178 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1779",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #179",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #179 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1780",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #180",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #180 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1781",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #181",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #181 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1782",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #182",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #182 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1783",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #183",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #183 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1784",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #184",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #184 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1785",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #185",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #185 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1786",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #186",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #186 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1787",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #187",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #187 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1788",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #188",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #188 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1789",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #189",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #189 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1790",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #190",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #190 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1791",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #191",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #191 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1792",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #192",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #192 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1793",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #193",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #193 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1794",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #194",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #194 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1795",
+      "category": "6-HUD",
+      "title": "Fix vite RefreshReg preamble hack #195",
+      "severity": "P2",
+      "affected_files": [
+        "web/vite.config.ts:8"
+      ],
+      "root_cause": "Workaround for React Compiler misconfig",
+      "spec": "Fix Fix vite RefreshReg preamble hack #195 in 6-HUD. Check web/vite.config.ts:8, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1796",
+      "category": "6-HUD",
+      "title": "Add tests for 25 pops widgetData #196",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.ts:1"
+      ],
+      "root_cause": "Only 2-line test, 238 lines untested",
+      "spec": "Fix Add tests for 25 pops widgetData #196 in 6-HUD. Check web/src/lib/hud-pops.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1797",
+      "category": "6-HUD",
+      "title": "Finish WebAirMouse gesture #197",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/WebAirMouse.tsx:1"
+      ],
+      "root_cause": "Unfinished component",
+      "spec": "Fix Finish WebAirMouse gesture #197 in 6-HUD. Check web/src/components/WebAirMouse.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1798",
+      "category": "6-HUD",
+      "title": "Complete HudPops.tsx 859 lines #198",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:1"
+      ],
+      "root_cause": "Half-finished overhaul",
+      "spec": "Fix Complete HudPops.tsx 859 lines #198 in 6-HUD. Check web/src/components/HudPops.tsx:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1799",
+      "category": "6-HUD",
+      "title": "Consolidate *.new duplicates #199",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts.new:1"
+      ],
+      "root_cause": "5 duplicate .new files will drift",
+      "spec": "Fix Consolidate *.new duplicates #199 in 6-HUD. Check web/src/lib/cli-commands.ts.new:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1800",
+      "category": "6-HUD",
+      "title": "Merge cli-commands.ts single source #200",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/cli-commands.ts:1"
+      ],
+      "root_cause": "18041B copied from shiva_cli/commands.py",
+      "spec": "Fix Merge cli-commands.ts single source #200 in 6-HUD. Check web/src/lib/cli-commands.ts:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,2806 @@
+{
+  "batch": 8,
+  "range": "UPD 0701-0800",
+  "tasks": [
+    {
+      "id": "SHIVA-UPD-0701",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #101",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #101 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0702",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #102",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #102 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0703",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #103",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #103 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0704",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #104",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #104 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0705",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #105",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #105 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0706",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #106",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #106 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0707",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #107",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #107 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0708",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #108",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #108 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0709",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #109",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #109 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0710",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #110",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #110 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0711",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #111",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #111 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0712",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #112",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #112 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0713",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #113",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #113 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0714",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #114",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #114 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0715",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #115",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #115 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0716",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #116",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #116 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0717",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #117",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #117 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0718",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #118",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #118 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0719",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #119",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #119 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0720",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #120",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #120 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0721",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #121",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #121 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0722",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #122",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #122 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0723",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #123",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #123 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0724",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #124",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #124 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0725",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #125",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #125 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0726",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #126",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #126 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0727",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #127",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #127 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0728",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #128",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #128 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0729",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #129",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #129 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0730",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #130",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #130 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0731",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #131",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #131 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0732",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #132",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #132 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0733",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #133",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #133 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0734",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #134",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #134 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0735",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #135",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #135 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0736",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #136",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #136 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0737",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #137",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #137 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0738",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #138",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #138 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0739",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #139",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #139 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0740",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #140",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #140 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0741",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #141",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #141 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0742",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #142",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #142 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0743",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #143",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #143 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0744",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #144",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #144 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0745",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #145",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #145 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0746",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #146",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #146 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0747",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #147",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #147 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0748",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #148",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #148 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0749",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #149",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #149 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0750",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #150",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #150 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0751",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #151",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #151 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0752",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #152",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #152 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0753",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #153",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #153 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0754",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #154",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #154 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0755",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #155",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #155 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0756",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #156",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #156 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0757",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #157",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #157 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0758",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #158",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #158 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0759",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #159",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #159 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0760",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #160",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #160 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0761",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #161",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #161 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0762",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #162",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #162 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0763",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #163",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #163 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0764",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #164",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #164 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0765",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #165",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #165 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0766",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #166",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #166 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0767",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #167",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #167 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0768",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #168",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #168 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0769",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #169",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #169 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0770",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #170",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #170 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0771",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #171",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #171 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0772",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #172",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #172 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0773",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #173",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #173 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0774",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #174",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #174 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0775",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #175",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #175 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0776",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #176",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #176 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0777",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #177",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #177 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0778",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #178",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #178 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0779",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #179",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #179 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0780",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #180",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #180 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0781",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #181",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #181 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0782",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #182",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #182 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0783",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #183",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #183 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0784",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #184",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #184 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0785",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #185",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #185 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0786",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #186",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #186 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0787",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #187",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #187 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0788",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #188",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #188 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0789",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #189",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #189 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0790",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #190",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #190 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0791",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #191",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #191 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0792",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #192",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #192 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0793",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #193",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #193 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0794",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #194",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #194 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0795",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #195",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #195 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0796",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #196",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #196 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0797",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #197",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #197 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0798",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #198",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #198 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0799",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #199",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #199 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0800",
+      "category": "3-AgentLightning",
+      "title": "Verl integration for RL #200",
+      "severity": "P2",
+      "affected_files": [
+        "agent/agent_lightning/runtime.py:1"
+      ],
+      "root_cause": "Training integration",
+      "spec": "Update Verl integration for RL #200 in 3-AgentLightning. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "3-AgentLightning",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+@keyframes shiva-calc-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes shiva-calc-display-pulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--pop-glow, rgba(18, 233, 244, 0));
+  }
+  50% {
+    box-shadow: 0 0 14px 2px var(--pop-glow, rgba(18, 233, 244, 0.5));
+  }
+  100% {
+    box-shadow: 0 0 0 0 var(--pop-glow, rgba(18, 233, 244, 0));
+  }
+}
+
+@keyframes shiva-calc-key-bounce {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.shiva-pop__widget--calculator {
+  animation: shiva-calc-pop-in 0.35s ease both;
+  border: 1px solid var(--pop-accent, rgba(18, 233, 244, 0.45));
+  box-shadow:
+    0 0 0 1px var(--pop-glow, rgba(18, 233, 244, 0.12)),
+    0 8px 24px -12px var(--pop-glow, rgba(18, 233, 244, 0.35));
+  background:
+    linear-gradient(135deg, var(--pop-glow, rgba(18, 233, 244, 0.14)), transparent 40%) border-box;
+}
+
+.shiva-pop__widget--calculator .shiva-pop__calc-display {
+  animation: shiva-calc-display-pulse 0.5s ease;
+  border: 1px solid var(--pop-accent, rgba(18, 233, 244, 0.4));
+}
+
+.shiva-pop__widget--calculator .shiva-pop__calc-key {
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.shiva-pop__widget--calculator .shiva-pop__calc-key:hover {
+  transform: translateY(-2px);
+  border-color: var(--pop-accent, rgba(18, 233, 244, 0.7));
+  box-shadow: 0 6px 16px -8px var(--pop-glow, rgba(18, 233, 244, 0.5));
+}
+
+.shiva-pop__widget--calculator .shiva-pop__calc-key:active {
+  animation: shiva-calc-key-bounce 0.25s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--calculator,
+  .shiva-pop__widget--calculator .shiva-pop__calc-display,
+  .shiva-pop__widget--calculator .shiva-pop__calc-key:active {
+    animation: none;
+  }
+  .shiva-pop__widget--calculator .shiva-pop__calc-key {
+    transition: none;
+  }
+  .shiva-pop__widget--calculator .shiva-pop__calc-key:hover {
+    transform: none;
+  }
+}

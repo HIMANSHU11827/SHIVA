@@ -1,0 +1,2806 @@
+{
+  "batch": 24,
+  "range": "UPD 2301-2400",
+  "tasks": [
+    {
+      "id": "SHIVA-UPD-2301",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #1",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #1 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2302",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #2",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #2 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2303",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #3",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #3 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2304",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #4",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #4 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2305",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #5",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #5 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2306",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #6",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #6 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2307",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #7",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #7 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2308",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #8",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #8 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2309",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #9",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #9 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2310",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #10",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #10 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2311",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #11",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #11 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2312",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #12",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #12 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2313",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #13",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #13 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2314",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #14",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #14 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2315",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #15",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #15 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2316",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #16",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #16 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2317",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #17",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #17 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2318",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #18",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #18 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2319",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #19",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #19 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2320",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #20",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #20 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2321",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #21",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #21 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2322",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #22",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #22 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2323",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #23",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #23 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2324",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #24",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #24 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2325",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #25",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #25 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2326",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #26",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #26 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2327",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #27",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #27 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2328",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #28",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #28 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2329",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #29",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #29 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2330",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #30",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #30 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2331",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #31",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #31 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2332",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #32",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #32 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2333",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #33",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #33 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2334",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #34",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #34 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2335",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #35",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #35 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2336",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #36",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #36 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2337",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #37",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #37 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2338",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #38",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #38 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2339",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #39",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #39 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2340",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #40",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #40 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2341",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #41",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #41 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2342",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #42",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #42 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2343",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #43",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #43 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2344",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #44",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #44 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2345",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #45",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #45 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2346",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #46",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #46 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2347",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #47",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #47 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2348",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #48",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #48 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2349",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #49",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #49 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2350",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #50",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #50 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2351",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #51",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #51 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2352",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #52",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #52 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2353",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #53",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #53 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2354",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #54",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #54 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2355",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #55",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #55 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2356",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #56",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #56 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2357",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #57",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #57 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2358",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #58",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #58 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2359",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #59",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #59 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2360",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #60",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #60 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2361",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #61",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #61 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2362",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #62",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #62 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2363",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #63",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #63 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2364",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #64",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #64 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2365",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #65",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #65 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2366",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #66",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #66 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2367",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #67",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #67 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2368",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #68",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #68 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2369",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #69",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #69 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2370",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #70",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #70 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2371",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #71",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #71 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2372",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #72",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #72 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2373",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #73",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #73 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2374",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #74",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #74 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2375",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #75",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #75 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2376",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #76",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #76 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2377",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #77",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #77 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2378",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #78",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #78 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2379",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #79",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #79 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2380",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #80",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #80 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2381",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #81",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #81 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2382",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #82",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #82 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2383",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #83",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #83 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2384",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #84",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #84 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2385",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #85",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #85 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2386",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #86",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #86 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2387",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #87",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #87 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2388",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #88",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #88 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2389",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #89",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #89 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2390",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #90",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #90 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2391",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #91",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #91 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2392",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #92",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #92 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2393",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #93",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #93 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2394",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #94",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #94 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2395",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #95",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #95 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2396",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #96",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #96 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2397",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #97",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #97 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2398",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #98",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #98 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2399",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #99",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #99 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2400",
+      "category": "8-Security",
+      "title": "Add per-profile secret vault #100",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/plugins.py:1915"
+      ],
+      "root_cause": "Isolation",
+      "spec": "Update Add per-profile secret vault #100 in 8-Security. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "8-Security",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    }
+  ]
+}

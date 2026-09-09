@@ -1,0 +1,208 @@
+/* Terminal pop animation identity: CRT scanline sweep + blinking block cursor.
+   Entrance: pop-in on the widget root + staggered line-in for history rows.
+   Theme glow: var(--pop-accent) / var(--pop-glow) with fallbacks. Layout lives in shared pop styles. */
+
+@keyframes shiva-term-pop-in {
+  from { opacity: 0; transform: scale(0.94) translateY(10px); }
+  60% { opacity: 1; transform: scale(1.015) translateY(-1px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes shiva-term-line-in {
+  from { opacity: 0; transform: translateX(-8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes shiva-term-scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(2400%); }
+}
+
+@keyframes shiva-term-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+@keyframes shiva-term-flicker {
+  0%, 100% { opacity: 1; }
+  92% { opacity: 1; }
+  93% { opacity: 0.75; }
+  94% { opacity: 1; }
+  96% { opacity: 0.9; }
+  97% { opacity: 1; }
+}
+
+.shiva-pop__widget--terminal {
+  --term-accent: var(--pop-accent, #00ff41);
+  --term-glow: var(--pop-glow, rgba(0, 255, 65, 0.28));
+  position: relative;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--term-accent) 55%, transparent);
+  border-radius: 0.65rem;
+  background:
+    linear-gradient(180deg, rgba(0, 255, 65, 0.06), transparent 22%),
+    radial-gradient(120% 90% at 50% 0%, rgba(0, 255, 65, 0.08), transparent 55%),
+    rgba(1, 12, 6, 0.72);
+  box-shadow:
+    0 0 0.9rem var(--term-glow),
+    0 0.6rem 1.6rem rgba(0, 0, 0, 0.45),
+    inset 0 0 1.4rem rgba(0, 255, 65, 0.05);
+  animation: shiva-term-pop-in 0.38s cubic-bezier(0.2, 0.9, 0.25, 1.2) backwards;
+  transition: translate 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+/* CRT vignette + phosphor grille, purely decorative */
+.shiva-pop__widget--terminal::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px),
+    radial-gradient(115% 100% at 50% 40%, transparent 62%, rgba(0, 0, 0, 0.42) 100%);
+  mix-blend-mode: screen;
+}
+
+.shiva-pop__widget--terminal:hover {
+  translate: 0 -2px;
+  border-color: color-mix(in srgb, var(--term-accent) 80%, white 10%);
+  box-shadow:
+    0 0 1.4rem var(--term-glow),
+    0 0.9rem 2rem rgba(0, 0, 0, 0.5),
+    inset 0 0 1.8rem rgba(0, 255, 65, 0.08);
+}
+
+.shiva-pop__term-scanline {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 4%;
+  pointer-events: none;
+  background: linear-gradient(to bottom, transparent, rgba(0, 255, 65, 0.1), transparent);
+  box-shadow: 0 0 0.8rem rgba(0, 255, 65, 0.25);
+  animation: shiva-term-scan 7s linear infinite;
+  z-index: 1;
+}
+
+.shiva-pop__term-history {
+  position: relative;
+  z-index: 2;
+  text-shadow: 0 0 0.45rem rgba(0, 255, 65, 0.4);
+  animation: shiva-term-flicker 9s linear infinite;
+}
+
+/* Staggered entrance for history rows — CSS nth-child only, no inline delays */
+.shiva-pop__term-history > .shiva-pop__term-line,
+.shiva-pop__term-history > .shiva-pop__term-empty {
+  animation: shiva-term-line-in 0.3s ease-out backwards;
+}
+
+.shiva-pop__term-history > :nth-child(2) { animation-delay: 0.05s; }
+.shiva-pop__term-history > :nth-child(3) { animation-delay: 0.1s; }
+.shiva-pop__term-history > :nth-child(4) { animation-delay: 0.15s; }
+.shiva-pop__term-history > :nth-child(5) { animation-delay: 0.2s; }
+.shiva-pop__term-history > :nth-child(n + 6) { animation-delay: 0.25s; }
+
+.shiva-pop__term-line--input {
+  color: var(--term-accent);
+  font-weight: 600;
+}
+
+.shiva-pop__term-line--output {
+  opacity: 0.92;
+}
+
+.shiva-pop__term-empty {
+  opacity: 0.75;
+  font-style: italic;
+}
+
+.shiva-pop__term-row {
+  position: relative;
+  z-index: 2;
+}
+
+.shiva-pop__term-prompt {
+  color: var(--term-accent);
+  font-weight: 700;
+  text-shadow: 0 0 0.6rem var(--term-glow);
+}
+
+.shiva-pop__term-cursor {
+  display: inline-block;
+  width: 0.55em;
+  height: 1em;
+  flex: none;
+  align-self: center;
+  background: var(--term-accent);
+  box-shadow: 0 0 0.5rem var(--term-glow);
+  animation: shiva-term-blink 1.06s steps(1) infinite;
+}
+
+.shiva-pop__term-input {
+  caret-color: var(--term-accent);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.shiva-pop__term-input:focus-visible {
+  outline: none;
+  border-color: var(--term-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--term-accent) 35%, transparent), 0 0 0.8rem var(--term-glow);
+}
+
+.shiva-pop__term-input::placeholder {
+  opacity: 0.55;
+}
+
+.shiva-pop__term-run,
+.shiva-pop__term-clear {
+  transition: translate 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+  display: inline-grid;
+  place-items: center;
+  font-size: 0;
+}
+
+.shiva-pop__term-run svg,
+.shiva-pop__term-clear svg {
+  width: 0.85rem;
+  height: 0.85rem;
+}
+
+.shiva-pop__term-run:hover,
+.shiva-pop__term-clear:hover {
+  translate: 0 -1px;
+  border-color: var(--term-accent);
+  box-shadow: 0 0 0.7rem var(--term-glow);
+}
+
+.shiva-pop__term-run:active,
+.shiva-pop__term-clear:active {
+  translate: 0 0;
+}
+
+.shiva-pop__term-run:focus-visible,
+.shiva-pop__term-clear:focus-visible {
+  outline: 2px solid var(--term-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--terminal,
+  .shiva-pop__term-history > .shiva-pop__term-line,
+  .shiva-pop__term-history > .shiva-pop__term-empty,
+  .shiva-pop__term-history {
+    animation: none;
+  }
+  .shiva-pop__term-scanline,
+  .shiva-pop__term-cursor {
+    animation: none;
+  }
+  .shiva-pop__term-cursor {
+    opacity: 1;
+  }
+  .shiva-pop__widget--terminal:hover,
+  .shiva-pop__term-run:hover,
+  .shiva-pop__term-clear:hover {
+    translate: none;
+  }
+}

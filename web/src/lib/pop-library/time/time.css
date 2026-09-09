@@ -1,0 +1,129 @@
+/* Time (clock) pop animation identity: sweep ring + tick flash.
+   Co-located styles extracted from TimePop inline <style> (keyframe names preserved). */
+
+@keyframes shiva-clock-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shiva-clock-tick {
+  0% { opacity: 1; }
+  50% { opacity: 0.35; }
+  100% { opacity: 1; }
+}
+
+@keyframes shiva-clock-enter {
+  from { opacity: 0; transform: translateY(10px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.shiva-pop__widget--time {
+  position: relative;
+  animation: shiva-clock-enter 0.35s ease-out;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* JARVIS date-dial: tick ring outside, one huge numeral in the middle. */
+.shiva-pop__widget--dial {
+  display: grid;
+  place-items: center;
+  padding: 0.4rem;
+}
+
+.shiva-pop__widget--dial .shiva-pop__clock-face {
+  width: min(100%, 11rem);
+}
+
+.shiva-pop__clock-ring {
+  fill: none;
+  stroke: var(--pop-accent, #fbbf24);
+  stroke-width: 0.8;
+  opacity: 0.55;
+}
+
+.shiva-pop__clock-ring--inner {
+  stroke-width: 0.5;
+  opacity: 0.3;
+}
+
+.shiva-pop__clock-tick {
+  stroke: var(--pop-accent, #fbbf24);
+  stroke-width: 0.6;
+  opacity: 0.5;
+}
+
+.shiva-pop__clock-tick.is-major {
+  stroke-width: 1.1;
+  opacity: 0.9;
+}
+
+.shiva-pop__dial-readout {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.1rem;
+  text-align: center;
+  pointer-events: none;
+}
+
+.shiva-pop__dial-eyebrow {
+  color: var(--pop-muted, #fcd34d);
+  font-size: 0.52rem;
+  letter-spacing: 0.28em;
+}
+
+.shiva-pop__dial-value {
+  color: var(--pop-text, #fff8e6);
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-shadow: 0 0 1rem var(--pop-glow, rgba(251, 191, 36, 0.5));
+}
+
+.shiva-pop__dial-sub {
+  color: var(--pop-muted, #fcd34d);
+  font-size: 0.55rem;
+  letter-spacing: 0.12em;
+}
+
+.shiva-pop__widget--time:hover {
+  border-color: var(--pop-accent, rgba(251, 191, 36, 0.65));
+  box-shadow: 0 0 1.25rem var(--pop-glow, rgba(251, 191, 36, 0.22)), 0 0.6rem 1.4rem rgba(0, 0, 0, 0.35);
+}
+
+.shiva-pop__clock-sweep {
+  position: absolute;
+  inset: 0.35rem;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, rgba(251, 191, 36, 0.28), transparent 22%);
+  animation: shiva-clock-spin 60s linear infinite;
+  pointer-events: none;
+}
+
+.shiva-pop__widget--time:hover .shiva-pop__clock-sweep {
+  background: conic-gradient(from 0deg, var(--pop-accent, rgba(251, 191, 36, 0.4)), transparent 26%);
+  filter: drop-shadow(0 0 6px var(--pop-glow, rgba(251, 191, 36, 0.3)));
+}
+
+.shiva-pop__clock-tick-flash {
+  animation: shiva-clock-tick 1s ease-out infinite;
+}
+
+.shiva-pop__clock-face {
+  transition: filter 0.25s ease;
+}
+
+.shiva-pop__widget--time:hover .shiva-pop__clock-face {
+  filter: drop-shadow(0 0 6px var(--pop-glow, rgba(251, 191, 36, 0.35)));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--time,
+  .shiva-pop__clock-sweep,
+  .shiva-pop__clock-tick-flash {
+    animation: none;
+  }
+}

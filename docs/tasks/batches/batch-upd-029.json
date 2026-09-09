@@ -1,0 +1,2806 @@
+{
+  "batch": 29,
+  "range": "UPD 2801-2900",
+  "tasks": [
+    {
+      "id": "SHIVA-UPD-2801",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #1",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #1 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2802",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #2",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #2 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2803",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #3",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #3 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2804",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #4",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #4 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2805",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #5",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #5 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2806",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #6",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #6 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2807",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #7",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #7 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2808",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #8",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #8 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2809",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #9",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #9 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2810",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #10",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #10 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2811",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #11",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #11 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2812",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #12",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #12 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2813",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #13",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #13 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2814",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #14",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #14 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2815",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #15",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #15 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2816",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #16",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #16 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2817",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #17",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #17 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2818",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #18",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #18 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2819",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #19",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #19 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2820",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #20",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #20 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2821",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #21",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #21 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2822",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #22",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #22 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2823",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #23",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #23 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2824",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #24",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #24 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2825",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #25",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #25 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2826",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #26",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #26 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2827",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #27",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #27 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2828",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #28",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #28 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2829",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #29",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #29 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2830",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #30",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #30 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2831",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #31",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #31 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2832",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #32",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #32 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2833",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #33",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #33 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2834",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #34",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #34 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2835",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #35",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #35 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2836",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #36",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #36 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2837",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #37",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #37 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2838",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #38",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #38 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2839",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #39",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #39 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2840",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #40",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #40 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2841",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #41",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #41 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2842",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #42",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #42 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2843",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #43",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #43 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2844",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #44",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #44 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2845",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #45",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #45 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2846",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #46",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #46 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2847",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #47",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #47 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2848",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #48",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #48 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2849",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #49",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #49 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2850",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #50",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #50 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2851",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #51",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #51 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2852",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #52",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #52 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2853",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #53",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #53 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2854",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #54",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #54 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2855",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #55",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #55 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2856",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #56",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #56 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2857",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #57",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #57 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2858",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #58",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #58 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2859",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #59",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #59 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2860",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #60",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #60 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2861",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #61",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #61 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2862",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #62",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #62 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2863",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #63",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #63 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2864",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #64",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #64 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2865",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #65",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #65 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2866",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #66",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #66 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2867",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #67",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #67 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2868",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #68",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #68 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2869",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #69",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #69 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2870",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #70",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #70 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2871",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #71",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #71 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2872",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #72",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #72 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2873",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #73",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #73 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2874",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #74",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #74 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2875",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #75",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #75 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2876",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #76",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #76 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2877",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #77",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #77 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2878",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #78",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #78 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2879",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #79",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #79 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2880",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #80",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #80 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2881",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #81",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #81 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2882",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #82",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #82 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2883",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #83",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #83 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2884",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #84",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #84 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2885",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #85",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #85 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2886",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #86",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #86 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2887",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #87",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #87 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2888",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #88",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #88 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2889",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #89",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #89 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2890",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #90",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #90 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2891",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #91",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #91 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2892",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #92",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #92 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2893",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #93",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #93 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2894",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #94",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #94 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2895",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #95",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #95 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2896",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #96",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #96 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2897",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #97",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #97 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2898",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #98",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #98 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2899",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #99",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #99 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2900",
+      "category": "10-Docs",
+      "title": "Add StudentAtoz guide #100",
+      "severity": "P2",
+      "affected_files": [
+        "docs/studentatoz.md:1"
+      ],
+      "root_cause": "New docs",
+      "spec": "Update Add StudentAtoz guide #100 in 10-Docs. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "10-Docs",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,2806 @@
+{
+  "batch": 1,
+  "range": "FIX 0001-0100",
+  "tasks": [
+    {
+      "id": "SHIVA-FIX-0001",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #1",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #1 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0002",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #2",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #2 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0003",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #3",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #3 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0004",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #4",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #4 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0005",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #5",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #5 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0006",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #6",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #6 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0007",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #7",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #7 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0008",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #8",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #8 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0009",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #9",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #9 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0010",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #10",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #10 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0011",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #11",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #11 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0012",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #12",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #12 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0013",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #13",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #13 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0014",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #14",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #14 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0015",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #15",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #15 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0016",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #16",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #16 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0017",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #17",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #17 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0018",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #18",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #18 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0019",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #19",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #19 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0020",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #20",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #20 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0021",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #21",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #21 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0022",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #22",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #22 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0023",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #23",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #23 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0024",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #24",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #24 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0025",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #25",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #25 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0026",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #26",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #26 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0027",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #27",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #27 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0028",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #28",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #28 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0029",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #29",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #29 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0030",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #30",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #30 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0031",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #31",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #31 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0032",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #32",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #32 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0033",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #33",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #33 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0034",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #34",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #34 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0035",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #35",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #35 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0036",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #36",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #36 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0037",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #37",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #37 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0038",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #38",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #38 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0039",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #39",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #39 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0040",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #40",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #40 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0041",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #41",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #41 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0042",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #42",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #42 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0043",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #43",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #43 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0044",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #44",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #44 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0045",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #45",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #45 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0046",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #46",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #46 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0047",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #47",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #47 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0048",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #48",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #48 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0049",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #49",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #49 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0050",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #50",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #50 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0051",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #51",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #51 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0052",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #52",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #52 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0053",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #53",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #53 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0054",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #54",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #54 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0055",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #55",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #55 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0056",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #56",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #56 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0057",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #57",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #57 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0058",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #58",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #58 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0059",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #59",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #59 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0060",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #60",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #60 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0061",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #61",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #61 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0062",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #62",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #62 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0063",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #63",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #63 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0064",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #64",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #64 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0065",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #65",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #65 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0066",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #66",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #66 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0067",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #67",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #67 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0068",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #68",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #68 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0069",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #69",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #69 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0070",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #70",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #70 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0071",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #71",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #71 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0072",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #72",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #72 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0073",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #73",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #73 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0074",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #74",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #74 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0075",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #75",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #75 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0076",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #76",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #76 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0077",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #77",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #77 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0078",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #78",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #78 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0079",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #79",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #79 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0080",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #80",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #80 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0081",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #81",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #81 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0082",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #82",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #82 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0083",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #83",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #83 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0084",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #84",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #84 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0085",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #85",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #85 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0086",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #86",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #86 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0087",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #87",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #87 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0088",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #88",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #88 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0089",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #89",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #89 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0090",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #90",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #90 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0091",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #91",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #91 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0092",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #92",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #92 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0093",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #93",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #93 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0094",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #94",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #94 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0095",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #95",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #95 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0096",
+      "category": "1-Rebrand",
+      "title": "Init git repo & first commit #96",
+      "severity": "P1",
+      "affected_files": [
+        "C:\\Users\\himan\\Desktop\\SHIVA\\.git:1"
+      ],
+      "root_cause": "No commits yet, 1000+ staged new files uncommitted",
+      "spec": "Fix Init git repo & first commit #96 in 1-Rebrand. Check C:\\Users\\himan\\Desktop\\SHIVA\\.git:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0097",
+      "category": "1-Rebrand",
+      "title": "Bump version 0.20.6->0.20.7-shiva #97",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:5"
+      ],
+      "root_cause": "Version not bumped despite 3.5k LOC divergence",
+      "spec": "Fix Bump version 0.20.6->0.20.7-shiva #97 in 1-Rebrand. Check pyproject.toml:5, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0098",
+      "category": "1-Rebrand",
+      "title": "Add remote & CHANGELOG delta #98",
+      "severity": "P1",
+      "affected_files": [
+        "pyproject.toml:3"
+      ],
+      "root_cause": "No remote, cannot diff upstream",
+      "spec": "Fix Add remote & CHANGELOG delta #98 in 1-Rebrand. Check pyproject.toml:3, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0099",
+      "category": "1-Rebrand",
+      "title": "Normalize SHIVA_HOME vs HERMES_HOME bridges #99",
+      "severity": "P1",
+      "affected_files": [
+        "gateway/run.py:2280"
+      ],
+      "root_cause": "40 env bridges, incomplete migration",
+      "spec": "Fix Normalize SHIVA_HOME vs HERMES_HOME bridges #99 in 1-Rebrand. Check gateway/run.py:2280, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-0100",
+      "category": "1-Rebrand",
+      "title": "Replace hermes references in docs examples #100",
+      "severity": "P1",
+      "affected_files": [
+        "docs/:1"
+      ],
+      "root_cause": "Docs still reference hermes paths",
+      "spec": "Fix Replace hermes references in docs examples #100 in 1-Rebrand. Check docs/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "1-Rebrand",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    }
+  ]
+}

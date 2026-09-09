@@ -1,0 +1,2806 @@
+{
+  "batch": 5,
+  "range": "UPD 0401-0500",
+  "tasks": [
+    {
+      "id": "SHIVA-UPD-0401",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #101",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #101 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0402",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #102",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #102 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0403",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #103",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #103 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0404",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #104",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #104 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0405",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #105",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #105 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0406",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #106",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #106 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0407",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #107",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #107 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0408",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #108",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #108 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0409",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #109",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #109 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0410",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #110",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #110 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0411",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #111",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #111 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0412",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #112",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #112 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0413",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #113",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #113 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0414",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #114",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #114 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0415",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #115",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #115 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0416",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #116",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #116 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0417",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #117",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #117 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0418",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #118",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #118 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0419",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #119",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #119 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0420",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #120",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #120 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0421",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #121",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #121 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0422",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #122",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #122 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0423",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #123",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #123 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0424",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #124",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #124 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0425",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #125",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #125 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0426",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #126",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #126 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0427",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #127",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #127 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0428",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #128",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #128 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0429",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #129",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #129 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0430",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #130",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #130 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0431",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #131",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #131 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0432",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #132",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #132 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0433",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #133",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #133 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0434",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #134",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #134 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0435",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #135",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #135 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0436",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #136",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #136 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0437",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #137",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #137 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0438",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #138",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #138 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0439",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #139",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #139 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0440",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #140",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #140 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0441",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #141",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #141 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0442",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #142",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #142 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0443",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #143",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #143 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0444",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #144",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #144 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0445",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #145",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #145 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0446",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #146",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #146 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0447",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #147",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #147 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0448",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #148",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #148 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0449",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #149",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #149 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0450",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #150",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #150 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0451",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #151",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #151 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0452",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #152",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #152 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0453",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #153",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #153 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0454",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #154",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #154 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0455",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #155",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #155 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0456",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #156",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #156 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0457",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #157",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #157 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0458",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #158",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #158 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0459",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #159",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #159 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0460",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #160",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #160 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0461",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #161",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #161 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0462",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #162",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #162 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0463",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #163",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #163 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0464",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #164",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #164 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0465",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #165",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #165 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0466",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #166",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #166 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0467",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #167",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #167 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0468",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #168",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #168 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0469",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #169",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #169 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0470",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #170",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #170 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0471",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #171",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #171 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0472",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #172",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #172 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0473",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #173",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #173 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0474",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #174",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #174 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0475",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #175",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #175 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0476",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #176",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #176 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0477",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #177",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #177 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0478",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #178",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #178 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0479",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #179",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #179 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0480",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #180",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #180 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0481",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #181",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #181 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0482",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #182",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #182 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0483",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #183",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #183 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0484",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #184",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #184 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0485",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #185",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #185 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0486",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #186",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #186 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0487",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #187",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #187 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0488",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #188",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #188 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0489",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #189",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #189 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0490",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #190",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #190 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0491",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #191",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #191 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0492",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #192",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #192 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0493",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #193",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #193 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0494",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #194",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #194 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0495",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #195",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #195 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0496",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #196",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #196 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0497",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #197",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #197 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0498",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #198",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #198 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0499",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #199",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #199 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-0500",
+      "category": "2-SupplyChain",
+      "title": "Add SBOM generation #200",
+      "severity": "P2",
+      "affected_files": [
+        "scripts/sbom.py:1"
+      ],
+      "root_cause": "Supply chain transparency",
+      "spec": "Update Add SBOM generation #200 in 2-SupplyChain. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "2-SupplyChain",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    }
+  ]
+}

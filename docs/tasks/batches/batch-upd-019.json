@@ -1,0 +1,2806 @@
+{
+  "batch": 19,
+  "range": "UPD 1801-1900",
+  "tasks": [
+    {
+      "id": "SHIVA-UPD-1801",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #201",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #201 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1802",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #202",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #202 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1803",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #203",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #203 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1804",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #204",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #204 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1805",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #205",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #205 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1806",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #206",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #206 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1807",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #207",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #207 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1808",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #208",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #208 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1809",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #209",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #209 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1810",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #210",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #210 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1811",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #211",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #211 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1812",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #212",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #212 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1813",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #213",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #213 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1814",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #214",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #214 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1815",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #215",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #215 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1816",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #216",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #216 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1817",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #217",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #217 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1818",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #218",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #218 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1819",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #219",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #219 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1820",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #220",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #220 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1821",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #221",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #221 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1822",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #222",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #222 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1823",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #223",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #223 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1824",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #224",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #224 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1825",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #225",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #225 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1826",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #226",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #226 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1827",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #227",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #227 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1828",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #228",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #228 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1829",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #229",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #229 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1830",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #230",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #230 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1831",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #231",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #231 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1832",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #232",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #232 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1833",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #233",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #233 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1834",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #234",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #234 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1835",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #235",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #235 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1836",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #236",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #236 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1837",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #237",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #237 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1838",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #238",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #238 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1839",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #239",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #239 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1840",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #240",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #240 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1841",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #241",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #241 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1842",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #242",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #242 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1843",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #243",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #243 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1844",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #244",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #244 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1845",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #245",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #245 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1846",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #246",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #246 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1847",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #247",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #247 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1848",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #248",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #248 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1849",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #249",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #249 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1850",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #250",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #250 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1851",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #251",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #251 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1852",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #252",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #252 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1853",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #253",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #253 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1854",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #254",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #254 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1855",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #255",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #255 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1856",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #256",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #256 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1857",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #257",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #257 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1858",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #258",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #258 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1859",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #259",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #259 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1860",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #260",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #260 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1861",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #261",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #261 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1862",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #262",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #262 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1863",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #263",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #263 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1864",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #264",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #264 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1865",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #265",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #265 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1866",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #266",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #266 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1867",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #267",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #267 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1868",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #268",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #268 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1869",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #269",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #269 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1870",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #270",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #270 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1871",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #271",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #271 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1872",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #272",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #272 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1873",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #273",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #273 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1874",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #274",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #274 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1875",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #275",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #275 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1876",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #276",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #276 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1877",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #277",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #277 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1878",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #278",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #278 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1879",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #279",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #279 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1880",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #280",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #280 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1881",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #281",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #281 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1882",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #282",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #282 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1883",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #283",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #283 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1884",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #284",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #284 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1885",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #285",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #285 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1886",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #286",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #286 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1887",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #287",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #287 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1888",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #288",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #288 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1889",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #289",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #289 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1890",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #290",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #290 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1891",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #291",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #291 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1892",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #292",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #292 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1893",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #293",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #293 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1894",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #294",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #294 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1895",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #295",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #295 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1896",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #296",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #296 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1897",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #297",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #297 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1898",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #298",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #298 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1899",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #299",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #299 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1900",
+      "category": "6-HUD",
+      "title": "Add 26th pop for StudentAtoz #300",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/components/HudPops.tsx:860"
+      ],
+      "root_cause": "New feature",
+      "spec": "Update Add 26th pop for StudentAtoz #300 in 6-HUD. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "6-HUD",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    }
+  ]
+}

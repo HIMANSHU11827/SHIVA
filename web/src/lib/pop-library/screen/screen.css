@@ -1,0 +1,174 @@
+@keyframes shiva-screen-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+
+@keyframes shiva-screen-scan {
+  0% {
+    top: -12%;
+  }
+  100% {
+    top: 112%;
+  }
+}
+
+/* Entrance: monitor fade-in */
+@keyframes shiva-screen-monitor-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+    filter: saturate(0.6) brightness(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: none;
+  }
+}
+
+/* Entrance: ken-burns start (image settles from slight zoom) */
+@keyframes shiva-screen-frame-in {
+  from {
+    opacity: 0;
+    transform: scale(1.06);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Entrance: rows cascade */
+@keyframes shiva-screen-row-in {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Entrance: status fade (badge) */
+@keyframes shiva-screen-status-in {
+  from {
+    opacity: 0;
+    letter-spacing: 0.2em;
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0.08em;
+  }
+}
+
+.shiva-pop__widget--screen {
+  animation: shiva-screen-monitor-in 0.45s ease-out both;
+}
+
+.shiva-pop__screen-live-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  flex: none;
+  border-radius: 50%;
+  background: var(--pop-accent, #12e9f4);
+  box-shadow: 0 0 0.5rem var(--pop-glow, rgba(18, 233, 244, 0.5));
+  animation: shiva-screen-blink 1.6s ease-in-out infinite;
+}
+
+.shiva-pop__screen-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  animation: shiva-screen-frame-in 0.6s ease-out both;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.shiva-pop__widget--screen:hover .shiva-pop__screen-frame {
+  border-color: var(--pop-accent, #12e9f4);
+  box-shadow: 0 0 1rem var(--pop-glow, rgba(18, 233, 244, 0.25));
+}
+
+.shiva-pop__screen-image {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.shiva-pop__screen-scan {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 18%;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    var(--pop-glow, rgba(18, 233, 244, 0.22)),
+    transparent
+  );
+  animation: shiva-screen-scan 4.5s linear infinite;
+}
+
+.shiva-pop__screen-badge {
+  animation: shiva-screen-status-in 0.5s ease-out 0.15s both;
+}
+
+.shiva-pop__screen-rows > li,
+.shiva-pop__screen-caption {
+  animation: shiva-screen-row-in 0.35s ease-out both;
+}
+
+.shiva-pop__screen-rows > :nth-child(2) {
+  animation-delay: 0.06s;
+}
+
+.shiva-pop__screen-rows > :nth-child(3) {
+  animation-delay: 0.12s;
+}
+
+.shiva-pop__screen-rows > :nth-child(4) {
+  animation-delay: 0.18s;
+}
+
+.shiva-pop__screen-rows > :nth-child(n + 5) {
+  animation-delay: 0.24s;
+}
+
+.shiva-pop__screen-actions button {
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.shiva-pop__screen-actions button:hover {
+  border-color: var(--pop-accent, #12e9f4);
+  box-shadow: 0 0 0.6rem var(--pop-glow, rgba(18, 233, 244, 0.3));
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.08),
+    transparent
+  );
+  transform: translateY(-1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--screen,
+  .shiva-pop__screen-frame,
+  .shiva-pop__screen-badge,
+  .shiva-pop__screen-rows > li,
+  .shiva-pop__screen-caption {
+    animation: none;
+  }
+  .shiva-pop__screen-live-dot,
+  .shiva-pop__screen-scan {
+    animation: none;
+  }
+}

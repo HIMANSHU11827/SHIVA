@@ -1,0 +1,97 @@
+@keyframes shiva-chrome-shimmer {
+  0% { transform: translateX(-100%); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateX(240%); opacity: 0; }
+}
+
+/* Entrance: tab slides in from the left. */
+@keyframes shiva-chrome-tab-in {
+  from { opacity: 0; transform: translateX(-14px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* Entrance: url bar + frame settle. */
+@keyframes shiva-chrome-settle-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Signature loop: secure-lock glow (url bar / go button aura). */
+@keyframes shiva-chrome-lock-glow {
+  0%, 100% { box-shadow: 0 0 0 0 var(--pop-glow, rgba(18, 233, 244, 0)); }
+  50% { box-shadow: 0 0 12px 1px var(--pop-glow, rgba(18, 233, 244, 0.45)); }
+}
+
+.shiva-pop__widget--chrome {
+  border: 1px solid var(--pop-accent, rgba(18, 233, 244, 0.45));
+  box-shadow:
+    0 0 0 1px var(--pop-glow, rgba(18, 233, 244, 0.12)),
+    0 8px 24px -12px var(--pop-glow, rgba(18, 233, 244, 0.35));
+  background:
+    linear-gradient(135deg, var(--pop-glow, rgba(18, 233, 244, 0.14)), transparent 40%) border-box;
+}
+
+.shiva-pop__widget--chrome .shiva-pop__chrome-shimmer {
+  animation: shiva-chrome-shimmer 2.8s ease-in-out infinite;
+}
+
+.shiva-pop__widget--chrome .shiva-pop__chrome-tab {
+  animation: shiva-chrome-tab-in 0.4s ease-out both;
+}
+
+.shiva-pop__widget--chrome .shiva-pop__chrome-urlbar {
+  animation: shiva-chrome-settle-in 0.35s ease-out 0.08s both;
+}
+
+.shiva-pop__widget--chrome .shiva-pop__chrome-frame,
+.shiva-pop__widget--chrome .shiva-pop__chrome-empty {
+  animation: shiva-chrome-settle-in 0.35s ease-out 0.14s both;
+}
+
+/* Secure-lock glow on the go button (ambient signature). */
+.shiva-pop__widget--chrome .shiva-pop__chrome-go {
+  animation: shiva-chrome-lock-glow 2.6s ease-in-out infinite;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, filter 0.18s ease;
+}
+
+.shiva-pop__widget--chrome .shiva-pop__chrome-go:hover {
+  transform: translateY(-1px);
+  border-color: var(--pop-accent, rgba(18, 233, 244, 0.7));
+  filter: brightness(1.1);
+}
+
+.shiva-pop__widget--chrome .shiva-pop__chrome-go:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.shiva-pop__widget--chrome .shiva-pop__chrome-input {
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.shiva-pop__widget--chrome .shiva-pop__chrome-input:hover {
+  border-color: var(--pop-accent, rgba(18, 233, 244, 0.55));
+}
+
+.shiva-pop__widget--chrome .shiva-pop__chrome-input:focus-visible,
+.shiva-pop__widget--chrome .shiva-pop__chrome-go:focus-visible {
+  outline: 2px solid var(--pop-accent, rgba(18, 233, 244, 0.7));
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--chrome .shiva-pop__chrome-shimmer,
+  .shiva-pop__widget--chrome .shiva-pop__chrome-tab,
+  .shiva-pop__widget--chrome .shiva-pop__chrome-urlbar,
+  .shiva-pop__widget--chrome .shiva-pop__chrome-frame,
+  .shiva-pop__widget--chrome .shiva-pop__chrome-empty,
+  .shiva-pop__widget--chrome .shiva-pop__chrome-go {
+    animation: none;
+  }
+  .shiva-pop__widget--chrome .shiva-pop__chrome-go,
+  .shiva-pop__widget--chrome .shiva-pop__chrome-input {
+    transition: none;
+  }
+  .shiva-pop__widget--chrome .shiva-pop__chrome-go:hover {
+    transform: none;
+  }
+}

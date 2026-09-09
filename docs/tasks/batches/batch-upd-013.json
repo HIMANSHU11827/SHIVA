@@ -1,0 +1,2806 @@
+{
+  "batch": 13,
+  "range": "UPD 1201-1300",
+  "tasks": [
+    {
+      "id": "SHIVA-UPD-1201",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #201",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #201 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1202",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #202",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #202 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1203",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #203",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #203 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1204",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #204",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #204 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1205",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #205",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #205 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1206",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #206",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #206 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1207",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #207",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #207 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1208",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #208",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #208 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1209",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #209",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #209 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1210",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #210",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #210 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1211",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #211",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #211 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1212",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #212",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #212 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1213",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #213",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #213 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1214",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #214",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #214 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1215",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #215",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #215 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1216",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #216",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #216 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1217",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #217",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #217 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1218",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #218",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #218 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1219",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #219",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #219 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1220",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #220",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #220 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1221",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #221",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #221 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1222",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #222",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #222 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1223",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #223",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #223 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1224",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #224",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #224 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1225",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #225",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #225 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1226",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #226",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #226 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1227",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #227",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #227 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1228",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #228",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #228 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1229",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #229",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #229 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1230",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #230",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #230 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1231",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #231",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #231 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1232",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #232",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #232 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1233",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #233",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #233 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1234",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #234",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #234 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1235",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #235",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #235 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1236",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #236",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #236 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1237",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #237",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #237 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1238",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #238",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #238 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1239",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #239",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #239 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1240",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #240",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #240 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1241",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #241",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #241 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1242",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #242",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #242 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1243",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #243",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #243 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1244",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #244",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #244 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1245",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #245",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #245 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1246",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #246",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #246 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1247",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #247",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #247 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1248",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #248",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #248 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1249",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #249",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #249 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1250",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #250",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #250 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1251",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #251",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #251 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1252",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #252",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #252 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1253",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #253",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #253 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1254",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #254",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #254 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1255",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #255",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #255 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1256",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #256",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #256 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1257",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #257",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #257 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1258",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #258",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #258 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1259",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #259",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #259 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1260",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #260",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #260 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1261",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #261",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #261 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1262",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #262",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #262 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1263",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #263",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #263 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1264",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #264",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #264 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1265",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #265",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #265 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1266",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #266",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #266 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1267",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #267",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #267 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1268",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #268",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #268 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1269",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #269",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #269 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1270",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #270",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #270 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1271",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #271",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #271 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1272",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #272",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #272 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1273",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #273",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #273 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1274",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #274",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #274 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1275",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #275",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #275 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1276",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #276",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #276 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1277",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #277",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #277 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1278",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #278",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #278 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1279",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #279",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #279 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1280",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #280",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #280 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1281",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #281",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #281 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1282",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #282",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #282 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1283",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #283",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #283 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1284",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #284",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #284 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1285",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #285",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #285 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1286",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #286",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #286 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1287",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #287",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #287 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1288",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #288",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #288 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1289",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #289",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #289 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1290",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #290",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #290 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1291",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #291",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #291 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1292",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #292",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #292 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1293",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #293",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #293 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1294",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #294",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #294 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1295",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #295",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #295 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1296",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #296",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #296 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1297",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #297",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #297 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1298",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #298",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #298 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1299",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #299",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #299 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-1300",
+      "category": "4-Inference",
+      "title": "Add GGUF auto-download #300",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/shiva_inference.py:100"
+      ],
+      "root_cause": "Model management",
+      "spec": "Update Add GGUF auto-download #300 in 4-Inference. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "4-Inference",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    }
+  ]
+}

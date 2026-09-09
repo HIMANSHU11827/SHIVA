@@ -1,0 +1,121 @@
+/* System pop animation identity: gauge pulse + live-dot blink.
+   Co-located styles extracted from SystemPop inline <style> (keyframe names preserved). */
+
+@keyframes shiva-system-sweep {
+  0% { opacity: 0.55; }
+  50% { opacity: 1; }
+  100% { opacity: 0.55; }
+}
+
+@keyframes shiva-system-enter {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes shiva-system-live-blink {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0.5rem var(--pop-glow, rgba(248, 113, 113, 0.5)); }
+  50% { opacity: 0.35; box-shadow: none; }
+}
+
+@keyframes shiva-system-gauge-pulse {
+  0%, 100% { filter: drop-shadow(0 0 2px var(--pop-glow, rgba(18, 233, 244, 0.25))); }
+  50% { filter: drop-shadow(0 0 7px var(--pop-glow, rgba(18, 233, 244, 0.45))); }
+}
+
+.shiva-pop__widget--system {
+  animation: shiva-system-enter 0.35s ease-out;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* JARVIS bar panel: corner brackets hold the panel, rows carry label-left/value-right. */
+.shiva-pop__widget--panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.55rem 0.7rem;
+}
+
+.shiva-pop__panel-corner {
+  position: absolute;
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 0 solid var(--pop-accent, #12e9f4);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.shiva-pop__panel-corner--tl { top: 0; left: 0; border-top-width: 2px; border-left-width: 2px; }
+.shiva-pop__panel-corner--tr { top: 0; right: 0; border-top-width: 2px; border-right-width: 2px; }
+.shiva-pop__panel-corner--bl { bottom: 0; left: 0; border-bottom-width: 2px; border-left-width: 2px; }
+.shiva-pop__panel-corner--br { bottom: 0; right: 0; border-bottom-width: 2px; border-right-width: 2px; }
+
+.shiva-pop__system-row-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.shiva-pop__system-row-label {
+  color: var(--pop-muted, #8fb4c3);
+  font-size: 0.55rem;
+  letter-spacing: 0.22em;
+}
+
+.shiva-pop__system-row-value {
+  color: var(--pop-text, #e3fbff);
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 0.6rem var(--pop-glow, rgba(18, 233, 244, 0.4));
+}
+
+.shiva-pop__system-row-track {
+  height: 3px;
+  margin-top: 0.2rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(53, 120, 145, 0.3);
+}
+
+.shiva-pop__system-row-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--pop-accent, #12e9f4);
+  box-shadow: 0 0 0.5rem var(--pop-glow, rgba(18, 233, 244, 0.4));
+  transition: width 0.8s ease;
+}
+
+.shiva-pop__widget--system:hover {
+  border-color: var(--pop-accent, rgba(18, 233, 244, 0.6));
+  box-shadow: 0 0 1.25rem var(--pop-glow, rgba(18, 233, 244, 0.22)), 0 0.6rem 1.4rem rgba(0, 0, 0, 0.35);
+}
+
+.shiva-pop__system-arc-fg {
+  transition: stroke-dashoffset 0.8s ease;
+  animation:
+    shiva-system-sweep 2.4s ease-in-out infinite,
+    shiva-system-gauge-pulse 2.4s ease-in-out infinite;
+}
+
+.shiva-pop__system-gauge-fill {
+  transition: width 0.8s ease;
+}
+
+.shiva-pop__widget--system:hover .shiva-pop__system-gauge-fill {
+  background: linear-gradient(90deg, var(--pop-accent, #12e9f4), transparent 220%);
+  box-shadow: 0 0 0.6rem var(--pop-glow, rgba(18, 233, 244, 0.35));
+}
+
+.shiva-pop__system-live {
+  animation: shiva-system-live-blink 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--system,
+  .shiva-pop__system-arc-fg,
+  .shiva-pop__system-live {
+    animation: none;
+  }
+}

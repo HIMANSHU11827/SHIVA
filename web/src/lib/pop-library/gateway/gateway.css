@@ -1,0 +1,214 @@
+@keyframes shiva-gateway-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.8);
+  }
+}
+
+/* Entrance: monitor fade-in */
+@keyframes shiva-gateway-monitor-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Entrance: rows cascade (model list) */
+@keyframes shiva-gateway-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Entrance: status fade */
+@keyframes shiva-gateway-status-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Signature: model shimmer sweep */
+@keyframes shiva-gateway-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shiva-pop__widget--gateway {
+  animation: shiva-gateway-monitor-in 0.45s ease-out both;
+}
+
+/* JARVIS network rows: hairline feed list, micro ghost actions. */
+.shiva-pop__gateway-list {
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+}
+
+.shiva-pop__gateway-model {
+  padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(53, 120, 145, 0.25);
+}
+
+.shiva-pop__gateway-model button {
+  position: relative;
+  overflow: hidden;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.shiva-pop__gateway-actions {
+  display: flex;
+  gap: 0.35rem;
+  margin-top: 0.4rem;
+}
+
+.shiva-pop__gateway-actions button {
+  padding: 0.2rem 0.55rem;
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  border-radius: 0.3rem;
+  background: transparent;
+  color: var(--pop-muted, #8fb4c3);
+  font-size: 0.52rem;
+  letter-spacing: 0.12em;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.shiva-pop__gateway-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  flex: none;
+  border-radius: 50%;
+  background: var(--pop-accent, #34d399);
+}
+
+.shiva-pop__gateway-dot--online {
+  background: var(--pop-accent, #34d399);
+  box-shadow: 0 0 0.5rem var(--pop-glow, rgba(52, 211, 153, 0.5));
+  animation: shiva-gateway-pulse 2s ease-in-out infinite;
+}
+
+.shiva-pop__gateway-dot--offline {
+  background: currentColor;
+  opacity: 0.5;
+}
+
+.shiva-pop__gateway-state,
+.shiva-pop__gateway-models {
+  animation: shiva-gateway-status-in 0.5s ease-out 0.12s both;
+}
+
+.shiva-pop__gateway-list > li {
+  animation: shiva-gateway-row-in 0.32s ease-out both;
+}
+
+.shiva-pop__gateway-list > :nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.shiva-pop__gateway-list > :nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+.shiva-pop__gateway-list > :nth-child(4) {
+  animation-delay: 0.15s;
+}
+
+.shiva-pop__gateway-list > :nth-child(n + 5) {
+  animation-delay: 0.2s;
+}
+
+.shiva-pop__gateway-model button {
+  position: relative;
+  overflow: hidden;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.shiva-pop__gateway-model button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    transparent 30%,
+    var(--pop-glow, rgba(52, 211, 153, 0.25)) 50%,
+    transparent 70%
+  );
+  background-size: 200% 100%;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.shiva-pop__gateway-model button:hover {
+  border-color: var(--pop-accent, #34d399);
+  box-shadow: 0 0 0.6rem var(--pop-glow, rgba(52, 211, 153, 0.3));
+  transform: translateY(-1px);
+}
+
+.shiva-pop__gateway-model button:hover::after {
+  opacity: 1;
+  animation: shiva-gateway-shimmer 1.6s linear infinite;
+}
+
+.shiva-pop__gateway-actions button {
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.shiva-pop__gateway-actions button:hover {
+  border-color: var(--pop-accent, #34d399);
+  box-shadow: 0 0 0.6rem var(--pop-glow, rgba(52, 211, 153, 0.3));
+  transform: translateY(-1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--gateway,
+  .shiva-pop__gateway-state,
+  .shiva-pop__gateway-models,
+  .shiva-pop__gateway-list > li {
+    animation: none;
+  }
+  .shiva-pop__gateway-dot--online {
+    animation: none;
+  }
+  .shiva-pop__gateway-model button:hover::after {
+    animation: none;
+    opacity: 0;
+  }
+}

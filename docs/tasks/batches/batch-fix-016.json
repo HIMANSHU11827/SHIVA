@@ -1,0 +1,2806 @@
+{
+  "batch": 16,
+  "range": "FIX 1501-1600",
+  "tasks": [
+    {
+      "id": "SHIVA-FIX-1501",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #201",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #201 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1502",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #202",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #202 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1503",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #203",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #203 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1504",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #204",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #204 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1505",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #205",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #205 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1506",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #206",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #206 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1507",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #207",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #207 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1508",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #208",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #208 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1509",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #209",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #209 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1510",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #210",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #210 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1511",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #211",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #211 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1512",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #212",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #212 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1513",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #213",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #213 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1514",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #214",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #214 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1515",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #215",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #215 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1516",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #216",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #216 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1517",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #217",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #217 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1518",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #218",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #218 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1519",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #219",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #219 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1520",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #220",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #220 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1521",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #221",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #221 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1522",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #222",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #222 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1523",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #223",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #223 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1524",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #224",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #224 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1525",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #225",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #225 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1526",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #226",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #226 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1527",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #227",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #227 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1528",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #228",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #228 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1529",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #229",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #229 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1530",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #230",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #230 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1531",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #231",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #231 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1532",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #232",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #232 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1533",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #233",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #233 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1534",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #234",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #234 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1535",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #235",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #235 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1536",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #236",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #236 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1537",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #237",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #237 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1538",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #238",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #238 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1539",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #239",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #239 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1540",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #240",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #240 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1541",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #241",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #241 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1542",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #242",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #242 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1543",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #243",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #243 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1544",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #244",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #244 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1545",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #245",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #245 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1546",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #246",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #246 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1547",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #247",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #247 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1548",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #248",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #248 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1549",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #249",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #249 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1550",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #250",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #250 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1551",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #251",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #251 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1552",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #252",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #252 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1553",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #253",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #253 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1554",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #254",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #254 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1555",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #255",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #255 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1556",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #256",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #256 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1557",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #257",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #257 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1558",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #258",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #258 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1559",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #259",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #259 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1560",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #260",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #260 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1561",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #261",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #261 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1562",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #262",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #262 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1563",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #263",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #263 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1564",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #264",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #264 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1565",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #265",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #265 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1566",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #266",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #266 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1567",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #267",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #267 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1568",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #268",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #268 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1569",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #269",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #269 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1570",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #270",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #270 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1571",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #271",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #271 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1572",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #272",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #272 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1573",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #273",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #273 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1574",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #274",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #274 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1575",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #275",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #275 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1576",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #276",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #276 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1577",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #277",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #277 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1578",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #278",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #278 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1579",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #279",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #279 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1580",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #280",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #280 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1581",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #281",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #281 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1582",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #282",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #282 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1583",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #283",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #283 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1584",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #284",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #284 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1585",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #285",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #285 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1586",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #286",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #286 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1587",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #287",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #287 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1588",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #288",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #288 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1589",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #289",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #289 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1590",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #290",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #290 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1591",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #291",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #291 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1592",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #292",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #292 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1593",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #293",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #293 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1594",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #294",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #294 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1595",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #295",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #295 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1596",
+      "category": "5-Gateway",
+      "title": "Fix pairing.py:188 profile-secrets write-through #296",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/pairing.py:188"
+      ],
+      "root_cause": "TODO contradicts ADR per-profile claim",
+      "spec": "Fix Fix pairing.py:188 profile-secrets write-through #296 in 5-Gateway. Check gateway/pairing.py:188, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1597",
+      "category": "5-Gateway",
+      "title": "Throttle kanban_watchers poll #297",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/kanban_watchers.py:53"
+      ],
+      "root_cause": "dash1919.out.log flood sessions.changed",
+      "spec": "Fix Throttle kanban_watchers poll #297 in 5-Gateway. Check gateway/kanban_watchers.py:53, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1598",
+      "category": "5-Gateway",
+      "title": "Fix lifecycle_ledger unsynced edit #298",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/lifecycle_ledger.py:50"
+      ],
+      "root_cause": "Unstaged edit, race",
+      "spec": "Fix Fix lifecycle_ledger unsynced edit #298 in 5-Gateway. Check gateway/lifecycle_ledger.py:50, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1599",
+      "category": "5-Gateway",
+      "title": "Harden shutdown_watchdog #299",
+      "severity": "P2",
+      "affected_files": [
+        "gateway/shutdown_watchdog.py:1"
+      ],
+      "root_cause": "Unstaged, no test",
+      "spec": "Fix Harden shutdown_watchdog #299 in 5-Gateway. Check gateway/shutdown_watchdog.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-1600",
+      "category": "5-Gateway",
+      "title": "Test web_server health url fallback #300",
+      "severity": "P2",
+      "affected_files": [
+        "shiva_cli/web_server.py:355"
+      ],
+      "root_cause": "Added fallback needs test",
+      "spec": "Fix Test web_server health url fallback #300 in 5-Gateway. Check shiva_cli/web_server.py:355, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "5-Gateway",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    }
+  ]
+}

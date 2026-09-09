@@ -1,0 +1,2806 @@
+{
+  "batch": 28,
+  "range": "FIX 2701-2800",
+  "tasks": [
+    {
+      "id": "SHIVA-FIX-2701",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #201",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #201 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2702",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #202",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #202 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2703",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #203",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #203 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2704",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #204",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #204 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2705",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #205",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #205 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2706",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #206",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #206 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2707",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #207",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #207 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2708",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #208",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #208 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2709",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #209",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #209 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2710",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #210",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #210 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2711",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #211",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #211 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2712",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #212",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #212 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2713",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #213",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #213 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2714",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #214",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #214 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2715",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #215",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #215 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2716",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #216",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #216 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2717",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #217",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #217 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2718",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #218",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #218 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2719",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #219",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #219 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2720",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #220",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #220 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2721",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #221",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #221 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2722",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #222",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #222 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2723",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #223",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #223 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2724",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #224",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #224 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2725",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #225",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #225 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2726",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #226",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #226 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2727",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #227",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #227 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2728",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #228",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #228 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2729",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #229",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #229 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2730",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #230",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #230 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2731",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #231",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #231 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2732",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #232",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #232 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2733",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #233",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #233 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2734",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #234",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #234 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2735",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #235",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #235 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2736",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #236",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #236 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2737",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #237",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #237 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2738",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #238",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #238 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2739",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #239",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #239 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2740",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #240",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #240 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2741",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #241",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #241 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2742",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #242",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #242 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2743",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #243",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #243 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2744",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #244",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #244 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2745",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #245",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #245 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2746",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #246",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #246 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2747",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #247",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #247 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2748",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #248",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #248 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2749",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #249",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #249 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2750",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #250",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #250 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2751",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #251",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #251 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2752",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #252",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #252 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2753",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #253",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #253 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2754",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #254",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #254 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2755",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #255",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #255 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2756",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #256",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #256 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2757",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #257",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #257 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2758",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #258",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #258 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2759",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #259",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #259 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2760",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #260",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #260 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2761",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #261",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #261 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2762",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #262",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #262 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2763",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #263",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #263 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2764",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #264",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #264 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2765",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #265",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #265 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2766",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #266",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #266 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2767",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #267",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #267 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2768",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #268",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #268 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2769",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #269",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #269 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2770",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #270",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #270 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2771",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #271",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #271 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2772",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #272",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #272 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2773",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #273",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #273 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2774",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #274",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #274 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2775",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #275",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #275 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2776",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #276",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #276 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2777",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #277",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #277 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2778",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #278",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #278 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2779",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #279",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #279 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2780",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #280",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #280 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2781",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #281",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #281 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2782",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #282",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #282 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2783",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #283",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #283 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2784",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #284",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #284 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2785",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #285",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #285 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2786",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #286",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #286 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2787",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #287",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #287 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2788",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #288",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #288 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2789",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #289",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #289 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2790",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #290",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #290 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2791",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #291",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #291 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 10,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2792",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #292",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #292 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 9,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2793",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #293",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #293 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 8,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2794",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #294",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #294 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 7,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2795",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #295",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #295 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 6,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2796",
+      "category": "9-Testing",
+      "title": "Add 25-pop contract tests #296",
+      "severity": "P2",
+      "affected_files": [
+        "web/src/lib/hud-pops.test.ts:2"
+      ],
+      "root_cause": "Only 2 lines changed, no coverage",
+      "spec": "Fix Add 25-pop contract tests #296 in 9-Testing. Check web/src/lib/hud-pops.test.ts:2, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 5,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2797",
+      "category": "9-Testing",
+      "title": "Add agent_lightning tests #297",
+      "severity": "P2",
+      "affected_files": [
+        "tests/agent/test_agent_lightning:1"
+      ],
+      "root_cause": "Missing entirely",
+      "spec": "Fix Add agent_lightning tests #297 in 9-Testing. Check tests/agent/test_agent_lightning:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 4,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2798",
+      "category": "9-Testing",
+      "title": "Fix conftest hermes->shiva rename #298",
+      "severity": "P2",
+      "affected_files": [
+        "tests/conftest.py:1"
+      ],
+      "root_cause": "_isolate_hermes_home still old name",
+      "spec": "Fix Fix conftest hermes->shiva rename #298 in 9-Testing. Check tests/conftest.py:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 3,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2799",
+      "category": "9-Testing",
+      "title": "Run full pytest baseline #299",
+      "severity": "P2",
+      "affected_files": [
+        "tests/:1"
+      ],
+      "root_cause": "3460 files, no recent run",
+      "spec": "Fix Run full pytest baseline #299 in 9-Testing. Check tests/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 2,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-FIX-2800",
+      "category": "9-Testing",
+      "title": "Add js-tests for desktop entitlements #300",
+      "severity": "P2",
+      "affected_files": [
+        "tests-js/:1"
+      ],
+      "root_cause": "13 files, no CI evidence",
+      "spec": "Fix Add js-tests for desktop entitlements #300 in 9-Testing. Check tests-js/:1, implement correct behavior, no regression.",
+      "acceptance_criteria": [
+        "File fixed, no TODO left",
+        "pytest passes for related area",
+        "no new ruff errors"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "9-Testing",
+      "priority": 1,
+      "estimate": "M",
+      "dependencies": [],
+      "test_plan": "pytest -q, ruff check, npm --prefix web run typecheck",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "auto-scan diff_files=33 todos=51",
+      "status": "pending"
+    }
+  ]
+}

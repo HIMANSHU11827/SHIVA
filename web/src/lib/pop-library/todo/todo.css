@@ -1,0 +1,181 @@
+/* Todo pop animation identity: slide-in rows + check pop.
+   Co-located styles extracted from TodoPop inline <style> (keyframe names preserved). */
+
+@keyframes shiva-todo-slide-in {
+  from { opacity: 0; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes shiva-todo-enter {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes shiva-todo-check-pop {
+  0% { transform: scale(0.7); }
+  55% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+
+.shiva-pop__widget--todo {
+  animation: shiva-todo-enter 0.32s ease-out;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.shiva-pop__widget--todo:hover {
+  border-color: var(--pop-accent, rgba(52, 211, 153, 0.6));
+  box-shadow: 0 0 1.25rem var(--pop-glow, rgba(52, 211, 153, 0.2)), 0 0.6rem 1.4rem rgba(0, 0, 0, 0.35);
+}
+
+/* Progress-ring hero: the ring IS the identity — done/total fills it. */
+.shiva-pop__todo-hero {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(53, 120, 145, 0.3);
+}
+
+.shiva-pop__todo-ring {
+  width: 2.1rem;
+  height: 2.1rem;
+  flex: 0 0 auto;
+}
+
+.shiva-pop__todo-ring-bg {
+  fill: none;
+  stroke: rgba(110, 231, 183, 0.2);
+  stroke-width: 3.5;
+}
+
+.shiva-pop__todo-ring-fg {
+  fill: none;
+  stroke: var(--pop-accent, #34d399);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 4px var(--pop-glow, rgba(52, 211, 153, 0.5)));
+  transition: stroke-dashoffset 0.5s ease;
+}
+
+.shiva-pop__todo-hero-count {
+  color: var(--pop-text, #e3fbff);
+  font-size: 1.1rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.shiva-pop__todo-hero-label {
+  color: var(--pop-muted, #8fb4c3);
+  font-size: 0.5rem;
+  letter-spacing: 0.24em;
+}
+
+/* Underline input strip + icon buttons. */
+.shiva-pop__todo-input-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-bottom: 1px solid var(--pop-accent, rgba(52, 211, 153, 0.4));
+  padding-bottom: 0.3rem;
+  margin-top: 0.35rem;
+}
+
+.shiva-pop__todo-input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: 0;
+}
+
+.shiva-pop__todo-add {
+  display: inline-grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 0.4rem;
+  background: transparent;
+  color: var(--pop-accent, #34d399);
+  font-size: 0;
+}
+
+.shiva-pop__todo-add svg {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+.shiva-pop__todo-add:hover {
+  background: rgba(52, 211, 153, 0.12);
+}
+
+.shiva-pop__todo-list {
+  list-style: none;
+  margin: 0.1rem 0 0;
+  padding: 0;
+}
+
+.shiva-pop__todo-item {
+  padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(53, 120, 145, 0.22);
+}
+
+.shiva-pop__todo-item:last-child {
+  border-bottom: 0;
+}
+
+.shiva-pop__todo-remove {
+  display: inline-grid;
+  place-items: center;
+  width: 1.3rem;
+  height: 1.3rem;
+  border: 0;
+  background: transparent;
+  color: var(--pop-muted, #8fb4c3);
+  font-size: 0;
+}
+
+.shiva-pop__todo-remove svg {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.shiva-pop__todo-remove:hover {
+  color: #ff9e91;
+}
+
+.shiva-pop__todo-item {
+  animation: shiva-todo-slide-in 0.22s ease-out;
+  transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.shiva-pop__todo-item:hover {
+  border-color: var(--pop-accent, rgba(52, 211, 153, 0.55));
+  background: linear-gradient(135deg, var(--pop-glow, rgba(52, 211, 153, 0.14)), transparent 70%);
+  box-shadow: 0 0 0.7rem var(--pop-glow, rgba(52, 211, 153, 0.18));
+}
+
+.shiva-pop__todo-item--done .shiva-pop__todo-text,
+.shiva-pop__todo-item--done input[type="checkbox"] {
+  animation: shiva-todo-check-pop 0.28s ease-out;
+  transform-origin: center;
+}
+
+.shiva-pop__todo-add {
+  transition: box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.shiva-pop__todo-add:hover {
+  border-color: var(--pop-accent, rgba(52, 211, 153, 0.6));
+  background: linear-gradient(135deg, var(--pop-accent, #34d399), transparent 170%);
+  box-shadow: 0 0 0.8rem var(--pop-glow, rgba(52, 211, 153, 0.25));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--todo,
+  .shiva-pop__todo-item,
+  .shiva-pop__todo-item--done .shiva-pop__todo-text,
+  .shiva-pop__todo-item--done input[type="checkbox"] {
+    animation: none;
+  }
+}

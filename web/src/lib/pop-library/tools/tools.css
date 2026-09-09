@@ -1,0 +1,166 @@
+@keyframes shiva-tools-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Entrance: monitor fade-in */
+@keyframes shiva-tools-monitor-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Entrance: status fade (count) */
+@keyframes shiva-tools-status-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Entrance: notes cascade */
+@keyframes shiva-tools-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.shiva-pop__widget--tools {
+  animation: shiva-tools-monitor-in 0.45s ease-out both;
+}
+
+/* JARVIS feed: grid becomes hairline rows, name leads, desc micro. */
+.shiva-pop__tools-grid {
+  display: flex;
+  flex-direction: column;
+  margin-top: 0.1rem;
+}
+
+.shiva-pop__tools-grid > .shiva-pop__tool {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 0.32rem 0;
+  border-bottom: 1px solid rgba(53, 120, 145, 0.22);
+  text-align: left;
+  box-shadow: none;
+}
+
+.shiva-pop__tools-grid > .shiva-pop__tool:last-child {
+  border-bottom: 0;
+}
+
+.shiva-pop__tool-name {
+  font-size: 0.68rem;
+}
+
+.shiva-pop__tool-desc {
+  display: block;
+  font-size: 0.55rem;
+  opacity: 0.65;
+}
+
+.shiva-pop__tools-count {
+  animation: shiva-tools-status-in 0.5s ease-out 0.12s both;
+}
+
+.shiva-pop__tools-grid > .shiva-pop__tool {
+  animation: shiva-tools-pop-in 0.35s ease-out both;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.shiva-pop__tools-grid > :nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.shiva-pop__tools-grid > :nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+.shiva-pop__tools-grid > :nth-child(4) {
+  animation-delay: 0.15s;
+}
+
+.shiva-pop__tools-grid > :nth-child(5) {
+  animation-delay: 0.2s;
+}
+
+.shiva-pop__tools-grid > :nth-child(n + 6) {
+  animation-delay: 0.25s;
+}
+
+/* Signature: row hover highlight (feed rows, no lift) */
+.shiva-pop__tool:hover {
+  transform: none;
+  border-color: transparent;
+  box-shadow: none;
+  background: rgba(167, 139, 250, 0.08);
+}
+
+/* Signature: active glow */
+.shiva-pop__tool--active {
+  border-color: var(--pop-accent, #a78bfa);
+  box-shadow: 0 0 0.8rem var(--pop-glow, rgba(167, 139, 250, 0.4)),
+    inset 0 0 0.75rem var(--pop-glow, rgba(167, 139, 250, 0.15));
+  background: linear-gradient(
+    to bottom,
+    var(--pop-glow, rgba(167, 139, 250, 0.22)),
+    transparent 85%
+  );
+}
+
+.shiva-pop__tool--active:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.35),
+    0 0 1.1rem var(--pop-glow, rgba(167, 139, 250, 0.5)),
+    inset 0 0 0.75rem var(--pop-glow, rgba(167, 139, 250, 0.2));
+}
+
+.shiva-pop__tools-notes > li {
+  animation: shiva-tools-row-in 0.32s ease-out both;
+}
+
+.shiva-pop__tools-notes > :nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.shiva-pop__tools-notes > :nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+.shiva-pop__tools-notes > :nth-child(n + 4) {
+  animation-delay: 0.15s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiva-pop__widget--tools,
+  .shiva-pop__tools-count,
+  .shiva-pop__tools-grid > .shiva-pop__tool,
+  .shiva-pop__tools-notes > li {
+    animation: none;
+  }
+  .shiva-pop__tool:hover {
+    transform: none;
+  }
+}

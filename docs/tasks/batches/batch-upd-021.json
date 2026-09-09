@@ -1,0 +1,2806 @@
+{
+  "batch": 21,
+  "range": "UPD 2001-2100",
+  "tasks": [
+    {
+      "id": "SHIVA-UPD-2001",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #1",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #1 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2002",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #2",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #2 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2003",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #3",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #3 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2004",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #4",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #4 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2005",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #5",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #5 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2006",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #6",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #6 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2007",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #7",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #7 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2008",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #8",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #8 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2009",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #9",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #9 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2010",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #10",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #10 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2011",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #11",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #11 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2012",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #12",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #12 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2013",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #13",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #13 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2014",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #14",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #14 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2015",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #15",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #15 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2016",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #16",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #16 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2017",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #17",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #17 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2018",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #18",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #18 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2019",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #19",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #19 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2020",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #20",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #20 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2021",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #21",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #21 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2022",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #22",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #22 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2023",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #23",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #23 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2024",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #24",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #24 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2025",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #25",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #25 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2026",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #26",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #26 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2027",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #27",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #27 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2028",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #28",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #28 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2029",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #29",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #29 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2030",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #30",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #30 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2031",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #31",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #31 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2032",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #32",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #32 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2033",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #33",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #33 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2034",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #34",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #34 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2035",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #35",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #35 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2036",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #36",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #36 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2037",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #37",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #37 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2038",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #38",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #38 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2039",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #39",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #39 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2040",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #40",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #40 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2041",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #41",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #41 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2042",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #42",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #42 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2043",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #43",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #43 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2044",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #44",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #44 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2045",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #45",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #45 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2046",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #46",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #46 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2047",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #47",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #47 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2048",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #48",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #48 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2049",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #49",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #49 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2050",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #50",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #50 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2051",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #51",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #51 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2052",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #52",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #52 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2053",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #53",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #53 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2054",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #54",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #54 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2055",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #55",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #55 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2056",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #56",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #56 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2057",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #57",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #57 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2058",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #58",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #58 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2059",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #59",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #59 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2060",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #60",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #60 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2061",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #61",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #61 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2062",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #62",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #62 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2063",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #63",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #63 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2064",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #64",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #64 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2065",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #65",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #65 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2066",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #66",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #66 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2067",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #67",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #67 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2068",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #68",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #68 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2069",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #69",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #69 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2070",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #70",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #70 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2071",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #71",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #71 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2072",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #72",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #72 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2073",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #73",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #73 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2074",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #74",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #74 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2075",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #75",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #75 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2076",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #76",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #76 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2077",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #77",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #77 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2078",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #78",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #78 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2079",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #79",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #79 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2080",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #80",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #80 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2081",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #81",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #81 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2082",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #82",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #82 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2083",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #83",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #83 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2084",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #84",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #84 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2085",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #85",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #85 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2086",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #86",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #86 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2087",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #87",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #87 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2088",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #88",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #88 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2089",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #89",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #89 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2090",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #90",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #90 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2091",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #91",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #91 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2092",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #92",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #92 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2093",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #93",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #93 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2094",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #94",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #94 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2095",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #95",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #95 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2096",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #96",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #96 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2097",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #97",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #97 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2098",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #98",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #98 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2099",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #99",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #99 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    },
+    {
+      "id": "SHIVA-UPD-2100",
+      "category": "7-Build",
+      "title": "Add Nix flake for Shiva #100",
+      "severity": "P2",
+      "affected_files": [
+        "flake.nix:1"
+      ],
+      "root_cause": "Reproducible build",
+      "spec": "Update Add Nix flake for Shiva #100 in 7-Build. Implement feature, keep compat.",
+      "acceptance_criteria": [
+        "Feature works",
+        "Docs updated",
+        "Tests added"
+      ],
+      "agent_role": "coder",
+      "parallel_group": "7-Build",
+      "priority": 5,
+      "estimate": "L",
+      "dependencies": [],
+      "test_plan": "manual + pytest",
+      "multi_agent": {
+        "parallel": true,
+        "needs_reviewer": false
+      },
+      "evidence": "update roadmap",
+      "status": "pending"
+    }
+  ]
+}

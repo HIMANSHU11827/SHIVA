@@ -1,0 +1,92 @@
+.shiva-pop__widget--starter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+  padding: 0.6rem 0.4rem;
+}
+
+.shiva-pop__starter-icon {
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  background: linear-gradient(160deg, rgba(18, 233, 244, 0.22), rgba(6, 56, 74, 0.5));
+  box-shadow: 0 0 1.2rem rgba(18, 233, 244, 0.28);
+}
+
+.shiva-pop__starter-icon svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: var(--pop-accent, #12e9f4);
+}
+
+.shiva-pop__starter-title {
+  color: var(--pop-text, #e3fbff);
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+}
+
+.shiva-pop__starter-hint {
+  color: var(--pop-muted, #8fb4c3);
+  font-size: 0.66rem;
+  line-height: 1.5;
+  max-width: 16rem;
+}
+
+.shiva-pop__starter-composer {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  width: 100%;
+  padding: 0.45rem 0.5rem;
+  border: 1px solid rgba(28, 102, 138, 0.42);
+  border-radius: 0.7rem;
+  background: rgba(1, 12, 21, 0.9);
+}
+
+.shiva-pop__starter-add {
+  display: grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  flex: 0 0 auto;
+  border-radius: 0.45rem;
+  border: 1px solid rgba(18, 233, 244, 0.3);
+  background: rgba(18, 233, 244, 0.07);
+  color: var(--pop-accent, #12e9f4);
+}
+
+.shiva-pop__starter-add svg {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+.shiva-pop__starter-placeholder {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  color: #66879a;
+  font-size: 0.68rem;
+}
+
+.shiva-pop__starter-send {
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 1.7rem;
+  flex: 0 0 auto;
+  border-radius: 0.45rem;
+  border: 1px solid rgba(28, 102, 138, 0.42);
+  color: #7fb7c8;
+}
+
+.shiva-pop__starter-send svg {
+  width: 0.85rem;
+  height: 0.85rem;
+}
