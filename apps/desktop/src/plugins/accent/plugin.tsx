@@ -13,7 +13,7 @@
  * authored.
  */
 
-import type { ShivaPlugin, PaletteContribution } from '@shiva/plugin-sdk'
+import type { PaletteContribution, ShivaPlugin } from '@shiva/plugin-sdk'
 import { $accentOverride, PALETTE_AREA, setAccentOverride, STATUSBAR_AREAS } from '@shiva/plugin-sdk'
 
 import { AccentPickerTrigger } from './picker'

@@ -8,7 +8,7 @@ import type {
 } from '@/types/shiva'
 import type { ActionResponse } from '@/types/shiva'
 
-import { capabilityScoped, shivaApi, type ProfileScope, profileScoped } from './client'
+import { capabilityScoped, type ProfileScope, profileScoped, shivaApi } from './client'
 
 export function getSkills(profile?: ProfileScope): Promise<SkillInfo[]> {
   return window.shivaDesktop.api<SkillInfo[]>({

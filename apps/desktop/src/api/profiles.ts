@@ -6,7 +6,7 @@ import type {
   ProfilesResponse
 } from '@/types/shiva'
 
-import { capabilityScoped, shivaApi, type ProfileScope, STARTUP_REQUEST_TIMEOUT_MS } from './client'
+import { capabilityScoped, type ProfileScope, shivaApi, STARTUP_REQUEST_TIMEOUT_MS } from './client'
 
 export function getProfiles(): Promise<ProfilesResponse> {
   return shivaApi<ProfilesResponse>({

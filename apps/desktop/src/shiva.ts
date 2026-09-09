@@ -7,12 +7,12 @@
 export {
   getApiRequestConnection,
   getApiRequestProfile,
-  shivaApi,
-  ShivaGateway,
   profileScopeKey,
   PROMPT_SUBMIT_REQUEST_TIMEOUT_MS,
   setApiRequestConnection,
   setApiRequestProfile,
+  shivaApi,
+  ShivaGateway,
   STARTUP_REQUEST_TIMEOUT_MS
 } from './api/client'
 export type { ProfileScope } from './api/client'
@@ -63,8 +63,6 @@ export type {
   ElevenLabsVoicesResponse,
   EnvVarInfo,
   GatewayReadyPayload,
-  ShivaConfig,
-  ShivaConfigRecord,
   LogsResponse,
   McpCatalogEntry,
   McpCatalogResponse,
@@ -107,6 +105,8 @@ export type {
   SessionRuntimeInfo,
   SessionSearchResponse,
   SessionSearchResult,
+  ShivaConfig,
+  ShivaConfigRecord,
   SkillHubInstalledEntry,
   SkillHubPreview,
   SkillHubResult,

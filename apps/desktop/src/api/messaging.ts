@@ -10,7 +10,7 @@ import type {
   WebhooksResponse
 } from '@/types/shiva'
 
-import { shivaApi, profileScoped } from './client'
+import { profileScoped, shivaApi } from './client'
 
 export function getMessagingPlatforms(profile?: null | string): Promise<MessagingPlatformsResponse> {
   return shivaApi<MessagingPlatformsResponse>({

@@ -8,8 +8,8 @@ import {
 } from '@/app/right-sidebar/terminal/terminal-font'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
-import { saveShivaConfig } from '@/shiva'
 import { useI18n } from '@/i18n'
+import { saveShivaConfig } from '@/shiva'
 import { notifyError } from '@/store/notifications'
 import type { ShivaConfigRecord } from '@/types/shiva'
 

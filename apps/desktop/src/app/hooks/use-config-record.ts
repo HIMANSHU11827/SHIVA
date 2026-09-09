@@ -1,7 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
 
-import { getShivaConfigRecord, type ProfileScope, profileScopeKey } from '@/shiva'
 import { queryClient, writeCache } from '@/lib/query-client'
+import { getShivaConfigRecord, type ProfileScope, profileScopeKey } from '@/shiva'
 import type { ShivaConfigRecord } from '@/types/shiva'
 
 // One shared cache for the whole profile config record (`GET /api/config`).

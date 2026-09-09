@@ -1,8 +1,8 @@
 import { useQuery } from '@tanstack/react-query'
 import { useEffect, useMemo, useRef, useState } from 'react'
 
-import { getElevenLabsVoices, getShivaConfigSchema, saveShivaConfig } from '@/shiva'
 import { useI18n } from '@/i18n'
+import { getElevenLabsVoices, getShivaConfigSchema, saveShivaConfig } from '@/shiva'
 import { notifyError } from '@/store/notifications'
 import type { ShivaConfigRecord } from '@/types/shiva'
 

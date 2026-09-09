@@ -1,4 +1,4 @@
-import { spawn, type ChildProcessWithoutNullStreams } from 'node:child_process'
+import { type ChildProcessWithoutNullStreams, spawn } from 'node:child_process'
 
 export type AirMouseSystemInput =
   | { type: 'move'; x: number; y: number }
@@ -45,7 +45,7 @@ export class AirMouseSystemController {
   private worker: ChildProcessWithoutNullStreams | null = null
 
   send(input: AirMouseSystemInput): boolean {
-    if (process.platform !== 'win32') return false
+    if (process.platform !== 'win32') {return false}
 
     if (!this.worker || this.worker.killed) {
       this.worker = spawn('powershell.exe', ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-Command', POWERSHELL_WORKER], {
@@ -58,6 +58,7 @@ export class AirMouseSystemController {
     }
 
     this.worker.stdin.write(JSON.stringify(input) + '\n')
+
     return true
   }
 

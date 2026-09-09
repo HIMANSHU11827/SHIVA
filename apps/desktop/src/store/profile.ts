@@ -2,7 +2,6 @@ import { LOCAL_CONNECTION_ID } from '@shiva/shared'
 import { atom, batch, computed } from 'nanostores'
 
 import type { ShivaConnection } from '@/global'
-import { getProfiles, shivaApi, setApiRequestProfile, STARTUP_REQUEST_TIMEOUT_MS } from '@/shiva'
 import { invalidateProfileScopedQueries } from '@/lib/query-client'
 import {
   arraysEqual,
@@ -14,6 +13,7 @@ import {
   storedStringRecord
 } from '@/lib/storage'
 import { withTimeout } from '@/lib/with-timeout'
+import { getProfiles, setApiRequestProfile, shivaApi, STARTUP_REQUEST_TIMEOUT_MS } from '@/shiva'
 import { invalidateCronModelImpactScopeState } from '@/store/cron-model-impact-scope'
 import {
   $gateway,

@@ -48,7 +48,7 @@ import {
 import { dashboardFallbackArgs, sourceDeclaresServe } from './backend-command'
 import { createBackendConnectionState } from './backend-connection-state'
 import { BackendDialClaims } from './backend-dial-claim'
-import { buildDesktopBackendEnv, shivaManagedNodePathEntries, normalizeShivaHomeRoot } from './backend-env'
+import { buildDesktopBackendEnv, normalizeShivaHomeRoot, shivaManagedNodePathEntries } from './backend-env'
 import {
   isReauthRequiredError,
   makeNousCloudBackendDownError,
@@ -405,12 +405,6 @@ import {
 } from './window-state'
 import { hiddenWindowsChildOptions } from './windows-child-options'
 import {
-  buildPathExtCandidates,
-  chooseUpdaterArgs,
-  getVenvSitePackagesEntries,
-  resolveVenvShivaCommand
-} from './windows-shiva-path'
-import {
   connectWindowsRemote,
   detectRemotePlatform,
   helper,
@@ -431,6 +425,12 @@ import {
   shouldRelaunchForRendererSandboxCrashLoop,
   writeSandboxMarker
 } from './windows-sandbox-fallback'
+import {
+  buildPathExtCandidates,
+  chooseUpdaterArgs,
+  getVenvSitePackagesEntries,
+  resolveVenvShivaCommand
+} from './windows-shiva-path'
 import { installWindowsSystemCaTrust } from './windows-system-ca'
 import { readWindowsUserEnvVar } from './windows-user-env'
 import { isPackagedInstallPath as isPackagedInstallPathUnderRoots } from './workspace-cwd'
@@ -15525,17 +15525,21 @@ ipcMain.on('shiva:air-mouse:input', (event, payload) => {
     const top = Math.min(...displays.map(display => display.bounds.y))
     const right = Math.max(...displays.map(display => display.bounds.x + display.bounds.width)) - 1
     const bottom = Math.max(...displays.map(display => display.bounds.y + display.bounds.height)) - 1
+
     const input: AirMouseSystemInput = {
       type,
       x: Math.round(Math.min(Math.max(rawX, left), right)),
       y: Math.round(Math.min(Math.max(rawY, top), bottom))
     }
+
     airMouseSystemController.send(input)
+
     return
   }
 
   if (type === 'move') {
     event.sender.sendInputEvent({ movementX: 0, movementY: 0, type: 'mouseMove', x, y })
+
     return
   }
 
@@ -15545,26 +15549,31 @@ ipcMain.on('shiva:air-mouse:input', (event, payload) => {
 // System control is deliberately opt-in, per renderer, and only forwards a
 // narrow allowlist of mouse/keyboard actions to the Windows helper.
 ipcMain.handle('shiva:air-mouse:system-control', (event, enabled) => {
-  if (enabled === true) airMouseSystemSenders.add(event.sender.id)
-  else airMouseSystemSenders.delete(event.sender.id)
-  if (!airMouseSystemSenders.size) airMouseSystemController.stop()
+  if (enabled === true) {airMouseSystemSenders.add(event.sender.id)}
+  else {airMouseSystemSenders.delete(event.sender.id)}
+
+  if (!airMouseSystemSenders.size) {airMouseSystemController.stop()}
+
   return airMouseSystemSenders.has(event.sender.id)
 })
 
 ipcMain.handle('shiva:air-mouse:system-bounds', () => {
   const { x, y, width, height } = screen.getPrimaryDisplay().workArea
+
   return { x, y, width, height }
 })
 
 ipcMain.on('shiva:air-mouse:system-action', (event, payload) => {
-  if (!airMouseSystemSenders.has(event.sender.id)) return
+  if (!airMouseSystemSenders.has(event.sender.id)) {return}
   const type = payload?.type
+
   if (type === 'wheel' && Number.isFinite(payload?.delta)) {
     airMouseSystemController.send({ type, delta: Math.max(-1200, Math.min(1200, Math.round(payload.delta))) })
   } else if (type === 'hotkey' && Array.isArray(payload?.keys)) {
     const allowed = new Set(['CTRL', 'SHIFT', 'ALT', 'WIN', 'ESC', 'TAB', 'W', 'T', 'R', 'PLUS', 'MINUS', 'UP', 'DOWN', 'LEFT', 'RIGHT'])
     const keys = payload.keys.map((key: unknown) => String(key).toUpperCase()).filter((key: string) => allowed.has(key)).slice(0, 4)
-    if (keys.length) airMouseSystemController.send({ type, keys })
+
+    if (keys.length) {airMouseSystemController.send({ type, keys })}
   }
 })
 

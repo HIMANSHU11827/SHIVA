@@ -1,4 +1,4 @@
-import { getGlobalModelOptions, type ShivaGateway, type ModelOptionsResponse } from '@/shiva'
+import { getGlobalModelOptions, type ModelOptionsResponse, type ShivaGateway } from '@/shiva'
 import type { ModelOptionProvider } from '@/types/shiva'
 
 /**

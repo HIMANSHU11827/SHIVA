@@ -11,8 +11,8 @@ import {
   DialogHeader,
   DialogTitle
 } from '@/components/ui/dialog'
-import { saveMemoryProviderConfig } from '@/shiva'
 import { ExternalLink, Loader2, Save, SlidersHorizontal } from '@/lib/icons'
+import { saveMemoryProviderConfig } from '@/shiva'
 import { notify, notifyError } from '@/store/notifications'
 import { $activeGatewayProfile } from '@/store/profile'
 import type { MemoryProviderConfig, MemoryProviderField } from '@/types/shiva'

@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest'
 
 import {
   normalizeShivaOpenString,
-  pathFromShivaDeepLink,
   pathFromOpenDeepLink,
+  pathFromShivaDeepLink,
   resolveShivaOpenPath
 } from './shiva-open-target'
 

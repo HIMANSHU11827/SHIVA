@@ -7,10 +7,10 @@ import {
   appendUniquePathEntries,
   buildDesktopBackendEnv,
   buildDesktopBackendPath,
-  shivaManagedNodePathEntries,
   normalizeShivaHomeRoot,
   pathEnvKey,
-  POSIX_SANE_PATH_ENTRIES
+  POSIX_SANE_PATH_ENTRIES,
+  shivaManagedNodePathEntries
 } from './backend-env'
 
 test('desktop backend PATH adds Shiva-managed bins and missing POSIX sane entries', () => {

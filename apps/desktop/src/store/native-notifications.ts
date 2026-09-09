@@ -1,6 +1,6 @@
 import { atom } from 'nanostores'
 
-import { type ShivaOpenTarget, resolveShivaOpenPath } from '@/lib/shiva-open-target'
+import { resolveShivaOpenPath, type ShivaOpenTarget } from '@/lib/shiva-open-target'
 import { persistString, storedString } from '@/lib/storage'
 
 import { $gateway } from './gateway'

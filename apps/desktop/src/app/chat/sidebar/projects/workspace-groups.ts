@@ -1,6 +1,6 @@
 import type { ShivaGitWorktree } from '@/global'
-import type { ProjectInfo, SessionInfo } from '@/shiva'
 import { normalize } from '@/lib/text'
+import type { ProjectInfo, SessionInfo } from '@/shiva'
 
 import { rankSessions } from '../order'
 

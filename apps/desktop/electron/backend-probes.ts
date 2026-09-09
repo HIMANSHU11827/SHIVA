@@ -213,9 +213,9 @@ export {
   canImportShivaCli,
   DEFAULT_PROBE_TIMEOUT_MS,
   execProbeSync,
-  shivaRuntimeImportProbe,
   PROBE_TIMEOUT_MS,
   resolveProbeTimeoutMs,
+  shivaRuntimeImportProbe,
   shouldTrustShivaOverride,
   verifyShivaCli
 }

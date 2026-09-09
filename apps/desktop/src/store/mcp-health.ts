@@ -12,10 +12,10 @@
  * the other just learned.
  */
 
-import { getShivaConfigRecord, type McpTestResult, testMcpServer } from '@/shiva'
 import { translateNow } from '@/i18n'
 import { classifyProbe, freshProbe, probeCache, probeKey } from '@/lib/mcp-probe-cache'
 import { getServers } from '@/lib/mcp-servers'
+import { getShivaConfigRecord, type McpTestResult, testMcpServer } from '@/shiva'
 import { notify } from '@/store/notifications'
 import { $activeGatewayProfile, normalizeProfileKey } from '@/store/profile'
 import { $gatewayState } from '@/store/session'

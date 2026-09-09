@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { LOGO_WIDTH, SHIVA_AGENT_NAME, logo } from '../banner.js'
+import { logo, LOGO_WIDTH, SHIVA_AGENT_NAME } from '../banner.js'
 import { DEFAULT_THEME } from '../theme.js'
 
 describe('banner branding', () => {

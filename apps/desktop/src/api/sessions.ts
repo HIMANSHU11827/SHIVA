@@ -10,7 +10,7 @@ import type {
   SessionSearchResponse
 } from '@/types/shiva'
 
-import { capabilityScoped, getApiRequestConnection, shivaApi, type ProfileScope, profileScoped } from './client'
+import { capabilityScoped, getApiRequestConnection, type ProfileScope, profileScoped, shivaApi } from './client'
 
 const SESSION_LIST_REQUEST_TIMEOUT_MS = 60_000
 

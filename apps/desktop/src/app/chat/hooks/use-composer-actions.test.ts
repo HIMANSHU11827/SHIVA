@@ -8,8 +8,8 @@ import {
   attachmentPreviewDataUrl,
   type DroppedFile,
   extractDroppedFiles,
-  SHIVA_PATHS_MIME,
   partitionDroppedFiles,
+  SHIVA_PATHS_MIME,
   useComposerActions
 } from './use-composer-actions'
 

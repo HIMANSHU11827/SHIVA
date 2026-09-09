@@ -1,6 +1,6 @@
 import type { McpCatalogResponse, McpServerSummary } from '@/types/shiva'
 
-import { capabilityScoped, shivaApi, type ProfileScope, profileScoped } from './client'
+import { capabilityScoped, type ProfileScope, profileScoped, shivaApi } from './client'
 
 export interface McpTestResult {
   ok: boolean

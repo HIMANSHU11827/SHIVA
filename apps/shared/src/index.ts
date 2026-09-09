@@ -106,9 +106,9 @@ export {
   GatewayReauthRequiredError,
   type GatewayWsConnection,
   type GatewayWsUrlResult,
-  type ShivaWebSocketUrlOptions,
   isGatewayReauthRequired,
   resolveGatewayWsUrl,
   type ResolveGatewayWsUrlDeps,
+  type ShivaWebSocketUrlOptions,
   type WebSocketAuthParam
 } from './websocket-url'

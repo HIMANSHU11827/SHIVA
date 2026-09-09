@@ -30,16 +30,18 @@ export function AirMouseRuntime() {
 
   useEffect(() => {
     const airMouse = window.shivaDesktop?.airMouse
-    if (!airMouse?.setSystemControl) return
+
+    if (!airMouse?.setSystemControl) {return}
 
     void airMouse.setSystemControl(settings.enabled && settings.scope === 'system')
+
     return () => {
       void airMouse.setSystemControl(false)
     }
   }, [settings.enabled, settings.scope])
 
   useEffect(() => {
-    if (settings.scope !== 'system' || !window.shivaDesktop?.airMouse?.systemBounds) return
+    if (settings.scope !== 'system' || !window.shivaDesktop?.airMouse?.systemBounds) {return}
     void window.shivaDesktop.airMouse.systemBounds().then(setSystemBounds).catch(() => undefined)
   }, [settings.scope])
 
@@ -182,9 +184,11 @@ export function AirMouseRuntime() {
           const current = latestSettings.current
           const viewport = current.scope === 'system' ? systemBounds : { height: window.innerHeight, width: window.innerWidth, x: 0, y: 0 }
           const mappedPoint = mapToViewport(indexTip, viewport, current)
+
           const mapped = current.scope === 'system'
             ? { x: mappedPoint.x + systemBounds.x, y: mappedPoint.y + systemBounds.y }
             : mappedPoint
+
           lastPoint = smoothPoint(lastPoint, mapped, current.smoothing)
           const pinchRatio = distance(indexTip, thumbTip) / Math.max(distance(wrist, middleKnuckle), 0.0001)
           const nextPinching = pinchRatio <= current.pinchThreshold

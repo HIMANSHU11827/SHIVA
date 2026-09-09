@@ -15,9 +15,9 @@ import { test } from 'vitest'
 import {
   canImportShivaCli,
   DEFAULT_PROBE_TIMEOUT_MS,
-  shivaRuntimeImportProbe,
   PROBE_TIMEOUT_MS,
   resolveProbeTimeoutMs,
+  shivaRuntimeImportProbe,
   shouldTrustShivaOverride,
   verifyShivaCli
 } from './backend-probes'
